@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 "Clocks", lane W: the Timer / Stopwatch / World clock home-screen widgets, their config screen and
+     gallery entries. EN here, natural Traditional Chinese (Taiwan) in values-zh-rTW/strings_clocks_wg.xml (same names
+     and placeholders; checked by test/jvm/clocks_widget). Prefix clocks_wg_ (lane U2's in-progress strings already
+     use clocks_w_*). -->
+<resources>
+    <!-- names + picker descriptions -->
+    <string name="clocks_wg_timer_name">Timer</string>
+    <string name="clocks_wg_sw_name">Stopwatch</string>
+    <string name="clocks_wg_world_name">World clock</string>
+    <string name="clocks_wg_timer_desc">Running timers with Pause and Stop. Start a preset in one tap.</string>
+    <string name="clocks_wg_sw_desc">Stopwatch with Start, Pause and Lap.</string>
+    <string name="clocks_wg_world_desc">The time in up to 4 cities, with the day and the time difference.</string>
+
+    <!-- shared -->
+    <string name="clocks_wg_join">%1$s · %2$s</string>
+    <string name="clocks_wg_more">+%1$d</string>
+    <string name="clocks_wg_more_desc">%1$d more timers. Opens Timer.</string>
+    <string name="clocks_wg_open_timer">Open Timer</string>
+    <string name="clocks_wg_open_sw">Open Stopwatch</string>
+    <string name="clocks_wg_open_world">Open World clock</string>
+
+    <!-- timer lengths (chips, untitled timers) -->
+    <string name="clocks_wg_len_s">%1$d sec</string>
+    <string name="clocks_wg_len_m">%1$d min</string>
+    <string name="clocks_wg_len_ms">%1$d min %2$d sec</string>
+    <string name="clocks_wg_len_h">%1$d h</string>
+    <string name="clocks_wg_len_hm">%1$d h %2$d min</string>
+    <string name="clocks_wg_len_s_x">%1$ds</string>
+    <string name="clocks_wg_len_m_x">%1$dm</string>
+    <string name="clocks_wg_len_ms_x">%1$dm %2$ds</string>
+    <string name="clocks_wg_len_h_x">%1$dh</string>
+    <string name="clocks_wg_len_hm_x">%1$dh %2$dm</string>
+
+    <!-- timer widget -->
+    <string name="clocks_wg_timer_of">%1$s timer</string>
+    <string name="clocks_wg_round">Round %1$d of %2$d</string>
+    <string name="clocks_wg_round_open">Round %1$d</string>
+    <string name="clocks_wg_paused">Paused</string>
+    <string name="clocks_wg_times_up">Time\'s up</string>
+    <string name="clocks_wg_new_timer">New timer</string>
+    <string name="clocks_wg_a_pause">Pause %1$s</string>
+    <string name="clocks_wg_a_resume">Resume %1$s</string>
+    <string name="clocks_wg_a_reset">Reset %1$s</string>
+    <string name="clocks_wg_a_add">Add 1 minute to %1$s</string>
+    <string name="clocks_wg_a_stop">Stop %1$s</string>
+    <string name="clocks_wg_a_start_preset">Start %1$s</string>
+    <string name="clocks_wg_a_left">%1$s left</string>
+    <string name="clocks_wg_a_over">%1$s over</string>
+
+    <!-- stopwatch widget -->
+    <string name="clocks_wg_lap_fmt">Lap %1$d · %2$s</string>
+    <string name="clocks_wg_lap_n">Lap %1$d</string>
+    <plurals name="clocks_wg_laps">
+        <item quantity="one">%1$d lap</item>
+        <item quantity="other">%1$d laps</item>
+    </plurals>
+    <string name="clocks_wg_a_sw_start">Start stopwatch</string>
+    <string name="clocks_wg_a_sw_pause">Pause stopwatch</string>
+    <string name="clocks_wg_a_sw_resume">Resume stopwatch</string>
+    <string name="clocks_wg_a_sw_lap">Lap</string>
+    <string name="clocks_wg_a_sw_reset">Reset stopwatch</string>
+    <string name="clocks_wg_a_lap_row">Lap %1$d, %2$s</string>
+    <string name="clocks_wg_a_lap_best">Lap %1$d, %2$s, fastest</string>
+
+    <!-- world clock widget -->
+    <string name="clocks_wg_day_0">Today</string>
+    <string name="clocks_wg_day_p1">Tomorrow</string>
+    <string name="clocks_wg_day_m1">Yesterday</string>
+    <string name="clocks_wg_day_p2">In 2 days</string>
+    <string name="clocks_wg_day_m2">2 days ago</string>
+    <!-- fix1 R2-M5: the widget's LONG offset now uses lane U2's own clocks_w_off_* (the World tab's words, EN and zh);
+         off_h / off_hm stay defined (names are never removed) and read like them; off_x / off_hx = the compact form. -->
+    <string name="clocks_wg_off_h">%1$s%2$d h</string>
+    <string name="clocks_wg_off_hm">%1$s%2$d h %3$d min</string>
+    <string name="clocks_wg_off_x">%1$s%2$d:%3$02d</string>
+    <string name="clocks_wg_off_hx">%1$s%2$dh</string>
+    <!-- fix1 R2-S10: the VISIBLE name when two shown cities share it; clocks_wg_a_where = the spoken "Tokyo, Japan" -->
+    <string name="clocks_wg_city_country">%1$s (%2$s)</string>
+    <string name="clocks_wg_a_where">%1$s, %2$s</string>
+    <string name="clocks_wg_add_city">Add a city</string>
+    <string name="clocks_wg_add_city_desc">Add a city in World clock</string>
+    <string name="clocks_wg_a_city">%1$s, %2$s</string>
+    <string name="clocks_wg_a_ahead">%1$s ahead</string>
+    <string name="clocks_wg_a_behind">%1$s behind</string>
+    <string name="clocks_wg_a_same">Same time as here</string>
+
+    <!-- config screen (theme / text colour reuse the 0.1 widget settings strings w_cfg_*) -->
+    <string name="clocks_wg_cfg_cities">Cities</string>
+    <string name="clocks_wg_cfg_follow">Follow my World clock list</string>
+    <string name="clocks_wg_cfg_follow_sub">Shows the first cities on your list</string>
+    <string name="clocks_wg_cfg_choose">Choose cities</string>
+    <string name="clocks_wg_cfg_choose_sub">Up to 4, in the order you tap them</string>
+    <string name="clocks_wg_cfg_none">Your World clock list is empty. Add cities there first.</string>
+    <string name="clocks_wg_cfg_limit">Up to 4 cities</string>
+    <string name="clocks_wg_cfg_order">%1$d</string>
+    <!-- static picker previews (previewLayout; never real data; digits are not translated) -->
+    <string name="clocks_wg_pv_t1">Pasta</string>
+    <string name="clocks_wg_pv_t2">Tea · Paused</string>
+    <string name="clocks_wg_pv_t1_time">08:42</string>
+    <string name="clocks_wg_pv_t2_time">03:00</string>
+    <string name="clocks_wg_pv_sw_line">Lap 3 · 00:21</string>
+    <string name="clocks_wg_pv_sw_time">01:23</string>
+    <string name="clocks_wg_pv_c1">Tokyo</string>
+    <string name="clocks_wg_pv_c1_day">Tomorrow · +17 h</string>
+    <string name="clocks_wg_pv_c2">London</string>
+    <string name="clocks_wg_pv_c2_day">Today · +8 h</string>
+    <string name="clocks_wg_pv_c3">New York</string>
+    <string name="clocks_wg_pv_c3_day">Today · +3 h</string>
+    <string name="clocks_wg_pv_c1_time">2:08</string>
+    <string name="clocks_wg_pv_c2_time">5:08</string>
+    <string name="clocks_wg_pv_c3_time">12:08</string>
+    <string name="clocks_wg_pv_am_pre">""</string>
+    <string name="clocks_wg_pv_am_post">" AM"</string>
+    <string name="clocks_wg_pv_pm_pre">""</string>
+    <string name="clocks_wg_pv_pm_post">" PM"</string>
+    <!-- fix3 QA04b-6: the widget gallery subtitle while a clocks widget is picked (the 0.1 kinds keep gallery_sub) -->
+    <string name="clocks_wg_gal_sub_timer">Your timers on the home screen</string>
+    <string name="clocks_wg_gal_sub_sw">Your stopwatch on the home screen</string>
+    <string name="clocks_wg_gal_sub_world">Your world clocks on the home screen</string>
+</resources>

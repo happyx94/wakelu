@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.0, coordinator fixes applied in int (Nov 10 2026). zh-TW twin: values-zh-rTW/strings_10int.xml. -->
+<resources>
+    <!-- Settings > Agent access row when Link is on but not connected (0.3 UX U1-18) -->
+    <string name="int10_link_row_attention">On · needs attention</string>
+</resources>

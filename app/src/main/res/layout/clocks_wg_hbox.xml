@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane W: a horizontal strip (side-by-side timer tiles, world clock cells). No text. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/clocks_wg_hbox" android:layout_width="match_parent" android:layout_height="0dp"
+    android:layout_weight="1" android:orientation="horizontal" android:baselineAligned="false" />

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 晨曦時鐘 1.0，FXU 修正（RC3）。英文版：values/strings_10fxu.xml。 -->
+<resources>
+    <!-- S1：測試鬧鐘開始時，TalkBack 只朗讀一次 -->
+    <string name="fxu_test_announce_start">測試鬧鐘將在 %1$d 秒後響鈴</string>
+</resources>

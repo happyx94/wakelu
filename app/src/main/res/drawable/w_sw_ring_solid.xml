@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane W4 (R4-S2). The single-stroke switch outline for a see-through card over a KNOWN, uniform wallpaper (Ink.ringStyle
+     SOLID): one 1.5dp stroke on the 48x24dp track's bounds (radius 12dp; outer edge = track edge), white here and tinted
+     at runtime with the see-through text colour (black or white, the estimate pick) via ImageView.setColorFilter, so it
+     reads as part of the text ink rather than a Material-2 focus ring. Drawn only when the bare track would fall below
+     3:1 over the estimated card composite; measured >= 4.5:1 wherever it is drawn (w4-contrast.md).
+     0.1.1 vc11: explicit transparent solid, so the setColorFilter tint can't fill the pill (see w_sw_ring.xml). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <size android:width="48dp" android:height="24dp" />
+    <corners android:radius="12dp" />
+    <solid android:color="@android:color/transparent" />
+    <stroke android:width="1.5dp" android:color="@color/w_switch_halo" />
+</shape>

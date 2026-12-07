@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane P: the zh preview time is 2 dp smaller: 「上午」 leads it (see values/dimens_11pill.xml). -->
+<resources>
+    <dimen name="p11_pv_time">16dp</dimen>
+</resources>

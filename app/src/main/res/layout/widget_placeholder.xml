@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane D / W2. Neutral loading/fallback layout (shown if rendering ever fails): "Open Wakelu" (R2-M5). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:clipToOutline="true">
+    <ImageView android:id="@+id/w_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:src="@drawable/w_bg" android:scaleType="fitXY" android:tint="@color/w_auto_bg"
+        android:importantForAccessibility="no" />
+    <TextView android:id="@+id/w_ph_text" style="@style/W.T.Tk.Body" android:layout_width="match_parent"
+        android:layout_height="match_parent" android:gravity="center" android:padding="8dp" android:maxLines="2"
+        android:textColor="@color/w_auto_text" android:text="@string/w_open_app" />
+</FrameLayout>

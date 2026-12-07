@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane WA (alarm-widget polish, WIDGET_DESIGN_1.1.md e.2 / g). zh-TW twin:
+     values-zh-rTW/strings_11wa.xml (same names). Checked by tools/v10_wa_test.sh (A10) and app2's string count.
+     w11a_pv_*: picker-preview samples (g); the labels themselves are the base w_pv_l1..3 (Work / Gym / Weekend). -->
+<resources>
+    <!-- Next 1x1 with no alarm to show: under the slashed alarm glyph -->
+    <string name="w11a_none">None</string>
+    <string name="w11a_pv_t1">6:30</string>
+    <string name="w11a_pv_t2">8:00</string>
+    <string name="w11a_pv_t3">9:30</string>
+    <string name="w11a_pv_until">in 8\u00A0h 30\u00A0m</string>
+    <string name="w11a_pv_more">+2</string>
+    <string name="w11a_pv_next_top">Work · Tomorrow</string>
+    <string name="w11a_pv_date">Tue, Nov 10</string>
+    <string name="w11a_pv_c1">Tomorrow · Work</string>
+    <string name="w11a_pv_c2">Tomorrow · Gym</string>
+</resources>

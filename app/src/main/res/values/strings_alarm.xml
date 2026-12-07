@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Owned by lane B (alarm core). zh-TW twin: values-zh-rTW/strings_alarm.xml. -->
+<resources>
+    <string name="tone_wakelu">Wakelu</string>
+    <string name="tone_chime">Chime</string>
+    <string name="tone_pulse">Pulse</string>
+    <string name="tone_custom">Custom sound</string>
+    <string name="vibe_basic">Basic call</string>
+    <string name="vibe_heartbeat">Heartbeat</string>
+    <string name="vibe_ticktock">Ticktock</string>
+    <string name="vibe_waltz">Waltz</string>
+
+    <!-- notification channels -->
+    <string name="notif_ch_ringing">Ringing alarms</string>
+    <string name="notif_ch_on_screen">Alarm screen open</string>
+    <string name="notif_ch_on_screen_desc">A quiet copy of the ringing alarm while its full screen is showing, so no pop-up covers it.</string>
+    <string name="notif_ch_ringing_desc">The alarm screen and its Snooze and Dismiss buttons. Wakelu plays the sound itself.</string>
+    <string name="notif_ch_backup">Alarms (backup sound)</string>
+    <string name="notif_ch_backup_desc">Used only if Wakelu can\'t start its alarm player, so an alarm is never silent.</string>
+    <string name="notif_ch_upcoming">Upcoming alarms</string>
+    <string name="notif_ch_upcoming_desc">A quiet heads-up before an alarm, with Skip and Dismiss now.</string>
+    <string name="notif_ch_missed">Missed alarms</string>
+    <string name="notif_ch_missed_desc">Tells you when an alarm couldn\'t ring or rang without an answer.</string>
+
+    <!-- ringing notification -->
+    <string name="notif_ring_title">Alarm</string>
+    <string name="notif_ring_test_title">Test alarm</string>
+    <string name="notif_ring_text">%1$s · %2$s</string>
+    <string name="notif_ring_late">%1$s · rang %2$d min late</string>
+    <string name="notif_ring_placeholder">Alarm is ringing</string>
+    <string name="notif_action_snooze">Snooze</string>
+    <string name="notif_action_dismiss">Dismiss</string>
+    <string name="notif_action_rest">Turn off the rest</string>
+    <string name="notif_emergency_text">An alarm is due. Open Wakelu.</string>
+
+    <!-- upcoming / missed / errors -->
+    <string name="notif_upcoming_title">Upcoming alarm</string>
+    <string name="notif_snoozed_title">Snoozed alarm</string>
+    <string name="notif_upcoming_text">%1$s · %2$s</string>
+    <string name="notif_action_skip">Skip</string>
+    <string name="notif_action_dismiss_now">Dismiss now</string>
+    <string name="notif_missed_title">Missed alarm</string>
+    <string name="notif_missed_text">%1$s · %2$s</string>
+    <string name="notif_missed_noanswer">%1$s · rang with no answer</string>
+    <string name="notif_sched_error_title">An alarm couldn\'t be scheduled</string>
+    <string name="notif_sched_error_text">Open Wakelu and check %1$s.</string>
+    <string name="notif_store_error_title">Couldn\'t read your alarms</string>
+    <string name="notif_store_error_text">Some alarms may be missing or out of date. Open Wakelu and check your list.</string>
+
+    <!-- ringing screen -->
+    <string name="ring_default_label">Alarm</string>
+    <string name="ring_test_label">Test alarm</string>
+    <string name="ring_snooze">Snooze %1$d min</string>
+    <string name="ring_swipe_hint">Swipe to dismiss</string>
+    <string name="ring_dismiss">Dismiss</string>
+    <string name="ring_dismiss_desc">Dismiss alarm. Drag the circle outward, or double-tap.</string>
+    <string name="ring_late">Rang %1$d min late — the phone was busy or asleep</string>
+    <string name="ring_series">%1$d of %2$d</string>
+    <string name="ring_snoozed_note">Snoozed alarm</string>
+    <string name="ring_rest">Turn off the rest (%1$d left)</string>
+    <string name="ring_test_note">Swipe to finish</string>
+    <string name="ring_silent_note">Silent alarm (volume 0)</string>
+    <string name="ring_snoozed_toast">Snoozed until %1$s</string>
+    <string name="ring_queued_note">Another alarm is waiting</string>
+
+    <!-- AlarmClock intents -->
+    <!-- 0.1.1 lane A2 (R1 N4): the reply says when it really rings (%2$s = Fmt.until, "in 6 h 12 min") -->
+    <string name="intent_alarm_set_in">Alarm set for %1$s, %2$s</string>
+    <string name="intent_alarm_cant_ring">Saved the %1$s alarm, but it can\'t ring yet. Open %2$s to check it.</string>
+    <string name="intent_no_ringing">No alarm is ringing</string>
+    <string name="intent_cannot_snooze">This alarm can\'t be snoozed</string>
+    <string name="intent_snoozed">Snoozed for %1$d min</string>
+    <string name="intent_dismissed">Alarm dismissed</string>
+    <string name="intent_no_match">No matching alarm</string>
+
+    <!-- custom accessibility actions on the ring screen -->
+    <item type="id" name="ring_action_snooze" />
+    <item type="id" name="ring_action_dismiss" />
+    <!-- Alarm check (AlarmHealth) -->
+    <string name="h_fix_allow">Allow</string>
+    <string name="h_fix_open">Open settings</string>
+    <string name="h_fix_turn_on">Turn on</string>
+    <string name="h_notif_ok_t">Notifications are on</string>
+    <string name="h_notif_fail_t">Notifications are off</string>
+    <string name="h_notif_d">Needed for the alarm screen over the lock screen, its Snooze and Dismiss buttons, and missed-alarm notices.</string>
+    <string name="h_channel_t">Alarm screen notifications are blocked</string>
+    <string name="h_channel_d">The “Ringing alarms” category is off or lowered, so the alarm screen can\'t appear. Set it to show pop-ups.</string>
+    <string name="h_exact_ok_t">Alarms ring on time</string>
+    <string name="h_exact_fail_t">Exact alarms are off</string>
+    <string name="h_exact_d">Without “Alarms &amp; reminders” Android may delay alarms by many minutes.</string>
+    <string name="h_fsi_ok_t">Alarm screen can open over the lock screen</string>
+    <string name="h_fsi_warn_t">Full-screen alarm screen is off</string>
+    <string name="h_fsi_d">Without it the alarm still sounds, but shows only as a notification instead of the full alarm screen.</string>
+    <string name="h_batt_ok_t">Battery optimization won\'t hold alarms back</string>
+    <string name="h_batt_warn_t">Battery optimization is on</string>
+    <string name="h_batt_d">Alarms are exempt from Android\'s battery saving, but some phones add their own limits. Allowing unrestricted use is the safest setting.</string>
+    <string name="h_bg_ok_t">Background use is allowed</string>
+    <string name="h_bg_fail_t">Background use is restricted</string>
+    <string name="h_bg_d">A restricted app can be stopped before its alarm. Open the app\'s battery setting and choose Unrestricted.</string>
+    <string name="h_vol_ok_t">Alarm volume is up</string>
+    <string name="h_vol_zero_t">Alarm volume is off</string>
+    <string name="h_vol_low_t">Alarm volume is very low</string>
+    <string name="h_vol_d">The phone\'s alarm volume is at %1$d%%. Each alarm\'s own volume is a share of this.</string>
+    <string name="h_dnd_ok_t">Do Not Disturb lets alarms through</string>
+    <string name="h_dnd_fail_t">Do Not Disturb is silencing alarms</string>
+    <string name="h_dnd_d">Do Not Disturb is set so alarms can\'t ring. Allow alarms in its settings.</string>
+    <!-- 0.1.1 lane A2: per-maker variants (zh-TW differs on Samsung; English is "Do Not Disturb" everywhere) -->
+    <string name="h_dnd_ok_t_samsung">@string/h_dnd_ok_t</string>
+    <string name="h_dnd_fail_t_samsung">@string/h_dnd_fail_t</string>
+    <string name="h_dnd_d_samsung">@string/h_dnd_d</string>
+    <string name="h_sam_t">Samsung: add to Never sleeping apps</string>
+    <string name="h_sam_d">Samsung can put apps to sleep. Go to Settings › Battery › Background usage limits › Never sleeping apps, tap +, and add %1$s. (Older One UI: Settings › Battery and device care › Battery. Names vary by model and One UI version — if you can\'t find it, search Settings for “sleeping”.)</string>
+    <string name="h_mi_auto_t">Xiaomi: turn on Autostart</string>
+    <string name="h_mi_auto_d">Go to Settings › Apps › Manage apps › %1$s and turn on Autostart, so alarms come back after a restart.</string>
+    <string name="h_mi_batt_t">Xiaomi: no battery restrictions</string>
+    <string name="h_mi_batt_d">Go to Settings › Apps › Manage apps › %1$s › Battery saver and choose No restrictions.</string>
+    <string name="h_manual_done_d">Marked as done. %1$s</string>
+</resources>

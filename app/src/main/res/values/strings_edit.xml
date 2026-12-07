@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane C2: edit / add alarm screen. Traditional Chinese (Taiwan) in values-zh-rTW/strings_edit.xml. -->
+<resources>
+    <string name="edit_title_new">Add alarm</string>
+    <string name="edit_title_edit">Edit alarm</string>
+    <string name="edit_cancel">Cancel</string>
+    <string name="edit_save">Save</string>
+    <string name="edit_done">Done</string>
+    <string name="edit_more">More options</string>
+    <string name="edit_off">Off</string>
+    <string name="edit_missing">This alarm was deleted.</string>
+    <string name="edit_save_failed">Couldn\'t save the alarm. Try again.</string>
+
+    <!-- Time picker (TalkBack) -->
+    <string name="edit_a11y_hour">Hour</string>
+    <string name="edit_a11y_minute">Minute</string>
+    <string name="edit_a11y_ampm">AM or PM</string>
+    <string name="edit_a11y_type_hour">Type the hour</string>
+    <string name="edit_a11y_type_minute">Type the minutes</string>
+    <plurals name="edit_a11y_hour_value">
+        <item quantity="one">%d o\'clock</item>
+        <item quantity="other">%d o\'clock</item>
+    </plurals>
+    <plurals name="edit_a11y_minute_value">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+
+    <!-- Countdown header -->
+    <string name="edit_wont_ring_short">This alarm won\'t ring at this time</string>
+    <string name="edit_wont_ring">This time has already passed. Pick a later time or another day.</string>
+    <string name="edit_group_off_line">Group \u201c%1$s\u201d is off, so this alarm won\'t ring</string>
+    <string name="edit_series_summary">%1$s, then %3$d more, every %2$d min (until %4$s)</string>
+
+    <!-- Repeat / date -->
+    <string name="edit_repeat_every_day">Every day</string>
+    <string name="edit_repeat_weekdays">Every weekday</string>
+    <string name="edit_repeat_weekends">Every weekend</string>
+    <string name="edit_repeat_days">Every %1$s</string>
+    <string name="edit_date_today">Today · %1$s</string>
+    <string name="edit_date_tomorrow">Tomorrow · %1$s</string>
+    <string name="edit_pick_date">Pick a date</string>
+    <string name="edit_clear_date">Clear date</string>
+    <string name="edit_label_hint">Alarm name</string>
+
+    <!-- Sound / volume / vibration -->
+    <string name="edit_sound">Alarm sound</string>
+    <string name="edit_sound_bundled">Wakelu sounds</string>
+    <string name="edit_sound_default">%1$s (default)</string>
+    <string name="edit_sound_custom">Custom sound</string>
+    <string name="edit_sound_custom_sub">Current sound</string>
+    <string name="edit_sound_system">System alarm sounds</string>
+    <string name="edit_sound_system_sub">Sounds that came with your phone</string>
+    <string name="edit_sound_file">From my files</string>
+    <string name="edit_sound_file_sub">Music or any audio file on this phone</string>
+    <string name="edit_sound_failed">Couldn\'t use that file. Pick another one.</string>
+    <string name="edit_no_picker">No app on this phone can pick sounds.</string>
+    <string name="edit_volume">Volume</string>
+    <string name="edit_volume_value">%1$d%%</string>
+    <string name="edit_volume_silent">This alarm will ring silently (screen only)</string>
+    <string name="edit_vibration">Vibration</string>
+    <string name="edit_vibration_pattern">Vibration pattern</string>
+
+    <!-- Snooze / gradual / ring again -->
+    <string name="edit_snooze">Snooze</string>
+    <string name="edit_interval">Interval</string>
+    <string name="edit_repeat">Repeat</string>
+    <string name="edit_snooze_value">%1$s, %2$s</string>
+    <string name="edit_snooze_unlimited">Forever</string>
+    <plurals name="edit_minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <plurals name="edit_seconds">
+        <item quantity="one">%d second</item>
+        <item quantity="other">%d seconds</item>
+    </plurals>
+    <plurals name="edit_times">
+        <item quantity="one">%d time</item>
+        <item quantity="other">%d times</item>
+    </plurals>
+    <string name="edit_gradual">Gradual volume</string>
+    <string name="edit_gradual_note">Starts quietly and gets louder until it reaches the alarm\'s volume.</string>
+    <string name="edit_series">Ring again</string>
+    <string name="edit_series_note">After you dismiss it, the alarm rings again a few more times, so you don\'t fall back asleep. You can stop the rest from the ring screen.</string>
+    <string name="edit_series_value">%2$d more, every %1$d min</string>
+    <string name="edit_series_times">More rings</string>
+    <plurals name="edit_more_rings">
+        <item quantity="one">%d more time</item>
+        <item quantity="other">%d more times</item>
+    </plurals>
+
+    <!-- Group -->
+    <string name="edit_group">Group</string>
+    <string name="edit_group_none">None</string>
+    <string name="edit_group_off_sub">%1$s (group is off)</string>
+    <string name="edit_group_is_off">Group is off</string>
+    <string name="edit_group_new">New group…</string>
+    <string name="edit_group_new_title">New group</string>
+    <string name="edit_group_name_hint">Group name</string>
+    <string name="edit_group_create">Create</string>
+    <string name="edit_group_new_sub">%1$s (new)</string>
+    <string name="edit_group_new_pending">Created when you save</string>
+
+    <!-- This alarm: skip next / pause until -->
+    <string name="edit_this_alarm">This alarm</string>
+    <string name="edit_this_alarm_off">Turn the alarm on to skip a ring or pause it.</string>
+    <string name="edit_this_alarm_locked">Save your time changes first to skip a ring or pause this alarm.</string>
+    <string name="edit_this_alarm_group_off">Group \u201c%1$s\u201d is off, so there is no ring to skip.</string>
+    <string name="edit_skip_title">Skip %1$s</string>
+    <string name="edit_skip_title_plain">Skip next ring</string>
+    <string name="edit_skip_sub">Only that one ring. The alarm stays on.</string>
+    <string name="edit_skip_btn">Skip</string>
+    <string name="edit_skipping_title">Skipping %1$s</string>
+    <string name="edit_skipping_sub">Next ring: %1$s</string>
+    <string name="edit_undo">Undo</string>
+    <string name="edit_skipped_toast">Skipping %1$s</string>
+    <string name="edit_skip_none">There is no ring to skip.</string>
+    <string name="edit_pause_title">Pause until…</string>
+    <string name="edit_pause_sub">For holidays: no rings until the date you pick.</string>
+    <string name="edit_paused_title">Paused until %1$s</string>
+    <string name="edit_paused_sub">Rings again from that day.</string>
+    <string name="edit_resume">Resume</string>
+    <string name="edit_paused_toast">Paused until %1$s</string>
+    <string name="edit_resumed_toast">Alarm resumed</string>
+
+    <!-- Save / discard / delete -->
+    <string name="edit_toast_set">Alarm set for %1$s from now</string>
+    <string name="edit_toast_saved">Alarm saved</string>
+    <string name="edit_toast_group_off">Alarm saved. Group \u201c%1$s\u201d is off, so it won\'t ring until you turn the group on.</string>
+    <string name="edit_dur_now">less than a minute</string>
+    <string name="edit_dur_m">%1$d min</string>
+    <string name="edit_dur_h">%1$d h</string>
+    <string name="edit_dur_hm">%1$d h %2$d min</string>
+    <string name="edit_dur_d">%1$d days</string>
+    <string name="edit_dur_dh">%1$d days %2$d h</string>
+    <string name="edit_discard_title">Discard changes?</string>
+    <string name="edit_discard_body">The changes you made to this alarm won\'t be saved.</string>
+    <string name="edit_keep_editing">Keep editing</string>
+    <string name="edit_discard">Discard</string>
+    <string name="edit_delete">Delete alarm</string>
+    <string name="edit_delete_title">Delete this alarm?</string>
+    <string name="edit_delete_body">You can\'t undo this.</string>
+    <string name="edit_deleted">Alarm deleted</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.2.0 fix lane F8 — 繁體中文（台灣）. -->
+<resources>
+    <string name="x02f8_added">有新的要求加入，允許前請先確認所有要求。</string>
+    <string name="x02f8_earlier_expired">先前的要求已過期，沒有任何變更。</string>
+</resources>

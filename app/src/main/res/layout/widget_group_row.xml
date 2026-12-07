@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane D / W2 / W3. One row of the Alarms widget's Groups block (W3: the block comes AFTER the alarm rows, so groups
+     never split the ring order; the old group-section headers are gone). The block's first row carries the block start:
+     12dp space, 1dp divider (dropped when no alarm row is above it) and the 28dp "Groups" title; every row is a 40dp
+     line: group name (14sp, text) .. "3 alarms" (12sp, text2) [group switch slot]. Line height is set from code
+     (WidgetAlarms.groupH). Switch focusable=false (QA vc2 Step 7 a). Divider is a FrameLayout: a bare <View> is not
+     allowed in RemoteViews (QA EMU vc3 B12 "Couldn't add widget."). Shadow copy generated.
+     W4 (R4-M1): the Switch draws a full 48x24dp track flush in its 48dp slot (padding 0); the divider now runs to the
+     body's end (no marginEnd), i.e. it ends on the switch column's end, 6dp from the card edge (body paddingEnd 6dp in M/L;
+     vc6: 8dp).
+     1.1 lane WA (WIDGET_DESIGN_1.1 e.3): no dividers — the block starts with 8 dp of space (w_grp_div stays, always
+     GONE, so a recycled 1.0 view can't keep one); title and name W.T.Tk.Label (13 medium), the count W.T.Tk.Small. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/w_grp" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:paddingTop="8dp">
+    <FrameLayout android:id="@+id/w_grp_div" android:layout_width="match_parent" android:layout_height="1dp"
+        android:importantForAccessibility="no" />
+    <TextView android:id="@+id/w_grp_title" style="@style/W.T.Tk.Label" android:layout_width="match_parent"
+        android:layout_height="28dp" android:gravity="start|bottom" android:paddingBottom="4dp"
+        android:visibility="gone" />
+    <LinearLayout android:id="@+id/w_grp_line" android:layout_width="match_parent" android:layout_height="40dp"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:id="@+id/w_grp_name" style="@style/W.T.Tk.Label" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1" />
+        <TextView android:id="@+id/w_grp_sum" style="@style/W.T.Tk.Small" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_marginStart="8dp" android:layout_marginEnd="8dp" />
+        <FrameLayout android:layout_width="48dp" android:layout_height="match_parent">
+            <!-- 1.1.1: the switch is its own RemoteViews (widget_sw) with a per-row id, added here by WidgetRows -->
+            <FrameLayout android:id="@+id/w_grp_swslot" android:layout_width="48dp" android:layout_height="match_parent" />
+            <ImageView android:id="@+id/w_grp_ring" android:layout_width="48dp" android:layout_height="24dp"
+                android:layout_gravity="center" android:src="@drawable/w_sw_ring" android:scaleType="fitXY"
+                android:importantForAccessibility="no" android:visibility="gone" />
+            <ImageView android:id="@+id/w_grp_locked" android:layout_width="48dp" android:layout_height="24dp"
+                android:layout_gravity="center" android:src="@drawable/w_sw_locked" android:scaleType="fitXY"
+                android:visibility="gone" />
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

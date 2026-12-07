@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 "Clocks" runtime (lane A1): timer / stopwatch notifications, the Time's up screen, timer intents. -->
+<resources>
+    <!-- notification channels -->
+    <string name="clocks_a_ch_timers">Running timers</string>
+    <string name="clocks_a_ch_timers_desc">Time left on each running or paused timer.</string>
+    <string name="clocks_a_ch_done">Timer done</string>
+    <string name="clocks_a_ch_done_desc">Rings when a timer reaches zero. The sound and volume come from Wakelu\'s timer settings.</string>
+    <string name="clocks_a_ch_stopwatch">Stopwatch</string>
+    <string name="clocks_a_ch_stopwatch_desc">The running or paused stopwatch.</string>
+    <string name="clocks_a_ch_missed">Missed timers</string>
+    <string name="clocks_a_ch_missed_desc">Timers that rang without being stopped, or came due when they couldn\'t ring. Sounds once if a timer never got to ring.</string>
+
+    <!-- timers -->
+    <string name="clocks_a_timer">Timer</string>
+    <string name="clocks_a_timer_untitled">%1$s timer</string>
+    <string name="clocks_a_times_up">Time\'s up</string>
+    <string name="clocks_a_times_up_more">Time\'s up · %1$d more ringing</string>
+    <string name="clocks_a_notif_paused">Paused · %1$s left</string>
+    <string name="clocks_a_paused_chip">Paused</string>
+    <string name="clocks_a_notif_round">Round %1$d of %2$d</string>
+    <string name="clocks_a_notif_round_endless">Round %1$d</string>
+    <string name="clocks_a_more_text">Open Wakelu to see every timer</string>
+    <plurals name="clocks_a_more_timers">
+        <item quantity="one">%d more timer running</item>
+        <item quantity="other">%d more timers running</item>
+    </plurals>
+
+    <!-- stopwatch -->
+    <string name="clocks_a_stopwatch">Stopwatch</string>
+    <string name="clocks_a_sw_paused">Paused at %1$s</string>
+    <plurals name="clocks_a_laps">
+        <item quantity="one">%d lap</item>
+        <item quantity="other">%d laps</item>
+    </plurals>
+
+    <!-- spoken durations (TalkBack) -->
+    <plurals name="clocks_a_hours">
+        <item quantity="one">%d hour</item>
+        <item quantity="other">%d hours</item>
+    </plurals>
+    <plurals name="clocks_a_minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <plurals name="clocks_a_seconds">
+        <item quantity="one">%d second</item>
+        <item quantity="other">%d seconds</item>
+    </plurals>
+
+    <!-- actions -->
+    <string name="clocks_a_action_pause">Pause</string>
+    <string name="clocks_a_action_resume">Resume</string>
+    <string name="clocks_a_action_add_minute">+1 min</string>
+    <string name="clocks_a_action_stop">Stop</string>
+    <string name="clocks_a_action_stop_all">Stop all</string>
+    <string name="clocks_a_action_restart">Restart</string>
+    <string name="clocks_a_action_reset">Reset</string>
+    <string name="clocks_a_action_lap">Lap</string>
+    <string name="clocks_a_action_allow_full_screen">Allow full screen</string>
+
+    <!-- Time's up screen, TalkBack -->
+    <string name="clocks_a_ring_cd">%1$s. Time\'s up.</string>
+    <string name="clocks_a_cd_add_minute">Add 1 minute to %1$s</string>
+    <string name="clocks_a_cd_restart">Restart %1$s</string>
+    <string name="clocks_a_cd_stop">Stop %1$s</string>
+
+    <!-- missed -->
+    <string name="clocks_a_missed_title">Missed timer</string>
+    <string name="clocks_a_missed_text">%1$s rang without being stopped and was turned off.</string>
+    <string name="clocks_a_missed_text_unheard">%1$s went off but couldn\'t ring in time.</string>
+    <!-- store error (R1-N4) -->
+    <string name="clocks_a_store_error_title">Couldn\'t save your timers</string>
+    <string name="clocks_a_store_error_text">Your latest timer change may be lost if Wakelu closes. Open Wakelu and check your timers.</string>
+    <!-- read error (FX4, REL-S1): the saved timers couldn't be read at start -->
+    <string name="clocks_a_read_error_title">Couldn\'t read your timers</string>
+    <string name="clocks_a_read_error_text">Some timers may be missing or out of date. Open Wakelu and check your timers.</string>
+
+    <!-- timer intents from other apps -->
+    <string name="clocks_a_toast_started">Timer started · %1$s</string>
+    <string name="clocks_a_toast_not_started">Couldn\'t start the timer</string>
+    <string name="clocks_a_toast_bad_length">That timer length isn\'t supported (1 second to 99:59:59).</string>
+</resources>

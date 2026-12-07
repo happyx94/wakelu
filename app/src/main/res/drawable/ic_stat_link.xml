@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu (Lu Labs). Wakelu Link status-bar icon (L6, Nov 9 2026): a chain-link glyph drawn by hand — two open
+     links and the bar that joins them, tilted 45 degrees. 24 dp, white on transparent, 2-unit round-capped strokes = the
+     weight of ic_stat_alarm's bells; the drawing stays inside x/y 4..20 (status-icon live area 2..22). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <group android:rotation="-45" android:pivotX="12" android:pivotY="12">
+        <path
+            android:name="link_left"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M10,8.5L7,8.5A3.5,3.5 0,0 0 7,15.5L10,15.5" />
+        <path
+            android:name="link_right"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M14,8.5L17,8.5A3.5,3.5 0,0 1 17,15.5L14,15.5" />
+        <path
+            android:name="bar"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:pathData="M8.5,12L15.5,12" />
+    </group>
+</vector>

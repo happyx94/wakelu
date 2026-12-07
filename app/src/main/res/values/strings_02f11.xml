@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.2.0 fix lane F11 (QA HyperOS vc13 NIT-2): the Next alarm widget's ONE TalkBack rule, at every size and in
+     every case (WidgetCues.nextDesc). EN + zh-TW (values-zh-rTW/strings_02f11.xml). %1$s = the time it shows ("9:30 PM";
+     zh: X02Fmt.obj, so 「明天 21:30」 but 「明天下午 9:30」), %2$s = its day ("tomorrow", "Thu", "Fri, Nov 27"). -->
+<resources>
+    <!-- no label, no cue: "Next alarm: tomorrow 9:30 PM. Edit" -->
+    <string name="x02f11_next_desc">Next alarm: %2$s %1$s. Edit</string>
+    <!-- with the alarm's label (%3$s): "Next alarm: tomorrow 9:30 PM, Gym. Edit" -->
+    <string name="x02f11_next_desc_l">Next alarm: %2$s %1$s, %3$s. Edit</string>
+    <!-- with its cue (%3$s: "Skipped 6:00 AM", "Skips today · day off", "Snoozed", "Off"): "Next alarm: Thu 9:00 AM.
+         Skipped 6:00 AM. Edit" -->
+    <string name="x02f11_next_desc_c">Next alarm: %2$s %1$s. %3$s. Edit</string>
+    <!-- label (%3$s) and cue (%4$s): "Next alarm: tomorrow 9:30 PM, Gym. Skips today · day off. Edit" -->
+    <string name="x02f11_next_desc_lc">Next alarm: %2$s %1$s, %3$s. %4$s. Edit</string>
+</resources>

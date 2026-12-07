@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.0 lane FXC (Link carry-overs, Nov 10 2026). zh-TW twin: values-zh-rTW/strings_10fxc.xml (same names,
+     same placeholders; the Link JVM test checks both, LinkCopy.fxcKeys). Sentences as in strings_link.xml: %1$s = agent
+     name, %2$s = the alarm, %3$s = extra. -->
+<resources>
+    <!-- Link screen push line (QE1 NIT-1: while the push state is still unknown; SHOULD-R1: push works but this phone
+         may hold it back in the background, so the periodic check stays at 30 min, PushTrust) -->
+    <string name="fxc_link_push_checking">Checking whether instant updates work on this phone…</string>
+    <string name="fxc_link_push_unsure">Instant updates may not reach this phone in the background, so Wakelu also checks for agent changes when you open it and every 30 minutes.</string>
+    <!-- QR2 NIT-R1: a rename says the new name -->
+    <string name="fxc_done_label">%1$s renamed the %2$s alarm to “%3$s”</string>
+    <!-- UX R4-16: a labelled alarm inside a sentence: 6:30 AM “Gym” -->
+    <string name="fxc_alarm_named">%1$s “%2$s”</string>
+    <!-- QR2 NIT-R3: days-off sentences when the range is unknown (no bare colon) -->
+    <string name="fxc_done_daysoff_add">%1$s added days off</string>
+    <string name="fxc_done_daysoff_remove">%1$s removed days off</string>
+    <string name="fxc_want_daysoff_add">%1$s wants to add days off</string>
+    <string name="fxc_want_daysoff_remove">%1$s wants to remove days off</string>
+    <string name="fxc_ask_daysoff_add">%1$s asked to add days off</string>
+    <string name="fxc_ask_daysoff_remove">%1$s asked to remove days off</string>
+    <!-- QR2 NIT-R4: why Undo did not work (text under "Couldn't undo this change") -->
+    <string name="fxc_undo_why_gone">The alarm no longer exists.</string>
+    <string name="fxc_undo_why_range">Those days off are no longer set.</string>
+    <string name="fxc_undo_why_done">This change was already undone.</string>
+    <string name="fxc_undo_why_old">This change is no longer in Agent activity.</string>
+    <string name="fxc_undo_why_cant">This kind of change can\'t be undone.</string>
+    <!-- UX U1-17: Change access, what each level allows -->
+    <string name="fxc_level_view_sub">Sees your alarms; changes nothing</string>
+    <string name="fxc_level_edit_own_sub">Adds alarms and changes only the ones it made</string>
+    <string name="fxc_level_full_sub">Changes any alarm and your days off; risky changes still need your Allow</string>
+</resources>

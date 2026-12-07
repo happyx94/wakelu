@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane U2: the Undo snackbar (inverse surface, One UI style). Contrast: record.md FINAL. -->
+<resources>
+    <color name="clocks_u2_snack_bg">#2B2B30</color>
+    <color name="clocks_u2_snack_text">#F5F5F7</color>
+    <color name="clocks_u2_snack_action">#8EB8FF</color>
+</resources>

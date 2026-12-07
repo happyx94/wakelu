@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane WA (WIDGET_DESIGN_1.1 e.2 1x1): the Next 1x1's container circle (diameter min(w, h) - 4, set by
+     WidgetNext.one / empty). White: filled CONTAINER by Ink.fill, alpha = the card transparency. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <solid android:color="#FFFFFFFF" />
+</shape>

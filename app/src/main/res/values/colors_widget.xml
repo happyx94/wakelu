@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Owned by lane D (widgets); 1.1 lane T: the colour ROLES now live in colors_widget_11.xml (w_<mode>_<role>, generated
+     from tokens.json, checked by the v10-wtheme JVM suite). This file keeps the 1.0 names working:
+     w_light_* = the Wakelu day palette, w_dark_* = Wakelu night, w_auto_bg / w_wall_bg = the auto / wall card
+     (w_auto_text, w_wall_accent, ... are role names themselves and are defined in colors_widget_11.xml). Plus the
+     non-role colours: switch outline / locked overlay, see-through text, shadow. -->
+<resources>
+    <!-- 1.0 names -> 1.1 roles -->
+    <color name="w_light_bg">@color/w_day_card</color>
+    <color name="w_light_text">@color/w_day_text</color>
+    <color name="w_light_text2">@color/w_day_text2</color>
+    <color name="w_light_accent">@color/w_day_accent</color>
+    <color name="w_light_warn">@color/w_day_warn</color>
+    <color name="w_light_warn_bg">@color/w_day_warn_bg</color>
+    <color name="w_light_divider">@color/w_day_divider</color>
+    <color name="w_dark_bg">@color/w_night_card</color>
+    <color name="w_dark_text">@color/w_night_text</color>
+    <color name="w_dark_text2">@color/w_night_text2</color>
+    <color name="w_dark_accent">@color/w_night_accent</color>
+    <color name="w_dark_warn">@color/w_night_warn</color>
+    <color name="w_dark_warn_bg">@color/w_night_warn_bg</color>
+    <color name="w_dark_divider">@color/w_night_divider</color>
+    <color name="w_auto_bg">@color/w_auto_card</color>
+    <color name="w_wall_bg">@color/w_wall_card</color>
+    <!-- W3: the see-through switch outline (drawable/w_sw_ring.xml): black outside, white inside -->
+    <color name="w_switch_edge">#FF000000</color>
+    <color name="w_switch_halo">#FFFFFFFF</color>
+    <!-- 1.1 lane T (spec b.5): the group-off switch picture (drawable/w_sw_locked.xml): an OFF switch in sw_off_outline at
+         38 % alpha (#61 = 97/255). The drawable carries this alpha; Ink.switchSlot tints it with the mode's
+         sw_off_outline (ImageView.setColorFilter, SRC_ATOP keeps the 38 %). Untinted it shows the day outline. Disabled
+         control: exempt from WCAG 1.4.11 (as 1.0). -->
+    <color name="w_switch_locked">#616C7286</color>
+    <!-- See-through text (transparency > 10%, WidgetPalette.T_SEE): pure black or pure white. White (+ the *_sh shadow)
+         whenever the wallpaper hints are unknown/mixed or its colors spread > 0.3 in luminance (R2-S4). -->
+    <color name="w_see_dark">#FF000000</color>
+    <color name="w_see_light">#FFFFFFFF</color>
+    <!-- hairline under see-through text (group dividers): white or black at low alpha, decorative -->
+    <color name="w_see_divider_on_dark">#40FFFFFF</color>
+    <color name="w_see_divider_on_light">#33000000</color>
+    <!-- text shadow for the *_sh layouts (white text over wallpaper) -->
+    <color name="w_shadow">#B3000000</color>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane C1 kit: One UI rounded card (db_surface, 26dp corners). Code uses Ui.card()/Ui.cardBg(); XML layouts can use this. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/db_surface" />
+    <corners android:radius="@dimen/db_card_radius" />
+</shape>

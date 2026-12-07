@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane WC: the clocks widgets' picker-preview samples (WIDGET_DESIGN_1.1 §g), static text only (digits and
+     AM/PM are strings, never a TextClock: R2-S6). Home is a US Pacific city at 8:12 AM, so London is +8 h and Taipei +16 h
+     (tomorrow). The marker strings follow the 0.4 preview rule: EN after the digits, zh-TW 上午 / 下午 before them. -->
+<resources>
+    <string name="wc11_pv_t1">Pasta</string>
+    <string name="wc11_pv_t1_time">8:14</string>
+    <string name="wc11_pv_t2_line">Paused · Tea</string>
+    <string name="wc11_pv_t2_time">2:50</string>
+    <string name="wc11_pv_sw_line">Lap 4 · 2:32</string>
+    <string name="wc11_pv_sw_time">43:18</string>
+    <string name="wc11_pv_c1">London</string>
+    <string name="wc11_pv_c1_day">Today · +8 h</string>
+    <string name="wc11_pv_c1_time">4:12</string>
+    <string name="wc11_pv_c1_mark_pre">""</string>
+    <string name="wc11_pv_c1_mark_post">" PM"</string>
+    <string name="wc11_pv_c2">Taipei</string>
+    <string name="wc11_pv_c2_day">Tomorrow · +16 h</string>
+    <string name="wc11_pv_c2_time">12:12</string>
+    <string name="wc11_pv_c2_mark_pre">""</string>
+    <string name="wc11_pv_c2_mark_post">" AM"</string>
+</resources>

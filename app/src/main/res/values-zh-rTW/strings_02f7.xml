@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.2.0 fix lane F7 (UX review R6) — 繁體中文（台灣）. -->
+<resources>
+    <string name="x02f7_hour_c">%2$s%1$d點</string>
+    <string name="x02f7_skipped_t">已略過%1$s</string>
+    <string name="x02f7_next_skip_desc">下一個鬧鐘：%2$s %1$s。%3$s。編輯</string>
+    <string name="x02f7_next_skip_desc_l">下一個鬧鐘：%2$s %1$s，%3$s。%4$s。編輯</string>
+    <string name="x02f7_do_next_day">下個休假日：%1$s</string>
+</resources>

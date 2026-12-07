@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 「時鐘」執行層（lane A1）：計時器／碼錶通知、時間到畫面、其他 App 的計時器指令。繁體中文（台灣）。 -->
+<resources>
+    <string name="clocks_a_ch_timers">進行中的計時器</string>
+    <string name="clocks_a_ch_timers_desc">每個進行中或暫停的計時器還剩多少時間。</string>
+    <string name="clocks_a_ch_done">計時器時間到</string>
+    <string name="clocks_a_ch_done_desc">計時器歸零時響鈴。鈴聲和音量依照晨曦時鐘的計時器設定。</string>
+    <string name="clocks_a_ch_stopwatch">碼錶</string>
+    <string name="clocks_a_ch_stopwatch_desc">計時中或暫停的碼錶。</string>
+    <string name="clocks_a_ch_missed">錯過的計時器</string>
+    <string name="clocks_a_ch_missed_desc">響鈴後沒有被停止，或到時無法響鈴的計時器。從未響過鈴的計時器會提醒一次。</string>
+
+    <string name="clocks_a_timer">計時器</string>
+    <string name="clocks_a_timer_untitled">%1$s 計時器</string>
+    <string name="clocks_a_times_up">時間到</string>
+    <string name="clocks_a_times_up_more">時間到 · 還有 %1$d 個在響</string>
+    <string name="clocks_a_notif_paused">已暫停 · 還剩 %1$s</string>
+    <string name="clocks_a_paused_chip">暫停</string>
+    <string name="clocks_a_notif_round">第 %1$d/%2$d 輪</string>
+    <string name="clocks_a_notif_round_endless">第 %1$d 輪</string>
+    <string name="clocks_a_more_text">開啟晨曦時鐘查看所有計時器</string>
+    <plurals name="clocks_a_more_timers">
+        <item quantity="other">還有 %d 個計時器進行中</item>
+    </plurals>
+
+    <string name="clocks_a_stopwatch">碼錶</string>
+    <string name="clocks_a_sw_paused">暫停於 %1$s</string>
+    <plurals name="clocks_a_laps">
+        <item quantity="other">%d 圈</item>
+    </plurals>
+
+    <plurals name="clocks_a_hours">
+        <item quantity="other">%d 小時</item>
+    </plurals>
+    <plurals name="clocks_a_minutes">
+        <item quantity="other">%d 分鐘</item>
+    </plurals>
+    <plurals name="clocks_a_seconds">
+        <item quantity="other">%d 秒</item>
+    </plurals>
+
+    <string name="clocks_a_action_pause">暫停</string>
+    <string name="clocks_a_action_resume">繼續</string>
+    <string name="clocks_a_action_add_minute">+1 分鐘</string>
+    <string name="clocks_a_action_stop">停止</string>
+    <string name="clocks_a_action_stop_all">全部停止</string>
+    <string name="clocks_a_action_restart">重新開始</string>
+    <string name="clocks_a_action_reset">重設</string>
+    <string name="clocks_a_action_lap">分圈</string>
+    <string name="clocks_a_action_allow_full_screen">允許全螢幕</string>
+
+    <string name="clocks_a_ring_cd">%1$s。時間到。</string>
+    <string name="clocks_a_cd_add_minute">%1$s 加 1 分鐘</string>
+    <string name="clocks_a_cd_restart">重新開始 %1$s</string>
+    <string name="clocks_a_cd_stop">停止 %1$s</string>
+
+    <string name="clocks_a_missed_title">錯過的計時器</string>
+    <string name="clocks_a_missed_text">%1$s 響鈴後沒有被停止，已自動關閉。</string>
+    <string name="clocks_a_missed_text_unheard">%1$s 已到時間，但沒能及時響鈴。</string>
+    <!-- 儲存失敗（R1-N4） -->
+    <string name="clocks_a_store_error_title">無法儲存你的計時器</string>
+    <string name="clocks_a_store_error_text">晨曦時鐘關閉後，最近一次的計時器變更可能會遺失。請開啟晨曦時鐘檢查計時器。</string>
+    <!-- 讀取失敗（FX4，REL-S1） -->
+    <string name="clocks_a_read_error_title">無法讀取你的計時器</string>
+    <string name="clocks_a_read_error_text">部分計時器可能遺失或不是最新的。請開啟晨曦時鐘檢查計時器。</string>
+
+    <string name="clocks_a_toast_started">已開始計時：%1$s</string>
+    <string name="clocks_a_toast_not_started">無法開始計時</string>
+    <string name="clocks_a_toast_bad_length">不支援這個計時長度（1 秒到 99:59:59）。</string>
+</resources>

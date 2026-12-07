@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane C1 kit dimensions (same values the code kit uses; for any XML layouts). -->
+<resources>
+    <dimen name="db_card_radius">26dp</dimen>
+    <dimen name="db_gutter">12dp</dimen>
+    <dimen name="db_row_min">64dp</dimen>
+    <dimen name="db_touch">48dp</dimen>
+    <dimen name="db_bar_h">56dp</dimen>
+    <dimen name="db_row_pad_start">20dp</dimen>
+    <dimen name="db_row_pad_end">16dp</dimen>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane W: the Stopwatch widget's main block, ROW form (1-row and wide sizes): small line ("Stopwatch",
+     "Paused · 3 laps" or the live "Lap 4 · 00:12" Chronometer), the time (count-up Chronometer while running; static
+     "05:12" + ".34" when paused / reset), buttons at the end (Lap / Reset, then Start / Pause / Resume). 1.1 lane WC
+     (§e.6): lap line `body` 13 tabular text2 on top (never ellipsized: dropped whole), hero `display_time` 40 / 28 / 24,
+     text 4 dp in (the 16 dp line), discs 8 dp after it. Shadow copy generated. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/clocks_wg_sw_main" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="horizontal" android:gravity="center_vertical" android:baselineAligned="false">
+    <LinearLayout android:id="@+id/clocks_wg_sw_text" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_weight="1" android:orientation="vertical" android:paddingStart="4dp">
+        <FrameLayout android:id="@+id/clocks_wg_sw_linebox" android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView android:id="@+id/clocks_wg_sw_line" style="@style/W.T.Tk.Body" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:fontFeatureSettings="tnum" />
+            <Chronometer android:id="@+id/clocks_wg_sw_lapchrono" style="@style/W.T.Tk.Body"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:fontFeatureSettings="tnum" android:ellipsize="none" android:visibility="gone" />
+        </FrameLayout>
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:baselineAligned="true">
+            <Chronometer android:id="@+id/clocks_wg_sw_chrono" style="@style/W.T.Tk.DisplayTime"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:id="@+id/clocks_wg_sw_static" style="@style/W.T.Tk.DisplayTime" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:visibility="gone" />
+            <TextView android:id="@+id/clocks_wg_sw_cs" style="@style/W.T.Tk.RowTime" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:importantForAccessibility="no" android:visibility="gone" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/clocks_wg_sw_btns" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_marginStart="8dp" android:orientation="horizontal"
+        android:gravity="center_vertical" />
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane W2 (R2-M1). The amber "!" Alarm-check badge: a 20dp warn disc with a warn_bg mark, centered in a hit area
+     sized by the includer (48dp wide in headers). Replaces the old 44dp chip row in every widget. No text: no shadow
+     copy needed. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/w_badge" android:layout_width="48dp" android:layout_height="match_parent"
+    android:visibility="gone">
+    <ImageView android:id="@+id/w_badge_bg" android:layout_width="20dp" android:layout_height="20dp"
+        android:layout_gravity="center" android:src="@drawable/w_badge_dot" android:importantForAccessibility="no" />
+    <ImageView android:id="@+id/w_badge_mark" android:layout_width="20dp" android:layout_height="20dp"
+        android:layout_gravity="center" android:src="@drawable/w_badge_mark" android:importantForAccessibility="no" />
+</FrameLayout>

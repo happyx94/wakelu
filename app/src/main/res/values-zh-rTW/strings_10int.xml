@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.0 coordinator fixes (int). EN: values/strings_10int.xml. -->
+<resources>
+    <string name="int10_link_row_attention">開啟 · 需要處理</string>
+</resources>

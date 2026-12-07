@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane W2 (R2-M1). Alarm-check badge disc, 20dp (tinted warn at runtime; always opaque). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <size android:width="20dp" android:height="20dp" />
+    <solid android:color="#FFFFFFFF" />
+</shape>

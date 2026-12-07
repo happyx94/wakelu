@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 (Lu Labs), lane A1: status-bar icon for the stopwatch notification (crown, side button, dial, hand). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <path
+        android:name="crown"
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M9.6,1.8H14.4V3.6H9.6ZM11.2,3.6H12.8V6H11.2ZM17.4,5.3L18.7,4L20.6,5.9L19.3,7.2Z" />
+    <path
+        android:name="dial"
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M4.4,13.6A7.6,7.6 0,1 1 19.6,13.6A7.6,7.6 0,1 1 4.4,13.6ZM6.1,13.6A5.9,5.9 0,1 0 17.9,13.6A5.9,5.9 0,1 0 6.1,13.6Z" />
+    <path
+        android:name="hand"
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M11.25,9.1H12.75V13.2H11.25ZM10.75,13.6A1.25,1.25 0,1 1 13.25,13.6A1.25,1.25 0,1 1 10.75,13.6Z" />
+</vector>

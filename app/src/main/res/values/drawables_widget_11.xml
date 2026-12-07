@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane T (spec b.5): the 1.0 switch drawable names the layouts use (android:track / android:thumb) are
+     aliases of the Wallpaper-colors variants (the default colour mode; the static widget-picker previews show exactly
+     this). Live widgets never rely on them: Ink.switchSlot swaps in w_sw_track_<m> / w_sw_thumb_<m> for the widget's
+     mode on every bind (RemoteViews setInt "setTrackResource" / "setThumbResource"). -->
+<resources>
+    <item name="w_sw_track" type="drawable">@drawable/w_sw_track_wall</item>
+    <item name="w_sw_thumb" type="drawable">@drawable/w_sw_thumb_wall</item>
+</resources>

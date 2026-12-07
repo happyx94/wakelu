@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fmt_am">上午</string>
+    <string name="fmt_pm">下午</string>
+    <!-- lane A3 (R4-N9): 「1 分鐘內」 reads naturally before 響鈴 (toast, header bar) and alone (TalkBack). -->
+    <string name="fmt_until_now">1 分鐘內</string>
+    <string name="fmt_until_m">%1$d 分鐘後</string>
+    <string name="fmt_until_h">%1$d 小時後</string>
+    <string name="fmt_until_hm">%1$d 小時 %2$d 分鐘後</string>
+    <string name="fmt_until_d">%1$d 天後</string>
+    <string name="fmt_until_dh">%1$d 天 %2$d 小時後</string>
+    <string name="fmt_head_now">鬧鐘將在 1 分鐘內響起</string>
+    <string name="fmt_head_in">%1$s後響鈴</string>
+    <string name="fmt_join">" "</string>
+    <string name="fmt_list_sep">"、"</string>
+    <plurals name="fmt_days"><item quantity="other">%d 天</item></plurals>
+    <plurals name="fmt_hours"><item quantity="other">%d 小時</item></plurals>
+    <plurals name="fmt_minutes"><item quantity="other">%d 分鐘</item></plurals>
+    <string name="fmt_today">今天</string>
+    <string name="fmt_tomorrow">明天</string>
+    <string name="fmt_today_mid">今天</string>
+    <string name="fmt_tomorrow_mid">明天</string>
+    <string name="fmt_every_day">每天</string>
+    <string name="fmt_weekdays">平日</string>
+    <string name="fmt_weekends">週末</string>
+    <string name="fmt_day_time">%1$s %2$s</string>
+    <string-array name="fmt_day_letters"><item>一</item><item>二</item><item>三</item><item>四</item><item>五</item><item>六</item><item>日</item></string-array>
+    <string-array name="fmt_day_short"><item>週一</item><item>週二</item><item>週三</item><item>週四</item><item>週五</item><item>週六</item><item>週日</item></string-array>
+    <string name="fmt_date_dot_time">%1$s · %2$s</string>
+    <string name="fmt_series">之後每 %1$d 分鐘再響 %2$d 次</string>
+    <string name="fmt_series_full">%1$s，%2$s（到%3$s）</string>
+</resources>

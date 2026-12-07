@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 "Clocks" lane U1: Timer + Stopwatch tab screens, Traditional Chinese (Taiwan). -->
+<resources>
+    <string name="clocks_u1_unit_h">小時</string>
+    <string name="clocks_u1_unit_m">分鐘</string>
+    <string name="clocks_u1_unit_s">秒</string>
+    <string name="clocks_u1_hours">小時</string>
+    <string name="clocks_u1_minutes">分鐘</string>
+    <string name="clocks_u1_seconds">秒</string>
+    <string name="clocks_u1_value_h">%1$d 小時</string>
+    <string name="clocks_u1_value_m">%1$d 分鐘</string>
+    <string name="clocks_u1_value_s">%1$d 秒</string>
+
+    <string name="clocks_u1_header_running">%1$s 還剩 %2$s</string>
+    <string name="clocks_u1_header_running_unnamed">還剩 %1$s</string>
+    <string name="clocks_u1_header_ringing">%1$s：時間到</string>
+    <string name="clocks_u1_header_paused">%1$s 已暫停</string>
+    <string name="clocks_u1_header_paused_unnamed">計時器已暫停</string>
+    <string name="clocks_u1_sub_running">%1$d 個進行中</string>
+    <string name="clocks_u1_sub_paused">%1$d 個已暫停</string>
+    <string name="clocks_u1_sub_ringing">%1$d 個響鈴中</string>
+    <string name="clocks_u1_sub_idle">%1$d 個尚未開始</string>
+    <string name="clocks_u1_sub_sep">" · "</string>
+
+    <string name="clocks_u1_start">開始</string>
+    <string name="clocks_u1_to_keypad">用數字鍵輸入</string>
+    <string name="clocks_u1_to_wheel">用滾輪設定</string>
+    <string name="clocks_u1_key_back">刪除最後一位數字</string>
+    <string name="clocks_u1_key_clear">清除</string>
+    <string name="clocks_u1_max_note">計時器最長 99:59:59</string>
+    <string name="clocks_u1_length_a11y">計時長度：%1$s</string>
+    <string name="clocks_u1_length_carried_a11y">計時長度：%1$s。輸入新的時間即可取代。</string>
+    <string name="clocks_u1_presets">預設計時</string>
+    <string name="clocks_u1_preset_add">存成預設</string>
+    <string name="clocks_u1_preset_saved">已存成預設計時</string>
+    <string name="clocks_u1_preset_start_a11y">開始 %1$s 計時</string>
+    <string name="clocks_u1_preset_edit_a11y">編輯預設計時</string>
+    <string name="clocks_u1_preset_start">立即開始</string>
+    <string name="clocks_u1_preset_earlier">往前移</string>
+    <string name="clocks_u1_preset_later">往後移</string>
+    <string name="clocks_u1_preset_delete_q">要刪除這個預設計時嗎？</string>
+    <string name="clocks_u1_repeat_last">重複上次 · %1$s</string>
+    <string name="clocks_u1_repeat_last_a11y">再次開始上次的計時器，%1$s</string>
+    <string name="clocks_u1_name">名稱</string>
+    <string name="clocks_u1_name_none">無</string>
+    <string name="clocks_u1_name_hint">例如：煮麵</string>
+    <string name="clocks_u1_name_clear">清除名稱</string>
+    <string name="clocks_u1_repeat">重複</string>
+    <string name="clocks_u1_repeat_off">關閉</string>
+    <string name="clocks_u1_repeat_n">%1$d 次</string>
+    <string name="clocks_u1_repeat_forever">直到手動停止</string>
+    <string name="clocks_u1_sound_default_sub">套用到新的計時器</string>
+    <string name="clocks_u1_sound_timer_title">「%1$s」的鈴聲</string>
+    <string name="clocks_u1_vibrate_sub">響鈴時同時震動</string>
+    <string name="clocks_u1_vib_on">開啟</string>
+    <string name="clocks_u1_vib_off">關閉</string>
+
+    <string name="clocks_u1_round">第 %1$d/%2$d 輪</string>
+    <string name="clocks_u1_round_forever">第 %1$d 輪</string>
+    <string name="clocks_u1_ends">%1$s 結束</string>
+    <string name="clocks_u1_paused">已暫停</string>
+    <string name="clocks_u1_times_up">時間到</string>
+    <string name="clocks_u1_not_started">尚未開始</string>
+    <string name="clocks_u1_left_a11y">還剩 %1$s</string>
+    <string name="clocks_u1_over_a11y">已超過 %1$s</string>
+    <string name="clocks_u1_pause">暫停</string>
+    <string name="clocks_u1_resume">繼續</string>
+    <string name="clocks_u1_stop">停止</string>
+    <string name="clocks_u1_add_minute">+1 分鐘</string>
+    <string name="clocks_u1_add_minute_a11y">再加 1 分鐘</string>
+    <string name="clocks_u1_reset">重設</string>
+    <string name="clocks_u1_restart">重新開始</string>
+    <string name="clocks_u1_edit">編輯</string>
+    <string name="clocks_u1_delete">刪除</string>
+    <string name="clocks_u1_rename">重新命名</string>
+    <string name="clocks_u1_more">更多選項</string>
+    <string name="clocks_u1_action_for">%1$s，%2$s</string>
+    <string name="clocks_u1_rename_a11y">重新命名</string>
+    <string name="clocks_u1_delete_q">要刪除這個計時器嗎？</string>
+    <string name="clocks_u1_edit_title">編輯計時器</string>
+    <string name="clocks_u1_stop_all">全部停止</string>
+    <string name="clocks_u1_add_timer">新增計時器</string>
+    <string name="clocks_u1_back_to_list">回到計時器列表</string>
+
+    <string name="clocks_u1_err_too_many">最多同時使用 20 個計時器，請先刪除一個。</string>
+    <string name="clocks_u1_err_presets_full">最多 24 個預設計時</string>
+    <string name="clocks_u1_err_duplicate">已經有相同的預設計時</string>
+    <string name="clocks_u1_err_at_max">計時器最長 99:59:59</string>
+    <string name="clocks_u1_err_lap_limit">最多記錄 999 圈</string>
+    <string name="clocks_u1_err_nothing">還沒有可以重複的計時器</string>
+    <string name="clocks_u1_err_generic">無法完成，請再試一次。</string>
+
+    <string name="clocks_u1_lap">分圈</string>
+    <string name="clocks_u1_col_lap">圈數</string>
+    <string name="clocks_u1_col_time">單圈時間</string>
+    <string name="clocks_u1_col_total">總時間</string>
+    <string name="clocks_u1_fastest">最快</string>
+    <string name="clocks_u1_slowest">最慢</string>
+    <string name="clocks_u1_current_lap">目前這一圈</string>
+    <string name="clocks_u1_lap_row_a11y">第 %1$s 圈，單圈時間 %2$s，總時間 %3$s</string>
+    <string name="clocks_u1_sw_running">計時中</string>
+    <string name="clocks_u1_sw_paused">已暫停</string>
+    <string name="clocks_u1_sw_lap_done">第 %1$s 圈：%2$s</string>
+    <string name="clocks_u1_sw_copy">複製分圈紀錄</string>
+    <string name="clocks_u1_sw_share">分享分圈紀錄</string>
+    <string name="clocks_u1_sw_copied">已複製分圈紀錄</string>
+    <string name="clocks_u1_sw_more">顯示更多分圈</string>
+    <string name="clocks_u1_sw_hint">點一下「開始」。計時中點「分圈」可記錄每一圈。</string>
+    <!-- 計時器列表上的權限提示（A1：Clocks.fullScreenAllowed / promotionAllowed） -->
+    <string name="clocks_u1_perm_fs_title">全螢幕通知已關閉</string>
+    <string name="clocks_u1_perm_fs_sub">計時結束時不會在鎖定畫面上開啟。點一下即可允許。</string>
+    <string name="clocks_u1_perm_live_title">鎖定畫面不會顯示倒數</string>
+    <string name="clocks_u1_perm_live_sub">計時器的倒數不會出現在鎖定畫面和狀態列。點一下前往設定開啟。</string>
+    <string name="clocks_u1_perm_hide">不再顯示</string>
+    <string name="clocks_u1_timer_sound">計時器鈴聲</string>
+    <string name="clocks_u1_word_h">小時</string>
+</resources>

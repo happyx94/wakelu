@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane T (theme foundation). GENERATED from tokens.json by
+     gen_theme_11.py; the v10-wtheme JVM suite fails the build if a value drifts from tokens.json.
+     w_<mode>_<role>: day / night = the fixed Wakelu hexes; wall_d / wall_n = the fixed Wallpaper-colors tones
+     (system dynamic palette; the gallery's forced previews); auto / wall = day here, night in values-night.
+     Wallpaper warn / warn_bg / divider = the Wakelu hexes of the matching day / night state (tokens.json warn_from).
+     Legacy 1.0 names (w_light_* / w_dark_* / w_auto_bg / w_wall_bg) are aliases in colors_widget.xml. -->
+<resources>
+    <!-- day: Wakelu fixed hex -->
+    <color name="w_day_card">#FFFBF8F3</color>
+    <color name="w_day_text">#FF1B1D26</color>
+    <color name="w_day_text2">#FF50566A</color>
+    <color name="w_day_accent">#FF6A4413</color>
+    <color name="w_day_disc">#FF1E2A4D</color>
+    <color name="w_day_on_disc">#FFFFB04A</color>
+    <color name="w_day_container">#FFFCE7CC</color>
+    <color name="w_day_on_container">#FF1B1D26</color>
+    <color name="w_day_container2">#FF6A4413</color>
+    <color name="w_day_pill_disc">#FF1E2A4D</color>
+    <color name="w_day_pill_icon">#FFFFB04A</color>
+    <color name="w_day_tonal">#FFE8EAF2</color>
+    <color name="w_day_on_tonal">#FF1B1D26</color>
+    <color name="w_day_sw_on_track">#FF1E2A4D</color>
+    <color name="w_day_sw_on_thumb">#FFFFB04A</color>
+    <color name="w_day_sw_off_fill">#FFFBF8F3</color>
+    <color name="w_day_sw_off_outline">#FF6C7286</color>
+    <color name="w_day_sw_off_thumb">#FF6C7286</color>
+    <color name="w_day_warn">#FFB3261E</color>
+    <color name="w_day_warn_bg">#FFFBE3E0</color>
+    <color name="w_day_divider">#1F1B1D26</color>
+    <!-- night: Wakelu fixed hex -->
+    <color name="w_night_card">#FF1A2136</color>
+    <color name="w_night_text">#FFF4F1EA</color>
+    <color name="w_night_text2">#FFB7BDCF</color>
+    <color name="w_night_accent">#FFF5C98B</color>
+    <color name="w_night_disc">#FFFFB04A</color>
+    <color name="w_night_on_disc">#FF1A2136</color>
+    <color name="w_night_container">#FF26315A</color>
+    <color name="w_night_on_container">#FFF7F3EA</color>
+    <color name="w_night_container2">#FFF5C98B</color>
+    <color name="w_night_pill_disc">#FFFFB04A</color>
+    <color name="w_night_pill_icon">#FF1A2136</color>
+    <color name="w_night_tonal">#FF2B3450</color>
+    <color name="w_night_on_tonal">#FFE4E7F1</color>
+    <color name="w_night_sw_on_track">#FFFFB04A</color>
+    <color name="w_night_sw_on_thumb">#FF1A2136</color>
+    <color name="w_night_sw_off_fill">#FF1A2136</color>
+    <color name="w_night_sw_off_outline">#FF8B92A8</color>
+    <color name="w_night_sw_off_thumb">#FF8B92A8</color>
+    <color name="w_night_warn">#FFFFB4AB</color>
+    <color name="w_night_warn_bg">#FF5E1A15</color>
+    <color name="w_night_divider">#26FFFFFF</color>
+    <!-- wall_d: Wallpaper colors, fixed day tones -->
+    <color name="w_wall_d_card">@android:color/system_accent2_50</color>   <!-- A2-95 -->
+    <color name="w_wall_d_text">@android:color/system_neutral1_900</color>   <!-- N1-10 -->
+    <color name="w_wall_d_text2">@android:color/system_neutral2_700</color>   <!-- N2-30 -->
+    <color name="w_wall_d_accent">@android:color/system_accent1_700</color>   <!-- A1-30 -->
+    <color name="w_wall_d_disc">@android:color/system_accent1_600</color>   <!-- A1-40 -->
+    <color name="w_wall_d_on_disc">@android:color/system_accent1_0</color>   <!-- A1-100 -->
+    <color name="w_wall_d_container">@android:color/system_accent1_100</color>   <!-- A1-90 -->
+    <color name="w_wall_d_on_container">@android:color/system_accent1_900</color>   <!-- A1-10 -->
+    <color name="w_wall_d_container2">@android:color/system_accent1_700</color>   <!-- A1-30 -->
+    <color name="w_wall_d_pill_disc">@android:color/system_accent1_600</color>   <!-- A1-40 -->
+    <color name="w_wall_d_pill_icon">@android:color/system_accent1_0</color>   <!-- A1-100 -->
+    <color name="w_wall_d_tonal">@android:color/system_accent2_100</color>   <!-- A2-90 -->
+    <color name="w_wall_d_on_tonal">@android:color/system_accent2_900</color>   <!-- A2-10 -->
+    <color name="w_wall_d_sw_on_track">@android:color/system_accent1_600</color>   <!-- A1-40 -->
+    <color name="w_wall_d_sw_on_thumb">@android:color/system_accent1_0</color>   <!-- A1-100 -->
+    <color name="w_wall_d_sw_off_fill">@android:color/system_accent2_50</color>   <!-- A2-95 -->
+    <color name="w_wall_d_sw_off_outline">@android:color/system_neutral2_600</color>   <!-- N2-40 -->
+    <color name="w_wall_d_sw_off_thumb">@android:color/system_neutral2_600</color>   <!-- N2-40 -->
+    <color name="w_wall_d_warn">@color/w_day_warn</color>
+    <color name="w_wall_d_warn_bg">@color/w_day_warn_bg</color>
+    <color name="w_wall_d_divider">@color/w_day_divider</color>
+    <!-- wall_n: Wallpaper colors, fixed night tones -->
+    <color name="w_wall_n_card">@android:color/system_accent2_800</color>   <!-- A2-20 -->
+    <color name="w_wall_n_text">@android:color/system_neutral1_50</color>   <!-- N1-95 -->
+    <color name="w_wall_n_text2">@android:color/system_neutral2_200</color>   <!-- N2-80 -->
+    <color name="w_wall_n_accent">@android:color/system_accent1_200</color>   <!-- A1-80 -->
+    <color name="w_wall_n_disc">@android:color/system_accent1_200</color>   <!-- A1-80 -->
+    <color name="w_wall_n_on_disc">@android:color/system_accent1_800</color>   <!-- A1-20 -->
+    <color name="w_wall_n_container">@android:color/system_accent1_700</color>   <!-- A1-30 -->
+    <color name="w_wall_n_on_container">@android:color/system_accent1_10</color>   <!-- A1-99 -->
+    <color name="w_wall_n_container2">@android:color/system_accent1_100</color>   <!-- A1-90 -->
+    <color name="w_wall_n_pill_disc">@android:color/system_accent1_800</color>   <!-- A1-20 -->
+    <color name="w_wall_n_pill_icon">@android:color/system_accent1_0</color>   <!-- A1-100 -->
+    <color name="w_wall_n_tonal">@android:color/system_accent2_700</color>   <!-- A2-30 -->
+    <color name="w_wall_n_on_tonal">@android:color/system_accent2_100</color>   <!-- A2-90 -->
+    <color name="w_wall_n_sw_on_track">@android:color/system_accent1_200</color>   <!-- A1-80 -->
+    <color name="w_wall_n_sw_on_thumb">@android:color/system_accent1_800</color>   <!-- A1-20 -->
+    <color name="w_wall_n_sw_off_fill">@android:color/system_accent2_800</color>   <!-- A2-20 -->
+    <color name="w_wall_n_sw_off_outline">@android:color/system_neutral2_300</color>   <!-- N2-70 -->
+    <color name="w_wall_n_sw_off_thumb">@android:color/system_neutral2_300</color>   <!-- N2-70 -->
+    <color name="w_wall_n_warn">@color/w_night_warn</color>
+    <color name="w_wall_n_warn_bg">@color/w_night_warn_bg</color>
+    <color name="w_wall_n_divider">@color/w_night_divider</color>
+    <!-- auto: follows dark mode (values-night: w_night_*) -->
+    <color name="w_auto_card">@color/w_day_card</color>
+    <color name="w_auto_text">@color/w_day_text</color>
+    <color name="w_auto_text2">@color/w_day_text2</color>
+    <color name="w_auto_accent">@color/w_day_accent</color>
+    <color name="w_auto_disc">@color/w_day_disc</color>
+    <color name="w_auto_on_disc">@color/w_day_on_disc</color>
+    <color name="w_auto_container">@color/w_day_container</color>
+    <color name="w_auto_on_container">@color/w_day_on_container</color>
+    <color name="w_auto_container2">@color/w_day_container2</color>
+    <color name="w_auto_pill_disc">@color/w_day_pill_disc</color>
+    <color name="w_auto_pill_icon">@color/w_day_pill_icon</color>
+    <color name="w_auto_tonal">@color/w_day_tonal</color>
+    <color name="w_auto_on_tonal">@color/w_day_on_tonal</color>
+    <color name="w_auto_sw_on_track">@color/w_day_sw_on_track</color>
+    <color name="w_auto_sw_on_thumb">@color/w_day_sw_on_thumb</color>
+    <color name="w_auto_sw_off_fill">@color/w_day_sw_off_fill</color>
+    <color name="w_auto_sw_off_outline">@color/w_day_sw_off_outline</color>
+    <color name="w_auto_sw_off_thumb">@color/w_day_sw_off_thumb</color>
+    <color name="w_auto_warn">@color/w_day_warn</color>
+    <color name="w_auto_warn_bg">@color/w_day_warn_bg</color>
+    <color name="w_auto_divider">@color/w_day_divider</color>
+    <!-- wall: follows dark mode (values-night: w_wall_n_*) -->
+    <color name="w_wall_card">@color/w_wall_d_card</color>
+    <color name="w_wall_text">@color/w_wall_d_text</color>
+    <color name="w_wall_text2">@color/w_wall_d_text2</color>
+    <color name="w_wall_accent">@color/w_wall_d_accent</color>
+    <color name="w_wall_disc">@color/w_wall_d_disc</color>
+    <color name="w_wall_on_disc">@color/w_wall_d_on_disc</color>
+    <color name="w_wall_container">@color/w_wall_d_container</color>
+    <color name="w_wall_on_container">@color/w_wall_d_on_container</color>
+    <color name="w_wall_container2">@color/w_wall_d_container2</color>
+    <color name="w_wall_pill_disc">@color/w_wall_d_pill_disc</color>
+    <color name="w_wall_pill_icon">@color/w_wall_d_pill_icon</color>
+    <color name="w_wall_tonal">@color/w_wall_d_tonal</color>
+    <color name="w_wall_on_tonal">@color/w_wall_d_on_tonal</color>
+    <color name="w_wall_sw_on_track">@color/w_wall_d_sw_on_track</color>
+    <color name="w_wall_sw_on_thumb">@color/w_wall_d_sw_on_thumb</color>
+    <color name="w_wall_sw_off_fill">@color/w_wall_d_sw_off_fill</color>
+    <color name="w_wall_sw_off_outline">@color/w_wall_d_sw_off_outline</color>
+    <color name="w_wall_sw_off_thumb">@color/w_wall_d_sw_off_thumb</color>
+    <color name="w_wall_warn">@color/w_wall_d_warn</color>
+    <color name="w_wall_warn_bg">@color/w_wall_d_warn_bg</color>
+    <color name="w_wall_divider">@color/w_wall_d_divider</color>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.0 lane FXW (widgets). NIT-D (QA-EMU-vc16) + 0.2 OBS-3: a paused alarm's shortest widget state still says when
+     it rings again, never a bare "Paused" (w_paused_x is no longer drawn). NIT-A: the "+N more" TalkBack text as a
+     plural ("1 more alarm"). -->
+<resources>
+    <!-- %s = a day: "today", a weekday "Wed" (within a week) or a short date "Nov 22" -->
+    <string name="w10_resumes">Resumes %s</string>
+    <plurals name="w10_more_desc">
+        <item quantity="one">%1$d more alarm. Open %2$s</item>
+        <item quantity="other">%1$d more alarms. Open %2$s</item>
+    </plurals>
+    <!-- 0.4 QB-HyperOS: the gallery's Xiaomi pin hint, named as HyperOS names the permission
+         (zh-TW HyperOS: 「桌面捷徑」, not 「主畫面捷徑」); replaces gallery_add_xiaomi in WidgetGalleryActivity -->
+    <string name="w10_gallery_add_xiaomi">If nothing appears, allow Home screen shortcuts for Wakelu in Settings › Apps › Wakelu › Other permissions</string>
+</resources>

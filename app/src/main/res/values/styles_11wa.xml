@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane WA: chip text. Not a W.T.* name on purpose: gen_shadow.py turns every @style/W.T.* into its
+     W.TS.* shadow twin for see-through cards, but chip text sits on an OPAQUE tonal chip (spec c.4), where a wallpaper
+     shadow would only blur it. Same face / size as W.T.Tk.Label (13sp medium) + tabular digits ("+2", "+12" align). -->
+<resources>
+    <style name="W11A.Chip" parent="W.T"><item name="android:textSize">13sp</item><item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:fontFeatureSettings">tnum</item><item name="android:ellipsize">none</item><item name="android:gravity">center</item></style>
+    <!-- the header's "+N" chip: on_tonal 12 medium (e.3) -->
+    <style name="W11A.Chip.Small"><item name="android:textSize">12sp</item></style>
+    <!-- the Clock + alarms panel lines (e.4): on the opaque tonal panel, so no W.TS shadow twin either -->
+    <style name="W11A.Panel" parent="W.T" />
+    <style name="W11A.Panel.Time"><item name="android:textSize">15sp</item><item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:fontFeatureSettings">tnum</item><item name="android:ellipsize">none</item></style>
+    <style name="W11A.Panel.Mark"><item name="android:textSize">11sp</item><item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:ellipsize">none</item></style>
+    <style name="W11A.Panel.Line"><item name="android:textSize">13sp</item><item name="android:fontFamily">sans-serif</item></style>
+</resources>

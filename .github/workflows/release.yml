@@ -1,0 +1,112 @@
+# Wakelu release: on a v* tag, build release-signed APKs of both flavors (offline first: it is the default download),
+# write SHA256SUMS, check that every APK is signed by the pinned Wakelu release certificate (exact SHA-256), and publish
+# a GitHub Release. Tags containing '-' (e.g. v1.2.0-beta.1) become prereleases.
+# Needs the repository secrets WAKELU_KEYSTORE_B64, WAKELU_KEYSTORE_PASSWORD, WAKELU_KEY_ALIAS, WAKELU_KEY_PASSWORD;
+# it fails rather than publish an unsigned or wrongly signed APK.
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  # SHA-256 of the Wakelu release signing certificate (CN=Lu Labs, O=Lu Labs). Must match exactly.
+  WAKELU_CERT_SHA256: 5f598c4bfb2699ceba26b061062fa7ee38488760cd737a5358090a7206bea3b4
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with: { distribution: temurin, java-version: "17" }
+
+      - name: Version from tag
+        id: ver
+        run: |
+          TAG="${GITHUB_REF_NAME}"; VER="${TAG#v}"
+          [[ "$VER" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$ ]] || { echo "tag $TAG is not vMAJOR.MINOR.PATCH[-pre]"; exit 1; }
+          PRE=false; [[ "$TAG" == *-* ]] && PRE=true
+          APPVER=$(sed -nE 's/.*android:versionName="([^"]+)".*/\1/p' app/src/main/AndroidManifest.xml | head -1)
+          [ "$APPVER" = "${VER%%-*}" ] || echo "::warning::tag $TAG differs from the app's versionName $APPVER"
+          { echo "tag=$TAG"; echo "version=$VER"; echo "prerelease=$PRE"; echo "appver=$APPVER"; } >> "$GITHUB_OUTPUT"
+
+      - name: Signing secrets present
+        env:
+          B64: ${{ secrets.WAKELU_KEYSTORE_B64 }}
+          KS_PASS: ${{ secrets.WAKELU_KEYSTORE_PASSWORD }}
+          KS_ALIAS: ${{ secrets.WAKELU_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.WAKELU_KEY_PASSWORD }}
+        run: |
+          if [ -z "$B64" ] || [ -z "$KS_PASS" ] || [ -z "$KS_ALIAS" ] || [ -z "$KEY_PASS" ]; then
+            echo "::error::release signing secrets are not set; refusing to build an unsigned release"; exit 1
+          fi
+
+      - name: Toolchain (Android SDK 36 + build-tools 36.1.0)
+        run: bash tools/ci_toolchain.sh
+
+      - name: Build signed APKs (offline + standard)
+        env:
+          B64: ${{ secrets.WAKELU_KEYSTORE_B64 }}
+          WAKELU_KEYSTORE_PASSWORD: ${{ secrets.WAKELU_KEYSTORE_PASSWORD }}
+          WAKELU_KEY_ALIAS: ${{ secrets.WAKELU_KEY_ALIAS }}
+          WAKELU_KEY_PASSWORD: ${{ secrets.WAKELU_KEY_PASSWORD }}
+          VER: ${{ steps.ver.outputs.version }}
+        run: |
+          export WAKELU_KEYSTORE="$RUNNER_TEMP/wakelu-release.p12"
+          ( umask 077; printf '%s' "$B64" | base64 -d > "$WAKELU_KEYSTORE" )
+          trap 'rm -f "$WAKELU_KEYSTORE"' EXIT
+          mkdir -p out
+          S="$RUNNER_TEMP/offline"; python3 tools/play_flavor.py stage . "$S/wakelu"
+          cp gradle.properties gradlew "$S/wakelu/"; cp -r gradle "$S/wakelu/"
+          (cd "$S/wakelu" && ./gradlew --no-daemon --console=plain assembleOfflineRelease)
+          BT="$ANDROID_HOME/build-tools/36.1.0"
+          cp "$S/wakelu/app/build/outputs/apk/offline/release/app-offline-release.apk" "out/wakelu-$VER-offline.apk"
+          python3 tools/play_flavor.py gates "out/wakelu-$VER-offline.apk" "$BT/aapt2" "$BT/dexdump"
+          ./gradlew --no-daemon --console=plain assembleStandardRelease
+          cp app/build/outputs/apk/standard/release/app-standard-release.apk "out/wakelu-$VER-standard.apk"
+
+      - name: Checksums + signer check (exact certificate SHA-256)
+        env:
+          VER: ${{ steps.ver.outputs.version }}
+        run: |
+          BT="$ANDROID_HOME/build-tools/36.1.0"
+          for a in "out/wakelu-$VER-offline.apk" "out/wakelu-$VER-standard.apk"; do
+            "$BT/apksigner" verify --print-certs "$a" > certs.txt
+            got=$(sed -nE 's/^Signer #1 certificate SHA-256 digest: ([0-9a-f]+)$/\1/p' certs.txt)
+            n=$(grep -c '^Signer #' certs.txt | head -1)
+            [ "$got" = "$WAKELU_CERT_SHA256" ] || { echo "::error::$a signer SHA-256 '$got' != pinned $WAKELU_CERT_SHA256"; exit 1; }
+            grep -q '^Signer #2' certs.txt && { echo "::error::$a has more than one signer"; exit 1; }
+            echo "$a: signer OK ($got)"
+          done
+          (cd out && sha256sum "wakelu-$VER-offline.apk" "wakelu-$VER-standard.apk" > SHA256SUMS && cat SHA256SUMS)
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.ver.outputs.tag }}
+          VER: ${{ steps.ver.outputs.version }}
+          PRE: ${{ steps.ver.outputs.prerelease }}
+          APPVER: ${{ steps.ver.outputs.appver }}
+        run: |
+          {
+            echo "Wakelu $VER (app version $APPVER)"
+            echo ""
+            echo "- \`wakelu-$VER-offline.apk\`: **recommended**. No network permission, no Google services, no Link."
+            echo "- \`wakelu-$VER-standard.apk\`: includes the optional Wakelu Link agent bridge (needs your own server)."
+            echo ""
+            echo "Signing certificate SHA-256: \`$WAKELU_CERT_SHA256\`"
+            echo ""
+            echo "Verify: \`sha256sum -c SHA256SUMS\` and \`apksigner verify --print-certs wakelu-$VER-offline.apk\`."
+          } > notes.md
+          FLAGS=(--verify-tag --title "Wakelu $VER" --notes-file notes.md)
+          [ "$PRE" = "true" ] && FLAGS+=(--prerelease)
+          gh release create "$TAG" "${FLAGS[@]}" "out/wakelu-$VER-offline.apk" "out/wakelu-$VER-standard.apk" out/SHA256SUMS

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane T (theme foundation). GENERATED (night overrides) from tokens.json by
+     gen_theme_11.py; the v10-wtheme JVM suite fails the build if a value drifts from tokens.json.
+     w_<mode>_<role>: day / night = the fixed Wakelu hexes; wall_d / wall_n = the fixed Wallpaper-colors tones
+     (system dynamic palette; the gallery's forced previews); auto / wall = day here, night in values-night.
+     Wallpaper warn / warn_bg / divider = the Wakelu hexes of the matching day / night state (tokens.json warn_from).
+     Legacy 1.0 names (w_light_* / w_dark_* / w_auto_bg / w_wall_bg) are aliases in colors_widget.xml. -->
+<resources>
+    <!-- auto at night -->
+    <color name="w_auto_card">@color/w_night_card</color>
+    <color name="w_auto_text">@color/w_night_text</color>
+    <color name="w_auto_text2">@color/w_night_text2</color>
+    <color name="w_auto_accent">@color/w_night_accent</color>
+    <color name="w_auto_disc">@color/w_night_disc</color>
+    <color name="w_auto_on_disc">@color/w_night_on_disc</color>
+    <color name="w_auto_container">@color/w_night_container</color>
+    <color name="w_auto_on_container">@color/w_night_on_container</color>
+    <color name="w_auto_container2">@color/w_night_container2</color>
+    <color name="w_auto_pill_disc">@color/w_night_pill_disc</color>
+    <color name="w_auto_pill_icon">@color/w_night_pill_icon</color>
+    <color name="w_auto_tonal">@color/w_night_tonal</color>
+    <color name="w_auto_on_tonal">@color/w_night_on_tonal</color>
+    <color name="w_auto_sw_on_track">@color/w_night_sw_on_track</color>
+    <color name="w_auto_sw_on_thumb">@color/w_night_sw_on_thumb</color>
+    <color name="w_auto_sw_off_fill">@color/w_night_sw_off_fill</color>
+    <color name="w_auto_sw_off_outline">@color/w_night_sw_off_outline</color>
+    <color name="w_auto_sw_off_thumb">@color/w_night_sw_off_thumb</color>
+    <color name="w_auto_warn">@color/w_night_warn</color>
+    <color name="w_auto_warn_bg">@color/w_night_warn_bg</color>
+    <color name="w_auto_divider">@color/w_night_divider</color>
+    <!-- wall at night -->
+    <color name="w_wall_card">@color/w_wall_n_card</color>
+    <color name="w_wall_text">@color/w_wall_n_text</color>
+    <color name="w_wall_text2">@color/w_wall_n_text2</color>
+    <color name="w_wall_accent">@color/w_wall_n_accent</color>
+    <color name="w_wall_disc">@color/w_wall_n_disc</color>
+    <color name="w_wall_on_disc">@color/w_wall_n_on_disc</color>
+    <color name="w_wall_container">@color/w_wall_n_container</color>
+    <color name="w_wall_on_container">@color/w_wall_n_on_container</color>
+    <color name="w_wall_container2">@color/w_wall_n_container2</color>
+    <color name="w_wall_pill_disc">@color/w_wall_n_pill_disc</color>
+    <color name="w_wall_pill_icon">@color/w_wall_n_pill_icon</color>
+    <color name="w_wall_tonal">@color/w_wall_n_tonal</color>
+    <color name="w_wall_on_tonal">@color/w_wall_n_on_tonal</color>
+    <color name="w_wall_sw_on_track">@color/w_wall_n_sw_on_track</color>
+    <color name="w_wall_sw_on_thumb">@color/w_wall_n_sw_on_thumb</color>
+    <color name="w_wall_sw_off_fill">@color/w_wall_n_sw_off_fill</color>
+    <color name="w_wall_sw_off_outline">@color/w_wall_n_sw_off_outline</color>
+    <color name="w_wall_sw_off_thumb">@color/w_wall_n_sw_off_thumb</color>
+    <color name="w_wall_warn">@color/w_wall_n_warn</color>
+    <color name="w_wall_warn_bg">@color/w_wall_n_warn_bg</color>
+    <color name="w_wall_divider">@color/w_wall_n_divider</color>
+</resources>

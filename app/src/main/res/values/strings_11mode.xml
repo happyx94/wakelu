@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane M (colour-mode defaults, WIDGET_DESIGN_1.1.md §c.5). zh-TW twin:
+     values-zh-rTW/strings_11mode.xml (same names). Checked by tools/v10_mode_test.sh (W11) and app2's string count. -->
+<resources>
+    <!-- TalkBack text of the in-app gallery's "Wakelu" colour chip: a chip has no sub-line, so the widget settings'
+         "Follows dark mode" sub-line (w_cfg_auto_sub) is read here instead -->
+    <string name="m11_color_wakelu_desc">Wakelu, follows dark mode</string>
+</resources>

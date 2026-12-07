@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Owned by lane D (widgets); reworked by lane W2 (R2 review). Countdown strings use U+00A0 so a number never
+     splits from its unit (R2-S2); widget text is always set from the app's own context (app language, QA B2). -->
+<resources>
+    <string name="widget_alarms_name">Alarms</string>
+    <string name="widget_next_name">Next alarm</string>
+    <string name="widget_clock_name">Clock + alarms</string>
+    <string name="widget_alarms_desc">Every alarm at a glance, each with its own switch</string>
+    <string name="widget_next_desc">The alarm that rings next, with a countdown</string>
+    <string name="widget_clock_desc">The time and date, with your next alarms</string>
+
+    <string name="w_sep">" · "</string>
+    <!-- header, widest form (>= 300 dp): "Next · today 6:30 AM · in 2 h 40 min" (day word mid-sentence, R2-N10) -->
+    <string name="w_next_head">Next · %1$s · %2$s</string>
+    <string name="w_skipped_head">Skipped · %s</string>
+    <string name="w_skipped">Skipped</string>
+    <string name="w_next_title">Next alarm</string>
+    <string name="w_skip">Skip</string>
+    <string name="w_undo">Undo</string>
+    <string name="w_skip_desc">Skip the %s alarm once</string>
+    <string name="w_undo_desc">Undo skip of the %s alarm</string>
+    <string name="w_add_desc">Add alarm</string>
+    <string name="w_empty">No alarms on</string>
+    <!-- no alarms at all (QA N19: said once, in the header; the body gives the hint) -->
+    <string name="w_empty_none">No alarms</string>
+    <string name="w_empty_hint">Tap + to add an alarm</string>
+    <string name="w_check">Check alarms</string>
+    <string name="w_check_desc">Some alarms may not ring. Open Alarm check</string>
+    <!-- "+N" in the header (R2-M1): alarms that didn't fit -->
+    <string name="w_more_n">+%d</string>
+    <string name="w_more_desc">%1$d more alarms. Open %2$s</string>
+    <string name="w_skipping">Skipping %s</string>
+    <string name="w_paused">Paused until %s</string>
+    <string name="w_series">then %2$d more, every %1$d min</string>
+    <string name="w_snoozed">Snoozed until %s</string>
+    <!-- W5 (R5-N4): shorter forms of a row's state, drawn ONLY when the full one doesn't fit the row
+         (WidgetText.stateForms: full first, then these; TalkBack always reads the full one). %s = "Mon" / "Nov 22" /
+         "today"; a form equal to an earlier one is skipped. A skipped row's last form is w_skipped. -->
+    <string name="w_skipping_x">Skips %s</string>
+    <string name="w_snoozed_s">Snoozed · %s</string>
+    <string name="w_snoozed_x">Snoozed</string>
+    <string name="w_series_s">then %d more</string>
+    <string name="w_series_x">%d more</string>
+    <string name="w_off">Off</string>
+    <string name="w_state_on">on</string>
+    <string name="w_state_off">off</string>
+    <!-- W3 (QA N28): an alarm that is on but whose group is off -->
+    <string name="w_grp_off">Group off</string>
+    <string name="w_state_grp_off">off, the %1$s group is off</string>
+    <!-- W3: the Groups block after the alarm rows (tall size) -->
+    <string name="w_groups">Groups</string>
+    <plurals name="w_grp_count">
+        <item quantity="one">%d alarm</item>
+        <item quantity="other">%d alarms</item>
+    </plurals>
+    <string name="w_sw_desc">%1$s alarm, %2$s, %3$s</string>
+    <string name="w_grp_desc">%1$s group, %2$s</string>
+    <string name="w_row_desc">%1$s alarm, %2$s. Edit</string>
+    <!-- W5 (R5-N4): a row with a state: "6:45 AM alarm, Gym, Skipping tomorrow. Edit" (always the full state) -->
+    <string name="w_row_desc_state">%1$s alarm, %2$s, %3$s. Edit</string>
+    <!-- R2-M5: filled with @string/app_name, so zh shows 晨曦時鐘 -->
+    <string name="w_open_desc">Open %1$s</string>
+    <!-- fixed text for the XML-only placeholder layout (resolved by the launcher) -->
+    <string name="w_open_app">Open Wakelu</string>
+    <!-- Clock widget date line (java.time pattern, app language) -->
+    <string name="w_date_fmt">EEE, MMM d</string>
+    <!-- Clock widget fallback when no alarm row fits (R2-M4) -->
+    <string name="w_clock_next">⏰ %1$s</string>
+
+    <!-- countdowns: long (header >= 250 dp), short, extra short (2x2 header) -->
+    <string name="w_until_now">in under a minute</string>
+    <string name="w_until_m">in %1$d\u00A0min</string>
+    <string name="w_until_h">in %1$d\u00A0h</string>
+    <string name="w_until_hm">in %1$d\u00A0h %2$d\u00A0min</string>
+    <string name="w_until_d">in %1$d\u00A0d</string>
+    <string name="w_until_dh">in %1$d\u00A0d %2$d\u00A0h</string>
+    <string name="w_until_now_s">in &lt;1\u00A0m</string>
+    <string name="w_until_m_s">in %1$d\u00A0m</string>
+    <string name="w_until_h_s">in %1$d\u00A0h</string>
+    <string name="w_until_hm_s">in %1$d\u00A0h %2$d\u00A0m</string>
+    <string name="w_until_d_s">in %1$d\u00A0d</string>
+    <string name="w_until_dh_s">in %1$d\u00A0d %2$d\u00A0h</string>
+    <string name="w_until_now_x">in\u00A0&lt;1m</string>
+    <string name="w_until_m_x">in\u00A0%1$dm</string>
+    <string name="w_until_h_x">in\u00A0%1$dh</string>
+    <string name="w_until_hm_x">in\u00A0%1$dh\u00A0%2$dm</string>
+    <string name="w_until_d_x">in\u00A0%1$dd</string>
+    <string name="w_until_dh_x">in\u00A0%1$dd\u00A0%2$dh</string>
+
+    <!-- widget settings (configuration screen) -->
+    <string name="w_cfg_title">Widget settings</string>
+    <string name="w_cfg_preview">Preview</string>
+    <string name="w_cfg_transparency">Background transparency</string>
+    <string name="w_cfg_pct">%d%%</string>
+    <string name="w_cfg_color">Colors</string>
+    <!-- 1.1 lane M (spec §c.5): colour mode 0 is named "Wakelu" (the app's own palette, following dark mode); the
+         names w_cfg_auto / gallery_color_auto are kept from 1.0. UI order: WidgetColorModes (Wallpaper colors first). -->
+    <string name="w_cfg_auto">Wakelu</string>
+    <string name="w_cfg_auto_sub">Follows dark mode</string>
+    <string name="w_cfg_light">Light</string>
+    <string name="w_cfg_dark">Dark</string>
+    <string name="w_cfg_wall">Wallpaper colors</string>
+    <string name="w_cfg_show_all">Show alarms that are off</string>
+    <string name="w_cfg_show_all_sub">Off alarms appear dimmed, below the ones that are on</string>
+    <string name="w_cfg_save">Save</string>
+    <string name="w_cfg_cancel">Cancel</string>
+    <string name="w_cfg_see_through_note" formatted="false">Above 10%, text turns black or white so it stays readable on your wallpaper</string>
+    <!-- R2-S4: see-through text color choice -->
+    <string name="w_cfg_text">Text color</string>
+    <string name="w_cfg_text_auto">Auto</string>
+    <string name="w_cfg_text_auto_sub">Black or white, picked for your wallpaper</string>
+    <string name="w_cfg_text_white">White</string>
+    <string name="w_cfg_text_black">Black</string>
+    <string name="w_cfg_text_note" formatted="false">Used when the background is more than 10% transparent</string>
+
+    <!-- in-app gallery (R2-S3 / QA N13) -->
+    <string name="w_gal_caption">Size varies by home screen</string>
+    <string name="w_gal_pin_note">It lands at its default size; touch and hold it on the home screen to resize</string>
+    <!-- W3 (QA V4-N2): in-page notice above the manual steps when the home screen ignored the request (no toast) -->
+    <string name="w_gal_add_none">Your home screen didn\'t respond. Add the widget by hand with the steps below.</string>
+
+    <!-- static picker previews (previewLayout): the M1 layout, 2 rows + "+1" (R2-S3) -->
+    <string name="w_pv_t1">6:45</string>
+    <string name="w_pv_t2">7:30</string>
+    <string name="w_pv_t3">9:00</string>
+    <string name="w_pv_l1">Work</string>
+    <string name="w_pv_l2">Gym</string>
+    <string name="w_pv_l3">Weekend</string>
+    <string name="w_pv_until">in 6 h 12 min</string>
+    <string name="w_pv_head">Mon 6:45 AM · in 6\u00A0h 12\u00A0m</string>
+    <string name="w_pv_d1">Mon 6:45 AM</string>
+    <string name="w_pv_more">+1</string>
+    <string name="w_pv_r1">Work · Weekdays</string>
+    <string name="w_pv_r2">Gym · Mon, Wed, Fri</string>
+    <string name="w_pv_digits">6:45</string>
+    <string name="w_pv_am_pre">""</string>
+    <string name="w_pv_am_post">" AM"</string>
+    <string name="w_pv_next_sub">Mon · in 6\u00A0h 12\u00A0m</string>
+    <string name="w_pv_clock">10:08</string>
+    <string name="w_pv_date">Mon, Nov 9</string>
+    <string name="w_pv_c1">Mon · Work</string>
+    <string name="w_pv_c2">Mon · Gym</string>
+    <!-- 0.2 lane W (leftovers plan P2 / P5): short widget forms of the 0.2 row states + the short days word -->
+    <string name="w_grp_off_s">Group off</string>
+    <string name="w_day_off">Day off</string>
+    <string name="w_hourly_s">Every %1$s</string>
+    <string name="w_wake_check">Wake-up check · %1$s</string>
+    <string name="w_days_daily">Daily</string>
+</resources>

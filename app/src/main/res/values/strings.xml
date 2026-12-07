@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Core strings. app_name/credits are coordinator-owned; the rest of this file belongs to lane C1 (app UI).
+     Lane B: strings_alarm.xml; lane C2: strings_edit.xml; lane D: strings_widget.xml; lane C1 also owns strings_fmt.xml. -->
+<resources>
+    <string name="app_name">Wakelu</string>
+    <string name="credits">Made by Lu Labs</string>
+
+    <!-- common (kit; lane C2 may reuse) -->
+    <string name="ui_back">Back</string>
+    <string name="ui_more">More options</string>
+    <string name="ui_cancel">Cancel</string>
+    <string name="ui_save">Save</string>
+    <string name="ui_delete">Delete</string>
+    <string name="ui_done">Done</string>
+    <string name="ui_undo">Undo</string>
+    <string name="ui_resume">Resume</string>
+    <string name="ui_ok">OK</string>
+    <string name="ui_add_alarm">Add alarm</string>
+    <string name="ui_a11y_sep">", "</string>
+    <plurals name="ui_minutes"><item quantity="one">%d minute</item><item quantity="other">%d minutes</item></plurals>
+    <plurals name="ui_seconds"><item quantity="one">%d second</item><item quantity="other">%d seconds</item></plurals>
+    <plurals name="ui_times"><item quantity="one">%d time</item><item quantity="other">%d times</item></plurals>
+
+    <!-- main screen -->
+    <string name="main_title">Alarms</string>
+    <string name="main_all_off">All alarms off</string>
+    <string name="main_bar_in">Alarm %1$s</string>
+    <string name="main_menu_edit">Edit</string>
+    <string name="main_menu_sort">Sort</string>
+    <string name="main_menu_new_group">New group</string>
+    <string name="main_menu_reorder">Reorder</string>
+    <string name="main_menu_check">Alarm check</string>
+    <string name="main_menu_widgets">Widgets</string>
+    <string name="main_menu_settings">Settings</string>
+    <string name="main_sort_title">Sort alarms</string>
+    <string name="main_sort_next">By when it rings next</string>
+    <string name="main_sort_time">By time of day</string>
+    <string name="main_sort_custom">Custom order</string>
+    <string name="main_empty_title">No alarms</string>
+    <string name="main_empty_body">Add one and it shows up here and on your widgets.</string>
+    <string name="main_banner_title">Something could stop your alarms from ringing</string>
+    <string name="main_banner_check">Check</string>
+    <string name="main_notif_denied">Notifications are off, so alarms may not show on the lock screen.</string>
+    <string name="main_selected">%1$d selected</string>
+    <string name="main_select_items">Select alarms</string>
+    <string name="main_select_all">All</string>
+    <string name="main_select_all_a11y">Select all</string>
+    <string name="main_act_on">Turn on</string>
+    <string name="main_act_off">Turn off</string>
+    <string name="main_act_skip">Skip next</string>
+    <string name="main_act_pause">Pause until…</string>
+    <string name="main_act_move">Move to group</string>
+    <string name="main_act_delete">Delete</string>
+    <plurals name="main_delete_title"><item quantity="one">Delete %d alarm?</item><item quantity="other">Delete %d alarms?</item></plurals>
+    <string name="main_delete_group_title">Delete group “%1$s”?</string>
+    <string name="main_delete_group_keep">Delete group, keep its alarms</string>
+    <string name="main_delete_group_all">Delete group and its alarms</string>
+    <string name="main_group_new_title">New group</string>
+    <string name="main_group_rename_title">Rename group</string>
+    <string name="main_group_hint">For example, Work days</string>
+    <string name="main_group_rename">Rename</string>
+    <string name="main_group_delete">Delete group</string>
+    <string name="main_group_create">Create</string>
+    <plurals name="main_group_count"><item quantity="one">%d alarm</item><item quantity="other">%d alarms</item></plurals>
+    <string name="main_group_expand">Expand %1$s</string>
+    <string name="main_group_collapse">Collapse %1$s</string>
+    <string name="main_group_switch_a11y">All alarms in %1$s</string>
+    <!-- 0.1.1 lane A3 (R4-S4): sort "next ring" lists every card in ring order with its group as a tag, then a Groups
+         block with each group's header (switch, rename / delete). -->
+    <string name="main_groups_title">Groups</string>
+    <string name="main_tag_sep">" · "</string>
+    <string name="main_card_group_a11y">Group: %1$s</string>
+    <string name="main_move_title">Move to group</string>
+    <string name="main_move_none">No group</string>
+    <string name="main_move_new">New group…</string>
+    <string name="main_skipping">Skipping %1$s</string>
+    <string name="main_paused">Paused until %1$s</string>
+    <string name="main_snoozed">Snoozed until %1$s</string>
+    <string name="main_skipped_toast">Next ring skipped</string>
+    <!-- 0.2.0 fix lane F3 (R5-delta N1): the skip switched the alarm off (its last remaining ring was skipped) -->
+    <string name="main_skipped_off_toast">Last ring skipped · alarm off</string>
+    <string name="main_skip_none">Nothing to skip</string>
+    <string name="main_paused_toast">Paused until %1$s</string>
+    <string name="main_card_a11y_click">Edit alarm</string>
+    <string name="main_card_a11y_long">Select</string>
+    <string name="main_a11y_off">Off</string>
+    <string name="main_reorder_title">Reorder</string>
+    <string name="main_move_up">Move up</string>
+    <string name="main_move_down">Move down</string>
+    <string name="main_today_a11y">today</string>
+
+    <!-- Alarm check -->
+    <string name="check_title">Alarm check</string>
+    <string name="check_ok_summary">Alarms will ring</string>
+    <plurals name="check_issues"><item quantity="one">%d thing could stop alarms</item><item quantity="other">%d things could stop alarms</item></plurals>
+    <plurals name="check_manual"><item quantity="one">%d step to do by hand</item><item quantity="other">%d steps to do by hand</item></plurals>
+    <string name="check_checking">Checking…</string>
+    <string name="check_section_items">Checks</string>
+    <string name="check_open_settings">Open settings</string>
+    <string name="check_mark_done">Mark as done</string>
+    <string name="check_marked">Marked as done</string>
+    <string name="check_status_ok">OK</string>
+    <string name="check_status_warn">Warning</string>
+    <string name="check_status_fail">Problem</string>
+    <string name="check_status_manual">Do this by hand</string>
+    <string name="check_test_title">Test alarm</string>
+    <string name="check_test_body">Rings in 10 seconds with the full ring screen, then deletes itself.</string>
+    <string name="check_test_ring">Ring in 10 s</string>
+    <string name="check_test_silent">Silent test</string>
+    <!-- 0.1.1 lane A2 (R-N5): what each test button does, right under it -->
+    <string name="check_test_loud_cap">Rings out loud</string>
+    <string name="check_test_silent_cap">No sound or vibration</string>
+    <string name="check_test_silent_body">Silent test shows the ring screen with no sound and no vibration, so you can check at night without waking anyone.</string>
+    <string name="check_test_countdown">Rings in %1$d s</string>
+    <string name="check_test_lock">Lock your phone to test the lock screen</string>
+    <string name="check_test_cancel">Cancel test</string>
+    <string name="check_test_ringing">Ringing now</string>
+    <string name="check_test_passed_q">Test passed?</string>
+    <string name="check_test_yes">Yes</string>
+    <string name="check_test_no">It didn\'t ring</string>
+    <string name="check_test_thanks">Great, your alarms can ring.</string>
+    <string name="check_test_missed">The test alarm didn\'t ring on time.</string>
+    <string name="check_test_fix_first">Start with this:</string>
+    <string name="check_test_cleared">Test cancelled</string>
+
+    <!-- Widget gallery -->
+    <string name="gallery_title">Widgets</string>
+    <string name="gallery_sub">All your alarms on the home screen</string>
+    <string name="gallery_size">%1$d × %2$d</string>
+    <string name="gallery_wall">Wallpaper</string>
+    <string name="gallery_wall_light">Light</string>
+    <string name="gallery_wall_dark">Dark</string>
+    <string name="gallery_transparency">Background transparency</string>
+    <string name="gallery_percent">%1$d%%</string>
+    <string name="gallery_color">Colors</string>
+    <string name="gallery_color_auto">Wakelu</string>
+    <string name="gallery_color_light">Light</string>
+    <string name="gallery_color_dark">Dark</string>
+    <string name="gallery_color_wallpaper">Wallpaper colors</string>
+    <string name="gallery_show_all">Show all alarms</string>
+    <string name="gallery_show_all_sub">When off, only alarms that are on are shown</string>
+    <string name="gallery_add">Add to home screen</string>
+    <string name="gallery_add_hint">Or add it by hand: touch and hold an empty spot on the home screen › Widgets › Wakelu</string>
+    <string name="gallery_add_xiaomi">If nothing appears, allow Home screen shortcuts for Wakelu in Settings › Apps › Wakelu › Other permissions</string>
+    <string name="gallery_options_note">Preview only. After placing the widget, touch and hold it › Settings to change its look.</string>
+    <string name="gallery_preview_error">Preview unavailable</string>
+    <string name="gallery_preview_a11y">Preview of the %1$s widget, %2$s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_sec_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">Use system setting</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_sec_ringing">Ringing</string>
+    <string name="settings_upcoming">Upcoming alarm notification</string>
+    <string name="settings_off">Off</string>
+    <string name="settings_minutes_before">%1$s before</string>
+    <string name="settings_ring_for">Ring for</string>
+    <string name="settings_volume_keys">Volume buttons while ringing</string>
+    <string name="settings_vk_snooze">Snooze</string>
+    <string name="settings_vk_dismiss">Dismiss</string>
+    <string name="settings_vk_nothing">Do nothing</string>
+    <string name="settings_sec_defaults">Defaults for new alarms</string>
+    <string name="settings_snooze_interval">Snooze interval</string>
+    <string name="settings_snooze_repeat">Snooze repeat</string>
+    <string name="settings_unlimited">Unlimited</string>
+    <string name="settings_gradual">Gradual volume</string>
+    <string name="settings_vibration">Vibration</string>
+    <string name="settings_sec_more">More</string>
+    <string name="settings_check_sub">Make sure nothing stops your alarms</string>
+    <string name="settings_widgets_sub">Preview and add widgets</string>
+    <string name="settings_sec_about">About</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_privacy">Wakelu uses the internet only while Wakelu Link is on. Otherwise Wakelu sends nothing off your phone.</string>
+</resources>

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 繁體中文（台灣）。app_name/credits 由 coordinator 撰寫；其餘屬 lane C1。 -->
+<resources>
+    <string name="app_name">晨曦時鐘</string>
+    <string name="credits">Lu Labs 製作</string>
+
+    <string name="ui_back">返回</string>
+    <string name="ui_more">更多選項</string>
+    <string name="ui_cancel">取消</string>
+    <string name="ui_save">儲存</string>
+    <string name="ui_delete">刪除</string>
+    <string name="ui_done">完成</string>
+    <string name="ui_undo">復原</string>
+    <string name="ui_resume">恢復</string>
+    <string name="ui_ok">確定</string>
+    <string name="ui_add_alarm">新增鬧鐘</string>
+    <string name="ui_a11y_sep">"，"</string>
+    <plurals name="ui_minutes"><item quantity="other">%d 分鐘</item></plurals>
+    <plurals name="ui_seconds"><item quantity="other">%d 秒</item></plurals>
+    <plurals name="ui_times"><item quantity="other">%d 次</item></plurals>
+
+    <string name="main_title">鬧鐘</string>
+    <string name="main_all_off">所有鬧鐘皆已關閉</string>
+    <string name="main_bar_in">%1$s響鈴</string>
+    <string name="main_menu_edit">編輯</string>
+    <string name="main_menu_sort">排序</string>
+    <string name="main_menu_new_group">新增群組</string>
+    <string name="main_menu_reorder">調整順序</string>
+    <string name="main_menu_check">鬧鐘檢查</string>
+    <string name="main_menu_widgets">小工具</string>
+    <string name="main_menu_settings">設定</string>
+    <string name="main_sort_title">鬧鐘排序</string>
+    <string name="main_sort_next">依下次響鈴時間</string>
+    <string name="main_sort_time">依時間先後</string>
+    <string name="main_sort_custom">自訂順序</string>
+    <string name="main_empty_title">沒有鬧鐘</string>
+    <string name="main_empty_body">新增的鬧鐘會顯示在這裡和小工具上。</string>
+    <string name="main_banner_title">有些設定可能讓鬧鐘無法響起</string>
+    <string name="main_banner_check">檢查</string>
+    <string name="main_notif_denied">通知已關閉，鬧鐘可能無法顯示在鎖定畫面上。</string>
+    <string name="main_selected">已選取 %1$d 個</string>
+    <string name="main_select_items">選取鬧鐘</string>
+    <string name="main_select_all">全部</string>
+    <string name="main_select_all_a11y">全選</string>
+    <string name="main_act_on">開啟</string>
+    <string name="main_act_off">關閉</string>
+    <string name="main_act_skip">略過下一次</string>
+    <string name="main_act_pause">暫停至…</string>
+    <string name="main_act_move">移至群組</string>
+    <string name="main_act_delete">刪除</string>
+    <plurals name="main_delete_title"><item quantity="other">要刪除 %d 個鬧鐘嗎？</item></plurals>
+    <string name="main_delete_group_title">要刪除群組「%1$s」嗎？</string>
+    <string name="main_delete_group_keep">刪除群組，保留鬧鐘</string>
+    <string name="main_delete_group_all">刪除群組及其中的鬧鐘</string>
+    <string name="main_group_new_title">新增群組</string>
+    <string name="main_group_rename_title">重新命名群組</string>
+    <string name="main_group_hint">例如：上班日</string>
+    <string name="main_group_rename">重新命名</string>
+    <string name="main_group_delete">刪除群組</string>
+    <string name="main_group_create">建立</string>
+    <plurals name="main_group_count"><item quantity="other">%d 個鬧鐘</item></plurals>
+    <string name="main_group_expand">展開「%1$s」</string>
+    <string name="main_group_collapse">收合「%1$s」</string>
+    <string name="main_group_switch_a11y">「%1$s」中的所有鬧鐘</string>
+    <!-- 0.1.1 lane A3 (R4-S4): 依下次響鈴時間 = all cards in ring order, each with its group tag; then a 群組 block. -->
+    <string name="main_groups_title">群組</string>
+    <string name="main_tag_sep">"·"</string>
+    <string name="main_card_group_a11y">群組：%1$s</string>
+    <string name="main_move_title">移至群組</string>
+    <string name="main_move_none">不分組</string>
+    <string name="main_move_new">新增群組…</string>
+    <string name="main_skipping">將略過%1$s</string>
+    <string name="main_paused">暫停至%1$s</string>
+    <string name="main_snoozed">貪睡至%1$s</string>
+    <string name="main_skipped_toast">已略過下一次響鈴</string>
+    <string name="main_skipped_off_toast">已略過最後一次響鈴，鬧鐘已關閉</string>
+    <string name="main_skip_none">沒有可略過的響鈴</string>
+    <string name="main_paused_toast">已暫停至%1$s</string>
+    <string name="main_card_a11y_click">編輯鬧鐘</string>
+    <string name="main_card_a11y_long">選取</string>
+    <string name="main_a11y_off">已關閉</string>
+    <string name="main_reorder_title">調整順序</string>
+    <string name="main_move_up">上移</string>
+    <string name="main_move_down">下移</string>
+    <string name="main_today_a11y">今天</string>
+
+    <string name="check_title">鬧鐘檢查</string>
+    <string name="check_ok_summary">鬧鐘會正常響起</string>
+    <plurals name="check_issues"><item quantity="other">有 %d 項設定可能讓鬧鐘無法響起</item></plurals>
+    <plurals name="check_manual"><item quantity="other">還有 %d 個步驟需要手動完成</item></plurals>
+    <string name="check_checking">檢查中…</string>
+    <string name="check_section_items">檢查項目</string>
+    <string name="check_open_settings">開啟設定</string>
+    <string name="check_mark_done">標示為已完成</string>
+    <string name="check_marked">已標示為完成</string>
+    <string name="check_status_ok">正常</string>
+    <string name="check_status_warn">注意</string>
+    <string name="check_status_fail">有問題</string>
+    <string name="check_status_manual">需要手動設定</string>
+    <string name="check_test_title">測試鬧鐘</string>
+    <string name="check_test_body">10 秒後響起並顯示完整的響鈴畫面，響完會自動刪除。</string>
+    <string name="check_test_ring">10 秒後響鈴</string>
+    <string name="check_test_silent">靜音測試</string>
+    <string name="check_test_loud_cap">會發出鈴聲</string>
+    <string name="check_test_silent_cap">不出聲、不震動</string>
+    <string name="check_test_silent_body">靜音測試只會顯示響鈴畫面，不發出聲音也不震動，夜裡測試也不會吵醒別人。</string>
+    <string name="check_test_countdown">%1$d 秒後響鈴</string>
+    <string name="check_test_lock">鎖定手機即可測試鎖定畫面</string>
+    <string name="check_test_cancel">取消測試</string>
+    <string name="check_test_ringing">正在響鈴</string>
+    <string name="check_test_passed_q">測試成功嗎？</string>
+    <string name="check_test_yes">成功</string>
+    <string name="check_test_no">沒有響</string>
+    <string name="check_test_thanks">太好了，鬧鐘可以正常響起。</string>
+    <string name="check_test_missed">測試鬧鐘沒有準時響起。</string>
+    <string name="check_test_fix_first">請先處理這一項：</string>
+    <string name="check_test_cleared">已取消測試</string>
+
+    <string name="gallery_title">小工具</string>
+    <string name="gallery_sub">在主畫面查看所有鬧鐘</string>
+    <string name="gallery_size">%1$d × %2$d</string>
+    <string name="gallery_wall">桌布</string>
+    <string name="gallery_wall_light">淺色</string>
+    <string name="gallery_wall_dark">深色</string>
+    <string name="gallery_transparency">背景透明度</string>
+    <string name="gallery_percent">%1$d%%</string>
+    <string name="gallery_color">顏色</string>
+    <string name="gallery_color_auto">晨曦</string>
+    <string name="gallery_color_light">淺色</string>
+    <string name="gallery_color_dark">深色</string>
+    <string name="gallery_color_wallpaper">桌布顏色</string>
+    <string name="gallery_show_all">顯示所有鬧鐘</string>
+    <string name="gallery_show_all_sub">關閉時只顯示已開啟的鬧鐘</string>
+    <string name="gallery_add">新增至主畫面</string>
+    <string name="gallery_add_hint">也可以手動新增：在主畫面空白處長按 › 小⁠工⁠具 › 晨⁠曦⁠時⁠鐘</string>
+    <string name="gallery_add_xiaomi">如果沒有出現，請到「設定 › 應用程式 › 晨⁠曦⁠時⁠鐘 › 其他權限」允許「主畫面捷徑」</string>
+    <string name="gallery_options_note">這裡僅供預覽。放到主畫面後，長按小工具 › 設定即可調整外觀。</string>
+    <string name="gallery_preview_error">無法顯示預覽</string>
+    <string name="gallery_preview_a11y">%1$s小工具預覽，%2$s</string>
+
+    <string name="settings_title">設定</string>
+    <string name="settings_sec_appearance">外觀</string>
+    <string name="settings_theme">主題</string>
+    <string name="settings_theme_system">依照系統設定</string>
+    <string name="settings_theme_light">淺色</string>
+    <string name="settings_theme_dark">深色</string>
+    <string name="settings_sec_ringing">響鈴</string>
+    <string name="settings_upcoming">鬧鐘即將響起通知</string>
+    <string name="settings_off">關閉</string>
+    <string name="settings_minutes_before">響鈴前 %1$s</string>
+    <string name="settings_ring_for">響鈴時長</string>
+    <string name="settings_volume_keys">響鈴時按音量鍵</string>
+    <string name="settings_vk_snooze">貪睡</string>
+    <string name="settings_vk_dismiss">關閉鬧鐘</string>
+    <string name="settings_vk_nothing">不執行任何動作</string>
+    <string name="settings_sec_defaults">新鬧鐘的預設值</string>
+    <string name="settings_snooze_interval">貪睡間隔</string>
+    <string name="settings_snooze_repeat">貪睡次數</string>
+    <string name="settings_unlimited">不限次數</string>
+    <string name="settings_gradual">音量漸強</string>
+    <string name="settings_vibration">震動</string>
+    <string name="settings_sec_more">更多</string>
+    <string name="settings_check_sub">確認沒有設定會讓鬧鐘無法響起</string>
+    <string name="settings_widgets_sub">預覽並新增小工具</string>
+    <string name="settings_sec_about">關於</string>
+    <string name="settings_version">版本 %1$s</string>
+    <string name="settings_privacy">只有在晨曦 Link 開啟時，晨曦時鐘才會使用網路；其他時候，晨曦時鐘不會把任何資料傳出你的手機。</string>
+</resources>

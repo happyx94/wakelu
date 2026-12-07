@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane T, spec WIDGET_DESIGN_1.1 b.5 (GENERATED, gen_theme_11.py). Switch track, mode "wall": on = a filled
+     track (w_wall_sw_on_track); off = "hollow": the card-coloured fill w_wall_sw_off_fill + a 1.5dp outline
+     w_wall_sw_off_outline. 24dp tall; the 48dp width comes from switchMinWidth (= 2 x the 24dp thumb box), so the track is
+     48x24dp, radius 12, the same box as w_sw_ring / w_sw_ring_solid / w_sw_locked. Swapped in by Ink.switchSlot
+     (setTrackResource); the layouts' android:track is w_sw_track (= the wall variant). -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true">
+        <shape android:shape="rectangle">
+            <size android:height="24dp" />
+            <corners android:radius="12dp" />
+            <solid android:color="@color/w_wall_sw_on_track" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <size android:height="24dp" />
+            <corners android:radius="12dp" />
+            <solid android:color="@color/w_wall_sw_off_fill" />
+            <stroke android:width="1.5dp" android:color="@color/w_wall_sw_off_outline" />
+        </shape>
+    </item>
+</selector>

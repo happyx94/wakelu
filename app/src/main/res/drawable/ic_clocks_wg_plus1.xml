@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane W: "+1 min" on a running / ringing timer: a plus beside a flagged digit one. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M7,8.2h2v3h3v2h-3v3h-2v-3h-3v-2h3z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M14.4,8.4L17.4,6.5H19.4V17.5H17.4V9.3L15.4,10.5Z" />
+</vector>

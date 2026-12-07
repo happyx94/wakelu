@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.2 lane U strings (EN). Same names as values-zh-rTW/strings_02.xml. -->
+<resources>
+    <!-- shared -->
+    <string name="x02_dot">%1$s · %2$s</string>
+    <string name="x02_sep">" · "</string>
+    <string name="x02_range">%1$s – %2$s</string>
+    <string name="x02_add">Add</string>
+    <string name="x02_edit">Edit</string>
+    <string name="x02_close">Close</string>
+    <string name="x02_yesterday">Yesterday</string>
+    <string name="x02_save_failed">Couldn\'t save. Try again.</string>
+    <!-- F4 (emulator QA N2): only ever used inside a sentence ("A link wants to turn off an alarm"), so lower case -->
+    <string name="x02_an_alarm">an alarm</string>
+    <string name="x02_alarm_is_off">Alarm off</string>
+    <string name="x02_next_skip">Next skip: %1$s</string>
+    <string name="x02_hourly_value">Every %1$s until %2$s</string>
+    <string name="x02_hours_short">%1$s h</string>
+    <string name="x02_unavailable_title">Not ready yet</string>
+    <string name="x02_unavailable_body">This screen couldn\'t open. Close it and try again.</string>
+    <plurals name="x02_days">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+
+    <!-- US holidays -->
+    <string name="x02_hol_new_year">New Year\'s Day</string>
+    <string name="x02_hol_mlk">Martin Luther King Jr. Day</string>
+    <string name="x02_hol_presidents">Presidents\' Day</string>
+    <string name="x02_hol_memorial">Memorial Day</string>
+    <string name="x02_hol_juneteenth">Juneteenth</string>
+    <string name="x02_hol_independence">Independence Day</string>
+    <string name="x02_hol_labor">Labor Day</string>
+    <string name="x02_hol_columbus">Columbus Day</string>
+    <string name="x02_hol_veterans">Veterans Day</string>
+    <string name="x02_hol_thanksgiving">Thanksgiving</string>
+    <string name="x02_hol_thanksgiving_friday">Day after Thanksgiving</string>
+    <string name="x02_hol_christmas_eve">Christmas Eve</string>
+    <string name="x02_hol_christmas">Christmas Day</string>
+
+    <!-- Settings › Days off -->
+    <string name="x02_do_title">Days off</string>
+    <string name="x02_do_none_set">No days off set</string>
+    <string name="x02_do_next">Next day off: %1$s · %2$s</string>
+    <string name="x02_do_vacation">Vacation</string>
+    <string name="x02_do_sec_holidays">Holidays</string>
+    <string name="x02_do_us">US holidays</string>
+    <string name="x02_do_us_sub">Alarms set to skip days off stay quiet on the holidays you check.</string>
+    <string name="x02_do_us_note">When a holiday falls on a weekend, the day off moves to the Friday before or the Monday after, as at most workplaces.</string>
+    <string name="x02_do_hol_observed">%1$s (observed for %2$s)</string>
+    <string name="x02_do_sec_ranges">Vacation &amp; other days</string>
+    <string name="x02_do_ended">Ended</string>
+    <string name="x02_do_delete_a11y">Delete %1$s</string>
+    <string name="x02_do_add_range">Add days off</string>
+    <string name="x02_do_ranges_note">Add a trip or any day off. Past entries disappear 30 days after they end.</string>
+    <string name="x02_do_add_range_title">Add days off</string>
+    <string name="x02_do_edit_range_title">Edit days off</string>
+    <string name="x02_do_starts">Starts</string>
+    <string name="x02_do_ends">Ends</string>
+    <string name="x02_do_note">Note</string>
+    <string name="x02_do_note_hint">Note (optional)</string>
+    <string name="x02_do_range_hint">For a single day, keep Starts and Ends the same.</string>
+    <string name="x02_do_sec_work">Work this day anyway</string>
+    <string name="x02_do_work_overrides">%1$s · alarms ring as usual</string>
+    <string name="x02_do_work_not_off">Not a day off anyway</string>
+    <string name="x02_do_add_work">Add a date</string>
+    <string name="x02_do_work_note">Working on a holiday or during a vacation? Add that date and your alarms ring as usual.</string>
+    <string name="x02_do_alarms_count">Alarms set to skip days off: %1$d</string>
+    <string name="x02_do_alarms_none">Turn on \"Skip days off\" in an alarm to use this calendar. New weekday alarms start with it on.</string>
+    <string name="x02_do_alarms_sub">They stay quiet on days off and ring again on the next workday.</string>
+    <string name="x02_do_alarms_title">Alarms that skip days off</string>
+    <string name="x02_do_alarm_no_skip">No days off before its next ring</string>
+
+    <!-- Editor rows -->
+    <string name="x02_ed_skip_title">Skip days off</string>
+    <string name="x02_ed_skip_off">Rings on days off</string>
+    <string name="x02_ed_skip_none">No days off before the next ring</string>
+    <string name="x02_wc_title">Wake-up check</string>
+    <string name="x02_wc_value">%1$s after you dismiss</string>
+    <string name="x02_wc_note">After you dismiss, Wakelu asks if you\'re up. No answer in 2 minutes → it rings again.</string>
+    <string name="x02_wc_note_test">Test alarms never ask.</string>
+    <string name="x02_srs_title">Sunrise</string>
+    <string name="x02_srs_value">%1$s before</string>
+    <string name="x02_srs_needs_perm">Needs permission for full-screen alarms</string>
+    <string name="x02_srs_note">Before the alarm, the screen slowly lights up from deep red to soft daylight. Only the screen gets brighter. No sound.</string>
+    <string name="x02_srs_perm_note">Wakelu isn\'t allowed to show full-screen alarms, so there\'s no sunrise.</string>
+    <string name="x02_srs_fix">Allow full-screen alarms</string>
+    <string name="x02_rp_title">Repeat within the day</string>
+    <string name="x02_rp_note">Ring more than once from one alarm.</string>
+    <string name="x02_rp_then">Then every … min</string>
+    <string name="x02_rp_then_sub">Rings again a few times after you dismiss</string>
+    <string name="x02_rp_hourly">Every … hours</string>
+    <string name="x02_rp_hourly_sub">Rings every few hours until a time you pick</string>
+    <string name="x02_rp_every">Every</string>
+    <string name="x02_rp_every_a11y">Every %1$s</string>
+    <string name="x02_rp_shorter">Shorter interval</string>
+    <string name="x02_rp_longer">Longer interval</string>
+    <string name="x02_rp_until">Until</string>
+    <string name="x02_rp_line">%1$s · every %2$s until %3$s · %4$s</string>
+    <plurals name="x02_rp_rings">
+        <item quantity="one">%d ring</item>
+        <item quantity="other">%d rings</item>
+    </plurals>
+    <string name="x02_rp_err_short">Pick an end at least %1$s after %2$s.</string>
+    <string name="x02_rp_night_hint">Good for night feeds.</string>
+
+
+    <!-- Backup & restore -->
+    <string name="x02_bk_title">Backup &amp; restore</string>
+    <string name="x02_bk_sub">Keep a copy of your alarms in a file</string>
+    <string name="x02_bk_sec_file">Backup file</string>
+    <string name="x02_bk_save">Save backup file</string>
+    <string name="x02_bk_save_sub">Alarms, groups, days off and settings in one small file, saved where you choose</string>
+    <string name="x02_bk_restore">Restore from file</string>
+    <string name="x02_bk_restore_sub">Pick a Wakelu backup file. You\'ll see what\'s in it before anything changes.</string>
+    <string name="x02_bk_preview_title">In this backup</string>
+    <plurals name="x02_bk_alarms">
+        <item quantity="one">%d\u00A0alarm</item>
+        <item quantity="other">%d\u00A0alarms</item>
+    </plurals>
+    <plurals name="x02_bk_groups">
+        <item quantity="one">%d\u00A0group</item>
+        <item quantity="other">%d\u00A0groups</item>
+    </plurals>
+    <string name="x02_bk_days_off">days off</string>
+    <string name="x02_bk_settings">settings</string>
+    <string name="x02_bk_saved_from">Saved %1$s from Wakelu %2$s</string>
+    <string name="x02_bk_from">From Wakelu %1$s</string>
+    <plurals name="x02_bk_warnings">
+        <item quantity="one">%d item can\'t be read and will be left out</item>
+        <item quantity="other">%d items can\'t be read and will be left out</item>
+    </plurals>
+    <string name="x02_bk_replace">Replace all</string>
+    <string name="x02_bk_add">Add to my alarms</string>
+    <string name="x02_bk_modes_note">Add keeps your alarms and adds the ones in the file. Replace all removes your alarms first.</string>
+    <string name="x02_bk_replace_title">Replace all alarms?</string>
+    <plurals name="x02_bk_replace_body">
+        <item quantity="one">Your %1$d alarm will be removed and replaced with the %2$d in the file. This can\'t be undone.</item>
+        <item quantity="other">Your %1$d alarms will be removed and replaced with the %2$d in the file. This can\'t be undone.</item>
+    </plurals>
+    <string name="x02_bk_file_name">wakelu-backup-%1$s.json</string>
+    <string name="x02_bk_no_picker">This phone has no file picker.</string>
+    <string name="x02_bk_saved">Saved %1$s</string>
+    <string name="x02_bk_save_failed">Couldn\'t save the file. Nothing changed.</string>
+    <string name="x02_bk_read_failed">Couldn\'t open that file.</string>
+    <string name="x02_bk_restore_failed">Couldn\'t restore. Your alarms didn\'t change.</string>
+    <string name="x02_bk_the_file">the file</string>
+    <string name="x02_bk_auto_note">Android also backs up Wakelu automatically with your Google backup and brings it back on a new phone.</string>
+    <string name="x02_bk_privacy_note">The file stays where you save it. Wakelu never uploads it.</string>
+    <string name="x02_bk_err_empty">That file is empty.</string>
+    <string name="x02_bk_err_too_big">That file is too big to be a Wakelu backup.</string>
+    <string name="x02_bk_err_not_backup">That isn\'t a Wakelu backup file.</string>
+    <string name="x02_bk_err_too_new">This backup is from a newer Wakelu. Update the app, then try again.</string>
+    <string name="x02_bk_err_broken">This backup is damaged and can\'t be read.</string>
+    <plurals name="x02_bk_res_added">
+        <item quantity="one">%d alarm added</item>
+        <item quantity="other">%d alarms added</item>
+    </plurals>
+    <plurals name="x02_bk_res_removed">
+        <item quantity="one">%d removed</item>
+        <item quantity="other">%d removed</item>
+    </plurals>
+    <plurals name="x02_bk_res_kept">
+        <item quantity="one">%d already here, kept</item>
+        <item quantity="other">%d already here, kept</item>
+    </plurals>
+    <plurals name="x02_bk_res_off">
+        <item quantity="one">%d came back off (its time had passed)</item>
+        <item quantity="other">%d came back off (their time had passed)</item>
+    </plurals>
+    <string name="x02_bk_res_days_off">days off restored</string>
+    <string name="x02_bk_res_settings">settings restored</string>
+    <string name="x02_bk_result">Restored: %1$s.</string>
+
+    <!-- Recent changes: who / what -->
+    <string name="x02_rc_title">Recent changes</string>
+    <plurals name="x02_rc_count">
+        <item quantity="one">%d change</item>
+        <item quantity="other">%d changes</item>
+    </plurals>
+    <string name="x02_rc_empty_title">No changes yet</string>
+    <string name="x02_rc_empty_body">When you, a restore or another app changes an alarm, it shows up here.</string>
+    <string name="x02_rc_note">Wakelu keeps the last 200 changes.</string>
+    <string name="x02_rc_open_alarm">Open alarm</string>
+    <string name="x02_who_you">You</string>
+    <string name="x02_who_restore">Restore</string>
+    <string name="x02_who_link">A link</string>
+    <string name="x02_who_agent">An assistant</string>
+    <string name="x02_log_needs_ok">Refused: %1$s — needs your OK</string>
+    <string name="x02_log_rejected">Refused: %1$s</string>
+    <string name="x02_log_duplicate">Ignored a repeat: %1$s</string>
+    <string name="x02_log_add">Added %1$s</string>
+    <string name="x02_log_edit_time">Changed %1$s → %2$s</string>
+    <string name="x02_log_edit">Edited %1$s</string>
+    <string name="x02_log_enable">Turned on %1$s</string>
+    <string name="x02_log_disable">Turned off %1$s</string>
+    <string name="x02_log_skip">Skipped the next %1$s</string>
+    <string name="x02_log_cancel_skip">Unskipped %1$s</string>
+    <string name="x02_log_pause_until">Paused %1$s until %2$s</string>
+    <string name="x02_log_pause">Paused %1$s</string>
+    <string name="x02_log_resume">Resumed %1$s</string>
+    <string name="x02_log_delete">Deleted %1$s</string>
+    <string name="x02_log_days_off">Changed days off</string>
+    <string name="x02_log_restore">Restored from a backup</string>
+    <string name="x02_log_undo_alarm">Undid a change to %1$s</string>
+    <string name="x02_log_undo">Undid a change</string>
+    <string name="x02_req_add">add %1$s</string>
+    <string name="x02_req_edit">change %1$s</string>
+    <string name="x02_req_enable">turn on %1$s</string>
+    <string name="x02_req_disable">turn off %1$s</string>
+    <string name="x02_req_skip">skip the next %1$s</string>
+    <string name="x02_req_cancel_skip">unskip %1$s</string>
+    <string name="x02_req_pause">pause %1$s</string>
+    <string name="x02_req_pause_until">pause %1$s until %2$s</string>
+    <string name="x02_req_resume">resume %1$s</string>
+    <string name="x02_req_delete">delete %1$s</string>
+    <string name="x02_req_days_off">change your days off</string>
+    <string name="x02_req_restore">restore a backup</string>
+    <string name="x02_req_undo">undo a change</string>
+    <string name="x02_req_days_off_add">mark %1$s as days off</string>
+    <string name="x02_req_days_off_remove">remove the days off %1$s</string>
+
+    <!-- Guard-rail confirm -->
+    <string name="x02_dl_title">%1$s wants to %2$s</string>
+    <string name="x02_dl_body">Nothing changes unless you allow it.</string>
+    <string name="x02_dl_body_silence">This would stop or move an alarm you set. Nothing changes unless you allow it.</string>
+    <string name="x02_dl_asked">Asked at %1$s</string>
+    <string name="x02_dl_allow">Allow</string>
+    <string name="x02_dl_deny">Don\'t allow</string>
+
+    <!-- Still up? (wake-up check) -->
+    <string name="x02_su_kicker">Wake-up check</string>
+    <string name="x02_su_kicker_n">Wake-up check %1$d of %2$d</string>
+    <string name="x02_su_title">Still up?</string>
+    <string name="x02_su_until">until it rings again</string>
+    <string name="x02_su_up">I\'m up</string>
+    <string name="x02_su_note">No answer and the alarm rings again.</string>
+    <string name="x02_su_left">%1$d:%2$02d</string>
+    <plurals name="x02_su_left_a11y_min">
+        <item quantity="one">About %d minute until it rings again</item>
+        <item quantity="other">About %d minutes until it rings again</item>
+    </plurals>
+    <plurals name="x02_su_left_a11y_sec">
+        <item quantity="one">%d second until it rings again</item>
+        <item quantity="other">%d seconds until it rings again</item>
+    </plurals>
+
+    <!-- Sunrise screen -->
+    <string name="x02_sr_alarm_at">Alarm at %1$s</string>
+    <string name="x02_sr_now">ringing now</string>
+    <string name="x02_sr_stop">Stop sunrise</string>
+    <string name="x02_sr_skip">Skip this alarm</string>
+    <string name="x02_sr_skip_title">Skip %1$s?</string>
+    <string name="x02_sr_skip_body">It won\'t ring this time. A repeating alarm still rings next time.</string>
+    <string name="x02_sr_skip_yes">Skip</string>
+
+    <!-- Quick add -->
+    <!-- 0.4 lane-C3:qa-hint (R2-S5): quick add also starts timers (lane A2) -->
+    <string name="x02_qa_hint">Type an alarm or timer…</string>
+    <string name="x02_qa_clear">Clear</string>
+    <string name="x02_qa_open_editor">Open the editor</string>
+    <string name="x02_qa_edit">Edit details</string>
+    <string name="x02_qa_save">Save</string>
+    <string name="x02_qa_skips_days_off">Skips days off</string>
+    <string name="x02_qa_rings_days_off">Rings on days off too</string>
+    <string name="x02_qa_never">Won\'t ring</string>
+    <string name="x02_qa_rings_in">Rings %1$s</string>
+    <string name="x02_qa_ask_ampm">Morning or evening?</string>
+    <string name="x02_qa_ask_noon">Noon or midnight?</string>
+    <string name="x02_qa_ask_past">That time has passed. Did you mean:</string>
+    <string name="x02_qa_fail_no_time">Add a time, like 6:45 or 7pm.</string>
+    <string name="x02_qa_fail_bad_time">That time doesn\'t exist.</string>
+    <string name="x02_qa_fail_bad_date">That date doesn\'t exist.</string>
+    <string name="x02_qa_fail_conflict">Two parts disagree. Try just one.</string>
+    <string name="x02_qa_fail_bad_repeat">Can\'t repeat like that. Pick a repeat in the editor.</string>
+    <string name="x02_qa_fail_too_long">Too long. Keep it under 120 characters.</string>
+</resources>

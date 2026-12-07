@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 "Clocks" lane U1: Timer + Stopwatch tab screens (EN). Traditional Chinese (Taiwan): values-zh-rTW. -->
+<resources>
+    <!-- units (wheel / keypad labels, durations in words: DurationWords) -->
+    <string name="clocks_u1_unit_h">hr</string>
+    <string name="clocks_u1_unit_m">min</string>
+    <string name="clocks_u1_unit_s">sec</string>
+    <string name="clocks_u1_hours">Hours</string>
+    <string name="clocks_u1_minutes">Minutes</string>
+    <string name="clocks_u1_seconds">Seconds</string>
+    <string name="clocks_u1_value_h">%1$d hr</string>
+    <string name="clocks_u1_value_m">%1$d min</string>
+    <string name="clocks_u1_value_s">%1$d sec</string>
+
+    <!-- header (big status line) + live state line -->
+    <string name="clocks_u1_header_running">%1$s in %2$s</string>
+    <string name="clocks_u1_header_running_unnamed">%1$s left</string>
+    <string name="clocks_u1_header_ringing">%1$s: time\'s up</string>
+    <string name="clocks_u1_header_paused">%1$s paused</string>
+    <string name="clocks_u1_header_paused_unnamed">Timer paused</string>
+    <string name="clocks_u1_sub_running">%1$d running</string>
+    <string name="clocks_u1_sub_paused">%1$d paused</string>
+    <string name="clocks_u1_sub_ringing">%1$d ringing</string>
+    <string name="clocks_u1_sub_idle">%1$d not started</string>
+    <string name="clocks_u1_sub_sep">" · "</string>
+
+    <!-- setting a timer -->
+    <string name="clocks_u1_start">Start</string>
+    <string name="clocks_u1_to_keypad">Type the time</string>
+    <string name="clocks_u1_to_wheel">Use the dial</string>
+    <string name="clocks_u1_key_back">Delete last digit</string>
+    <string name="clocks_u1_key_clear">Clear</string>
+    <string name="clocks_u1_max_note">Timers go up to 99:59:59</string>
+    <string name="clocks_u1_length_a11y">Timer length: %1$s</string>
+    <string name="clocks_u1_length_carried_a11y">Timer length: %1$s. Type a new time to replace it.</string>
+    <string name="clocks_u1_presets">Presets</string>
+    <string name="clocks_u1_preset_add">Save as preset</string>
+    <string name="clocks_u1_preset_saved">Saved as a preset</string>
+    <string name="clocks_u1_preset_start_a11y">Start %1$s timer</string>
+    <string name="clocks_u1_preset_edit_a11y">Edit preset</string>
+    <string name="clocks_u1_preset_start">Start now</string>
+    <string name="clocks_u1_preset_earlier">Move earlier</string>
+    <string name="clocks_u1_preset_later">Move later</string>
+    <string name="clocks_u1_preset_delete_q">Delete this preset?</string>
+    <string name="clocks_u1_repeat_last">Repeat last · %1$s</string>
+    <string name="clocks_u1_repeat_last_a11y">Start the last timer again, %1$s</string>
+    <string name="clocks_u1_name">Name</string>
+    <string name="clocks_u1_name_none">None</string>
+    <string name="clocks_u1_name_hint">e.g. Pasta</string>
+    <string name="clocks_u1_name_clear">Clear name</string>
+    <string name="clocks_u1_repeat">Repeat</string>
+    <string name="clocks_u1_repeat_off">Off</string>
+    <string name="clocks_u1_repeat_n">%1$d times</string>
+    <string name="clocks_u1_repeat_forever">Until I stop it</string>
+    <string name="clocks_u1_sound_default_sub">Used for new timers</string>
+    <string name="clocks_u1_sound_timer_title">Sound for %1$s</string>
+    <string name="clocks_u1_vibrate_sub">Vibrate while it rings</string>
+    <string name="clocks_u1_vib_on">On</string>
+    <string name="clocks_u1_vib_off">Off</string>
+
+    <!-- timer cards -->
+    <string name="clocks_u1_round">Round %1$d of %2$d</string>
+    <string name="clocks_u1_round_forever">Round %1$d</string>
+    <string name="clocks_u1_ends">Ends at %1$s</string>
+    <string name="clocks_u1_paused">Paused</string>
+    <string name="clocks_u1_times_up">Time\'s up</string>
+    <string name="clocks_u1_not_started">Not started</string>
+    <string name="clocks_u1_left_a11y">%1$s left</string>
+    <string name="clocks_u1_over_a11y">Over by %1$s</string>
+    <string name="clocks_u1_pause">Pause</string>
+    <string name="clocks_u1_resume">Resume</string>
+    <string name="clocks_u1_stop">Stop</string>
+    <string name="clocks_u1_add_minute">+1 min</string>
+    <string name="clocks_u1_add_minute_a11y">Add 1 minute</string>
+    <string name="clocks_u1_reset">Reset</string>
+    <string name="clocks_u1_restart">Restart</string>
+    <string name="clocks_u1_edit">Edit</string>
+    <string name="clocks_u1_delete">Delete</string>
+    <string name="clocks_u1_rename">Rename</string>
+    <string name="clocks_u1_more">More options</string>
+    <string name="clocks_u1_action_for">%1$s, %2$s</string>
+    <string name="clocks_u1_rename_a11y">Rename</string>
+    <string name="clocks_u1_delete_q">Delete this timer?</string>
+    <string name="clocks_u1_edit_title">Edit timer</string>
+    <string name="clocks_u1_stop_all">Stop all</string>
+    <string name="clocks_u1_add_timer">Add timer</string>
+    <string name="clocks_u1_back_to_list">Back to timers</string>
+
+    <!-- refusals (short toasts) -->
+    <string name="clocks_u1_err_too_many">You can run up to 20 timers. Delete one first.</string>
+    <string name="clocks_u1_err_presets_full">Up to 24 presets</string>
+    <string name="clocks_u1_err_duplicate">That preset already exists</string>
+    <string name="clocks_u1_err_at_max">Timers go up to 99:59:59</string>
+    <string name="clocks_u1_err_lap_limit">Up to 999 laps</string>
+    <string name="clocks_u1_err_nothing">No timer to repeat yet</string>
+    <string name="clocks_u1_err_generic">That didn\'t work. Try again.</string>
+
+    <!-- stopwatch -->
+    <string name="clocks_u1_lap">Lap</string>
+    <string name="clocks_u1_col_lap">Lap</string>
+    <string name="clocks_u1_col_time">Lap time</string>
+    <string name="clocks_u1_col_total">Total</string>
+    <string name="clocks_u1_fastest">Fastest</string>
+    <string name="clocks_u1_slowest">Slowest</string>
+    <string name="clocks_u1_current_lap">Current lap</string>
+    <string name="clocks_u1_lap_row_a11y">Lap %1$s, lap time %2$s, total %3$s</string>
+    <string name="clocks_u1_sw_running">Running</string>
+    <string name="clocks_u1_sw_paused">Paused</string>
+    <string name="clocks_u1_sw_lap_done">Lap %1$s: %2$s</string>
+    <string name="clocks_u1_sw_copy">Copy laps</string>
+    <string name="clocks_u1_sw_share">Share laps</string>
+    <string name="clocks_u1_sw_copied">Laps copied</string>
+    <string name="clocks_u1_sw_more">Show more laps</string>
+    <string name="clocks_u1_sw_hint">Tap Start. Lap records a lap while it runs.</string>
+    <!-- calm permission hints on the Timer list (A1: Clocks.fullScreenAllowed / promotionAllowed) -->
+    <string name="clocks_u1_perm_fs_title">Full-screen alerts are off</string>
+    <string name="clocks_u1_perm_fs_sub">A finished timer won\'t open over the lock screen. Tap to allow.</string>
+    <string name="clocks_u1_perm_live_title">Live Updates are off</string>
+    <string name="clocks_u1_perm_live_sub">Timers won\'t count down on the lock screen and status bar. Tap to turn on.</string>
+    <string name="clocks_u1_perm_hide">Don\'t show again</string>
+    <!-- fix wave 1 (R2-M3): the Timer tab's own sound label (was edit_sound "Alarm sound") -->
+    <string name="clocks_u1_timer_sound">Timer sound</string>
+    <!-- fix wave 1 (R2-S8): the short hour word in visible durations, "1 h 30 min" like the rest of the app;
+         clocks_u1_unit_h ("hr") stays the wheel/keypad column label and the TalkBack word -->
+    <string name="clocks_u1_word_h">h</string>
+</resources>

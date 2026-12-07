@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane P: "Next alarm (compact)", the 2x1 pill (the user's Nov 11 ask; WIDGET_DESIGN_1.1.md §e.1 +
+     coordinator amendments C1-C4). SEE-THROUGH SHADOW COPY of widget_pill.xml (Ink.layout: white see-through text):
+     the same views and ids, every TextView + the 1.0 W.TS shadow (@color/w_shadow, radius 6, dy 1). Keep in step by hand. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:clipToOutline="true">
+    <FrameLayout android:id="@+id/w11p_pill" android:layout_width="match_parent" android:layout_height="80dp"
+        android:layout_gravity="center_vertical" android:clipToOutline="true">
+        <ImageView android:id="@+id/w11p_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:src="@drawable/w11p_bg" android:scaleType="fitXY" android:importantForAccessibility="no" />
+        <FrameLayout android:id="@+id/w11p_discbox" android:layout_width="52dp" android:layout_height="52dp"
+            android:layout_gravity="start|center_vertical" android:layout_marginStart="14dp">
+            <ImageView android:id="@+id/w11p_disc" android:layout_width="match_parent" android:layout_height="match_parent"
+                android:src="@drawable/w11p_disc" android:importantForAccessibility="no" />
+            <ImageView android:id="@+id/w11p_icon" android:layout_width="26dp" android:layout_height="26dp"
+                android:layout_gravity="center" android:src="@drawable/ic_w11_alarm" android:importantForAccessibility="no" />
+        </FrameLayout>
+        <LinearLayout android:id="@+id/w11p_col" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical" android:layout_marginStart="76dp" android:layout_marginEnd="16dp"
+            android:orientation="vertical" android:importantForAccessibility="no">
+            <TextView android:id="@+id/w11p_line" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginBottom="1dp"
+                android:fontFamily="sans-serif-medium"
+                android:textSize="14sp" android:textColor="#FF121212" android:includeFontPadding="false"
+                android:maxLines="1" android:ellipsize="none" android:visibility="visible"
+                android:shadowColor="@color/w_shadow" android:shadowRadius="6" android:shadowDx="0" android:shadowDy="1" />
+            <LinearLayout android:id="@+id/w11p_row" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:baselineAligned="true">
+                <TextView android:id="@+id/w11p_day" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginEnd="4dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:textSize="13sp" android:textColor="#FF121212" android:includeFontPadding="false"
+                    android:maxLines="1" android:ellipsize="none" android:visibility="gone"
+                    android:shadowColor="@color/w_shadow" android:shadowRadius="6" android:shadowDx="0" android:shadowDy="1" />
+                <TextView android:id="@+id/w11p_pre" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginEnd="3dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:textSize="13sp" android:textColor="#FF121212" android:includeFontPadding="false"
+                    android:maxLines="1" android:ellipsize="none" android:visibility="gone"
+                    android:shadowColor="@color/w_shadow" android:shadowRadius="6" android:shadowDx="0" android:shadowDy="1" />
+                <TextView android:id="@+id/w11p_time" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif" android:textStyle="bold" android:fontFeatureSettings="tnum"
+                    android:textSize="29sp" android:textColor="#FF121212" android:includeFontPadding="false"
+                    android:maxLines="1" android:ellipsize="none" android:visibility="visible"
+                    android:shadowColor="@color/w_shadow" android:shadowRadius="6" android:shadowDx="0" android:shadowDy="1" />
+                <TextView android:id="@+id/w11p_post" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginStart="3dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:textSize="13sp" android:textColor="#FF121212" android:includeFontPadding="false"
+                    android:maxLines="1" android:ellipsize="none" android:visibility="gone"
+                    android:shadowColor="@color/w_shadow" android:shadowRadius="6" android:shadowDx="0" android:shadowDy="1" />
+                <TextView android:id="@+id/w11p_count" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:fontFamily="sans-serif"
+                    android:textSize="13sp" android:textColor="#FF121212" android:includeFontPadding="false"
+                    android:maxLines="1" android:ellipsize="none" android:visibility="gone"
+                    android:shadowColor="@color/w_shadow" android:shadowRadius="6" android:shadowDx="0" android:shadowDy="1" />
+            </LinearLayout>
+            <TextView android:id="@+id/w11p_sub" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:fontFamily="sans-serif"
+                android:textSize="13sp" android:textColor="#FF121212" android:includeFontPadding="false"
+                android:maxLines="1" android:ellipsize="none" android:visibility="gone"
+                android:shadowColor="@color/w_shadow" android:shadowRadius="6" android:shadowDx="0" android:shadowDy="1" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

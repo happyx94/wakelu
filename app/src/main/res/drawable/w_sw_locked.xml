@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane W3 (QA N28) / W4 (R4-M1); 1.1 lane T (spec b.5). A member of a group that is off: a dimmed OFF switch picture
+     (never ON), in place of the live Switch, so a tap does nothing, like the app's disabled card switch. 1.1: drawn like
+     the 1.1 OFF switch ("hollow": a 1.5dp outline on the 48x24dp track, radius 12, + the 12dp thumb in its 24dp cell at
+     the start), both in w_switch_locked (38 % alpha). Ink.switchSlot tints the ImageView with the mode's sw_off_outline
+     (setColorFilter = SRC_ATOP: the colour takes the drawable's 38 % alpha). Every shape has an explicit transparent /
+     coloured solid (0.1.1 vc11: a GradientDrawable without one fills opaque black under a colour filter). Same bounds as a
+     live OFF switch by construction (48x24dp fitXY ImageView centred in the 48dp slot). Disabled control: exempt from
+     WCAG 1.4.11; the ratios are INFO. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <size android:width="48dp" android:height="24dp" />
+            <corners android:radius="12dp" />
+            <solid android:color="@android:color/transparent" />
+            <stroke android:width="1.5dp" android:color="@color/w_switch_locked" />
+        </shape>
+    </item>
+    <item android:gravity="start|center_vertical" android:width="24dp" android:height="24dp"
+        android:drawable="@drawable/w_sw_locked_thumb" />
+</layer-list>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane P: 下一個鬧鐘（精簡）, the 2x1 pill (WIDGET_DESIGN_1.1.md §e.1 / §f). Taiwan wording:
+     點一下 (app2 fxu-nit N5 bans the other verb in every zh file, comments included). -->
+<resources>
+    <string name="p11_widget_name">下一個鬧鐘（精簡）</string>
+    <string name="p11_widget_desc">一眼看到下一個鬧鐘的時間</string>
+    <string name="p11_chip">精簡</string>
+    <string name="p11_tap_add">點一下新增</string>
+    <string name="p11_tap_open">點一下開啟</string>
+    <string name="p11_empty_desc">%1$s。%2$s</string>
+    <string name="p11_pv_digits">6:30</string>
+</resources>

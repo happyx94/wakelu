@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane WC (WIDGET_DESIGN_1.1 §g, §e.7). Static picker preview of the World clock widget at a Pixel 4x2
+     (260 x 135 dp) in the Wallpaper colors: London 4:12 PM (Today · +8 h) and Taipei 12:12 AM (Tomorrow · +16 h); city
+     title 14 medium text over the day line small 12 text2, time row_time 24 + marker row_mark 12 (EN after, zh-TW
+     上午 / 下午 before the digits: the _mark_pre / _mark_post strings). Budget: 14 + 2 x 54.5 + 12 = 135 dp; a row's
+     text = 16.4 + 2 + 14.1 = 32.5 dp. Static text only (R2-S6: digits and AM/PM are strings, never a ticking clock view). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:clipToOutline="true">
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/w_bg"
+        android:scaleType="fitXY" android:tint="@color/w_wall_card" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
+        android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingTop="14dp" android:paddingBottom="12dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+            android:orientation="horizontal" android:gravity="center_vertical" android:baselineAligned="false">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:orientation="vertical">
+                <TextView style="@style/W.T.Tk.Title" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:maxLines="1" android:textColor="@color/w_wall_text" android:text="@string/wc11_pv_c1" />
+                <TextView style="@style/W.T.Tk.Small" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp" android:maxLines="1" android:fontFeatureSettings="tnum"
+                    android:textColor="@color/w_wall_text2" android:text="@string/wc11_pv_c1_day" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginStart="8dp" android:orientation="horizontal" android:baselineAligned="true">
+                <TextView style="@style/W.T.Tk.RowMark" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/w_wall_text2" android:text="@string/wc11_pv_c1_mark_pre" />
+                <TextView style="@style/W.T.Tk.RowTime" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/w_wall_text" android:text="@string/wc11_pv_c1_time" />
+                <TextView style="@style/W.T.Tk.RowMark" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/w_wall_text2" android:text="@string/wc11_pv_c1_mark_post" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+            android:orientation="horizontal" android:gravity="center_vertical" android:baselineAligned="false">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:orientation="vertical">
+                <TextView style="@style/W.T.Tk.Title" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:maxLines="1" android:textColor="@color/w_wall_text" android:text="@string/wc11_pv_c2" />
+                <TextView style="@style/W.T.Tk.Small" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp" android:maxLines="1" android:fontFeatureSettings="tnum"
+                    android:textColor="@color/w_wall_text2" android:text="@string/wc11_pv_c2_day" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginStart="8dp" android:orientation="horizontal" android:baselineAligned="true">
+                <TextView style="@style/W.T.Tk.RowMark" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/w_wall_text2" android:text="@string/wc11_pv_c2_mark_pre" />
+                <TextView style="@style/W.T.Tk.RowTime" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/w_wall_text" android:text="@string/wc11_pv_c2_time" />
+                <TextView style="@style/W.T.Tk.RowMark" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/w_wall_text2" android:text="@string/wc11_pv_c2_mark_post" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

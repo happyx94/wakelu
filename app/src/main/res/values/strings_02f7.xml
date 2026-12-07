@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.2.0 fix lane F7 (UX review R6): new strings. EN + zh-TW (values-zh-rTW/strings_02f7.xml). -->
+<resources>
+    <!-- M1: a whole hour in a compact skip cue ("Skips 10 PM"): %1$d hour 1..12, %2$s AM/PM marker -->
+    <string name="x02f7_hour_c">%1$d %2$s</string>
+    <!-- M2: the Next alarm widget's note for a skipped ring before the one it shows: %1$s = its time ("10:00 PM") or,
+         at the same time of day, its day ("tomorrow", "Mon") -->
+    <string name="x02f7_skipped_t">Skipped %1$s</string>
+    <!-- M2: TalkBack for the Next alarm widget with a skipped ring: %1$s time, %2$s day ("tomorrow"), %3$s the note it
+         draws ("Skipped 10:00 PM" / "Skipping tomorrow") -->
+    <string name="x02f7_next_skip_desc">Next alarm %1$s %2$s. %3$s. Edit</string>
+    <!-- M2: the same with the alarm's label: %3$s label, %4$s the note -->
+    <string name="x02f7_next_skip_desc_l">Next alarm %1$s %2$s, %3$s. %4$s. Edit</string>
+    <!-- N5: Days off header when the next day off is a range without a note (no "Vacation" word): %1$s date -->
+    <string name="x02f7_do_next_day">Next day off: %1$s</string>
+</resources>

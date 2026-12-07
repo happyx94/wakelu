@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane P: the pill's fill. White, tinted per colour mode (setColorFilter, the role "container") with
+     alpha = 100 - transparency (setImageAlpha), like the 1.0 card w_bg. The corner radius is far larger than any pill
+     height: GradientDrawable clamps it to half the shorter side, so the ends are true half circles at every size (the
+     pill view's outline gets the same radius from WidgetPill: setViewOutlinePreferredRadius). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#FFFFFFFF" />
+    <corners android:radius="999dp" />
+</shape>

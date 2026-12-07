@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu Link 0.3 (lane L): every user-visible Link string. zh-TW twin: values-zh-rTW/strings_link.xml (same names,
+     same placeholders — the JVM test checks parity). Sentences: %1$s = agent name, %2$s = the alarm ("6:30 AM" or
+     "6:30 AM · Gym"; "deleted" when it is gone), used as "the %2$s alarm", %3$s = extra (new time, date, days-off range). -->
+<resources>
+    <!-- Settings row + screen -->
+    <string name="link_settings_row">Agent access (Wakelu Link)</string>
+    <string name="link_settings_row_off">Off</string>
+    <string name="link_settings_row_on">On</string>
+    <string name="link_title">Agent access</string>
+    <!-- 1.0 FXU S2: translatable now (zh-TW: 「晨曦 Link」, the zh feature name) -->
+    <string name="link_title_sub">Wakelu Link</string>
+    <string name="link_switch">Use Wakelu Link</string>
+    <string name="link_intro">Lets the AI agents you connect see and change your alarms. Your phone stays in charge.</string>
+
+    <!-- Status line -->
+    <string name="link_status_off">Off. Wakelu doesn\'t use the internet.</string>
+    <string name="link_status_connecting">Connecting…</string>
+    <string name="link_status_connected">Connected · last sync %1$s</string>
+    <string name="link_status_offline">Waiting for a connection. Wakelu tries again by itself.</string>
+    <string name="link_status_access">Can\'t reach Wakelu Link — check for an app update</string>
+    <string name="link_status_auth">Wakelu Link didn\'t accept this phone. Turn Link off and on again.</string>
+    <string name="link_status_replaced">Turned off because your Link server let go of this phone (for example, another phone connected).</string>
+    <string name="link_status_unavailable">Not available in this version of Wakelu</string>
+    <string name="link_status_rate">Too many requests. Wakelu tries again soon.</string>
+    <string name="link_status_device_exists">Wakelu Link is still on for another phone. Turn Link off on that phone, then try again. If you no longer have that phone, ask whoever runs your Link server to free it.</string>
+    <string name="link_status_error">Something went wrong (%1$s). Wakelu tries again later.</string>
+    <string name="link_status_auth_off">Wakelu Link didn\'t accept this phone, so Link is off. Turn it on to try again.</string>
+    <string name="link_status_error_off">Wakelu Link stopped because of an error (%1$s), so Link is off. Turn it on to try again.</string>
+    <!-- FX2 (UX R4-8): ACCESS_REFUSED after Link turned itself off -->
+    <string name="link_status_access_off">Wakelu Link didn\'t accept this app\'s key, so Link is off. Check for an app update, then turn it on again.</string>
+    <string name="link_status_connected_push_off">Connected · last sync %1$s · no instant updates right now, Wakelu checks every 30 minutes</string>
+    <string name="link_status_last_sync">Last sync %1$s.</string>
+    <string name="link_status_join">%1$s %2$s</string>
+    <string name="link_push_on">Instant: changes from your agents arrive within seconds.</string>
+    <string name="link_push_off">No instant updates on this phone: Wakelu checks for agent changes when you open it and every 30 minutes.</string>
+
+    <!-- What Link shares -->
+    <string name="link_sec_shares">What Link shares</string>
+    <string name="link_shares_body">Only this goes to your Wakelu Link server:\n• your alarms: time, label, days and each alarm\'s own settings (a custom sound only as \"custom\", never the file), and who made each alarm and who changed it last\n• your days off, including a range\'s note, and whether each alarm group is on or off (no names)\n• next ring times and your phone\'s time zone\n• agents\' changes and your Undo, Allow or Deny of them, and requests waiting for you\n• the app version\n\nA push token goes to Google\'s push service and your Link server. Agents can see the time zone, so they can tell when you travel. Your Link server never gets Wakelu\'s app-wide settings, group names, contacts, location, or your phone\'s model or hardware IDs.</string>
+    <string name="link_internet_body">Wakelu uses the internet only while Link is on. Turn Link off and Wakelu goes back to working fully offline.</string>
+    <string name="link_guard_body">An agent can\'t turn off, skip, pause or delete an alarm you made, change its time, days or sound, make it ring less, or add days off unless you tap Allow. Every change an agent makes shows a notification (when many pile up, one “More agent activity” notification stands in for the older ones); you can undo most of them there or in Agent activity.</string>
+    <string name="link_boss_body">Your phone stays in charge: your alarms always ring from this phone, with or without internet.</string>
+    <string name="link_agent_alarms_body">An alarm an agent created can be changed freely by that agent until you edit it yourself. For other agents, and for that agent after you edit it, the rule above applies.</string>
+    <string name="link_google_body">While Link is on and this phone has Google Play services, Google\'s push service (Firebase Cloud Messaging) sees an install ID and that the app is Wakelu, so agent changes arrive within seconds. A push carries only a wake-up signal, never anything about your alarms.</string>
+
+    <!-- Waiting for you -->
+    <string name="link_sec_waiting">Waiting for you</string>
+    <string name="link_expires">Expires %1$s</string>
+    <string name="link_request_text">Allow only if you asked for this. The request expires after 24 hours.</string>
+
+    <!-- Connected agents -->
+    <string name="link_sec_agents">Connected agents</string>
+    <string name="link_agents_loading">Loading…</string>
+    <string name="link_agents_none">No agents yet</string>
+    <string name="link_agents_failed">Couldn\'t load your agents. Try again later.</string>
+    <string name="link_level_view">Can view alarms</string>
+    <string name="link_level_edit_own">Can change its own alarms</string>
+    <string name="link_level_full">Can change all alarms</string>
+    <string name="link_agent_seen">last used %1$s</string>
+    <string name="link_agent_never">not used yet</string>
+    <string name="link_agent_revoked">Access removed</string>
+    <string name="link_agent_unconfirmed">Not confirmed on this phone yet, so it can change only its own alarms. To confirm, tap it, then Change access.</string>
+    <string name="link_agent_change_level">Change access</string>
+    <string name="link_agent_copy_key">Copy setup key</string>
+    <string name="link_agent_revoke">Remove access</string>
+    <string name="link_revoke_title">Remove access for %1$s?</string>
+    <string name="link_revoke_msg">%1$s won\'t be able to see or change your alarms anymore.</string>
+    <string name="link_revoke_yes">Remove</string>
+    <string name="link_key_title">Copy the setup key for %1$s?</string>
+    <string name="link_key_msg">The key can be copied only once. Paste it into %1$s\'s settings right after copying.</string>
+    <string name="link_key_copy">Copy</string>
+    <string name="link_key_done_title">Setup key copied</string>
+    <string name="link_key_done_msg">Client ID: %1$s\n\nThe secret is on your clipboard. Paste it within a minute; Wakelu clears it from the clipboard after 60 seconds.</string>
+    <string name="link_key_copy_id">Copy client ID</string>
+    <string name="link_key_gone">This setup key was already copied. A new key has to be made for this agent.</string>
+    <string name="link_clip_label">Wakelu setup key</string>
+    <string name="link_failed">Couldn\'t reach Wakelu Link. Try again later.</string>
+
+    <!-- Agent activity -->
+    <string name="link_sec_activity">Agent activity</string>
+    <string name="link_sec_rules">Rules for agents</string>
+    <string name="link_activity_none">No agent activity yet</string>
+    <string name="link_st_applied">Done</string>
+    <string name="link_st_waiting">Waiting for your OK</string>
+    <string name="link_st_asked">Asked for your OK</string>
+    <string name="link_st_denied">You denied it</string>
+    <string name="link_st_expired">No answer within 24 hours</string>
+    <string name="link_st_refused">Not done</string>
+    <string name="link_st_undone">You undid it</string>
+    <string name="link_st_allowed">You allowed it</string>
+    <string name="link_why_level">this agent\'s access doesn\'t allow it</string>
+    <string name="link_why_unknown">the alarm no longer exists</string>
+    <string name="link_why_link_off">Link was turned off</string>
+    <string name="link_why_late">the request arrived too late</string>
+    <string name="link_why_bad">the request wasn\'t valid</string>
+    <string name="link_why_other">the phone couldn\'t do it</string>
+    <!-- FX2 (UX R4-5): SyncPlan.R_BUSY (PENDING_MAX requests already waiting) -->
+    <string name="link_why_busy">too many requests were already waiting for your OK</string>
+    <string name="link_why_revoked">you removed this agent\'s access on this phone</string>
+    <string name="link_why_quota">this agent already has 10 alarms of its own</string>
+
+    <!-- Shared bits -->
+    <string name="link_join">%1$s · %2$s</string>
+    <string name="link_range">%1$s – %2$s</string>
+    <string name="link_alarm_unknown">deleted</string>
+    <string name="link_changed_by">Changed by %1$s · %2$s</string>
+
+    <!-- Applied (Undo notification, activity) -->
+    <string name="link_done_add">%1$s added the %2$s alarm</string>
+    <string name="link_done_edit">%1$s moved the %2$s alarm to %3$s</string>
+    <string name="link_done_edit_plain">%1$s changed the %2$s alarm</string>
+    <string name="link_done_on">%1$s turned on the %2$s alarm</string>
+    <string name="link_done_off">%1$s turned off the %2$s alarm</string>
+    <string name="link_done_skip">%1$s skipped the next %2$s alarm</string>
+    <string name="link_done_unskip">%1$s stopped skipping the %2$s alarm</string>
+    <string name="link_done_pause">%1$s paused the %2$s alarm until %3$s</string>
+    <string name="link_done_resume">%1$s resumed the %2$s alarm</string>
+    <string name="link_done_delete">%1$s deleted the %2$s alarm</string>
+    <string name="link_done_daysoff_add">%1$s added days off: %3$s</string>
+    <string name="link_done_daysoff_remove">%1$s removed days off: %3$s</string>
+
+    <!-- Approval requests (Allow / Deny) -->
+    <string name="link_want_add">%1$s wants to add the %2$s alarm</string>
+    <string name="link_want_edit">%1$s wants to change the %2$s alarm and move it to %3$s</string>
+    <string name="link_want_edit_plain">%1$s wants to change the %2$s alarm</string>
+    <string name="link_want_on">%1$s wants to turn on the %2$s alarm</string>
+    <string name="link_want_off">%1$s wants to turn off the %2$s alarm</string>
+    <string name="link_want_skip">%1$s wants to skip the next %2$s alarm</string>
+    <string name="link_want_skip_at">%1$s wants to skip %3$s</string>
+    <string name="link_want_unskip">%1$s wants to stop skipping the %2$s alarm</string>
+    <string name="link_want_pause">%1$s wants to pause the %2$s alarm until %3$s</string>
+    <string name="link_want_resume">%1$s wants to resume the %2$s alarm</string>
+    <string name="link_want_delete">%1$s wants to delete the %2$s alarm</string>
+    <string name="link_want_daysoff_add">%1$s wants to add days off: %3$s</string>
+    <string name="link_want_daysoff_add_one">%1$s wants to make %3$s a day off</string>
+    <string name="link_silences_one">(silences 1 alarm)</string>
+    <string name="link_silences_many">(silences %1$d alarms)</string>
+    <string name="link_want_daysoff_remove">%1$s wants to remove days off: %3$s</string>
+    <!-- v1.5.1 (L8, emulator QA Q2b N1 / N4 / N6): compact heads-up title (agent + action + time) and value -->
+    <string name="link_hu_add">%1$s: add %2$s?</string>
+    <string name="link_hu_edit">%1$s: change %2$s?</string>
+    <string name="link_hu_edit_plain">%1$s: change %2$s?</string>
+    <string name="link_hu_on">%1$s: turn on %2$s?</string>
+    <string name="link_hu_off">%1$s: turn off %2$s?</string>
+    <string name="link_hu_skip">%1$s: skip %2$s?</string>
+    <string name="link_hu_unskip">%1$s: stop skipping %2$s?</string>
+    <string name="link_hu_pause">%1$s: pause %2$s?</string>
+    <string name="link_hu_resume">%1$s: resume %2$s?</string>
+    <string name="link_hu_delete">%1$s: delete %2$s?</string>
+    <string name="link_hu_daysoff_add">%1$s: add days off?</string>
+    <string name="link_hu_daysoff_add_one">%1$s: add a day off?</string>
+    <string name="link_hu_daysoff_remove">%1$s: remove days off?</string>
+    <string name="link_hu_alarm_unknown">an alarm</string>
+    <string name="link_hv_change">%1$s → %2$s</string>
+    <string name="link_hv_until">Until %1$s</string>
+    <string name="link_hv_skips">Skips %1$s</string>
+    <string name="link_hv_silences_one">silences 1 alarm</string>
+    <string name="link_hv_silences_many">silences %1$d alarms</string>
+    <string name="link_hv_ring">%1$s, %2$s</string>
+
+    <!-- Refused / denied / expired attempts (activity) -->
+    <string name="link_ask_add">%1$s asked to add the %2$s alarm</string>
+    <string name="link_ask_edit">%1$s asked to move the %2$s alarm to %3$s</string>
+    <string name="link_ask_edit_plain">%1$s asked to change the %2$s alarm</string>
+    <string name="link_ask_on">%1$s asked to turn on the %2$s alarm</string>
+    <string name="link_ask_off">%1$s asked to turn off the %2$s alarm</string>
+    <string name="link_ask_skip">%1$s asked to skip the next %2$s alarm</string>
+    <string name="link_ask_unskip">%1$s asked to stop skipping the %2$s alarm</string>
+    <string name="link_ask_pause">%1$s asked to pause the %2$s alarm until %3$s</string>
+    <string name="link_ask_resume">%1$s asked to resume the %2$s alarm</string>
+    <string name="link_ask_delete">%1$s asked to delete the %2$s alarm</string>
+    <string name="link_ask_daysoff_add">%1$s asked to add days off: %3$s</string>
+    <string name="link_ask_daysoff_remove">%1$s asked to remove days off: %3$s</string>
+
+    <!-- Notifications -->
+    <string name="link_ch_changes">Agent changes</string>
+    <string name="link_ch_changes_desc">One notification for each change an AI agent makes to your alarms, most with Undo</string>
+    <string name="link_ch_requests">Agent requests</string>
+    <string name="link_ch_requests_desc">An agent asks you first before it turns off, skips, pauses or deletes an alarm you made, changes its time, days or sound, makes it ring less, or adds days off</string>
+    <string name="link_undo">Undo</string>
+    <string name="link_allow">Allow</string>
+    <string name="link_deny">Deny</string>
+    <string name="link_review">Review</string>
+    <string name="link_more_review">+%1$d more — open to review</string>
+    <string name="link_open_review">Open to review</string>
+    <string name="link_undo_failed">Couldn\'t undo this change</string>
+    <!-- FX2 (M1): the one summary when the Link notification budget (8) left something out; Agent activity's Undo dialog -->
+    <string name="link_more_title">More agent activity</string>
+    <string name="link_more_text">Some agent changes or requests aren\'t shown here. Open Agent access to see, undo or answer them.</string>
+    <string name="link_undo_confirm">Undo this change?</string>
+    <string name="link_replaced_title">Wakelu Link turned off</string>
+    <string name="link_replaced_text">Your Link server let go of this phone (for example, another phone connected), so Link was turned off here.</string>
+
+    <!-- Switch confirmations -->
+    <string name="link_on_title">Turn on Wakelu Link?</string>
+    <string name="link_on_msg">An agent can\'t turn off, skip, pause or delete an alarm you made, change its time, days or sound, make it ring less, or add days off unless you tap Allow. Every change an agent makes shows a notification (when many pile up, one “More agent activity” notification stands in for the older ones); you can undo most of them there or in Agent activity. Wakelu uses the internet only while Link is on.\n\nSo the AI agents you connect can see and change your alarms, Wakelu copies this to your Wakelu Link server:\n• your alarms: times, labels, days, each alarm\'s own settings, and who made it and who changed it last\n• your days off and their notes, and whether each alarm group is on (no names)\n• next ring times and your time zone\n• agents\' changes, your Undo of them, requests waiting for you and your answers\n• the app version, and a push token (also sent to Google\'s push service)</string>
+    <string name="link_on_yes">Turn on</string>
+    <string name="link_off_title">Turn off Wakelu Link?</string>
+    <string name="link_off_msg">Your agents won\'t be able to see or change your alarms, and requests waiting for your OK are dropped. Wakelu stops using the internet. If this phone is online, your Link server deletes its copy of your alarms right away; if it isn\'t, the server deletes it after 3 days without hearing from this phone.</string>
+    <string name="link_off_yes">Turn off</string>
+    <!-- Approval details (PROTOCOL v1.3 M1): every changed field, whose alarm, who last changed its label -->
+    <string name="link_owner_you">Your alarm</string>
+    <string name="link_owner_agent">Created by %1$s</string>
+    <string name="link_owner_app">Created by another app</string>
+    <string name="link_label_changed">Label last changed by %1$s %2$s</string>
+    <string name="link_ago_now">just now</string>
+    <string name="link_ago_min">%1$d min ago</string>
+    <string name="link_ago_hours">%1$d h ago</string>
+    <string name="link_ago_days">%1$d d ago</string>
+    <string name="link_line_change">%1$s: %2$s → %3$s</string>
+    <string name="link_line_value">%1$s: %2$s</string>
+    <string name="link_f_time">Time</string>
+    <string name="link_f_days">Repeat</string>
+    <string name="link_f_date">Date</string>
+    <string name="link_f_enabled">Alarm</string>
+    <string name="link_f_paused">Paused until</string>
+    <string name="link_f_series">Repeat within the day</string>
+    <string name="link_f_sound">Sound</string>
+    <string name="link_f_volume">Volume</string>
+    <string name="link_f_vibrate">Vibrate</string>
+    <string name="link_f_gradual">Gradual volume</string>
+    <string name="link_f_snooze_min">Snooze interval</string>
+    <string name="link_f_snooze_max">Snooze repeat</string>
+    <string name="link_f_wake_check">Wake-up check</string>
+    <string name="link_f_sunrise">Sunrise</string>
+    <string name="link_f_group">Group</string>
+    <string name="link_f_skip_daysoff">Skip days off</string>
+    <string name="link_f_label">Label</string>
+    <string name="link_v_on">On</string>
+    <string name="link_v_off">Off</string>
+    <string name="link_v_none">None</string>
+    <string name="link_v_once">One time</string>
+    <string name="link_v_sound_default">Default tone</string>
+    <string name="link_v_sound_custom">Custom sound</string>
+    <string name="link_v_unlimited">Unlimited</string>
+    <string name="link_v_minutes">%1$d min</string>
+    <string name="link_v_seconds">%1$d s</string>
+    <string name="link_v_times">%1$d×</string>
+    <string name="link_v_no_group">No group</string>
+    <string name="link_v_no_label">No label</string>
+    <string name="link_v_not_paused">Not paused</string>
+    <!-- L7 (Link 0.3.0, v1.5.1) -->
+    <string name="link_f_skip">Skipped ring</string>
+    <string name="link_f_daysoff">Days off</string>
+    <string name="link_details_unavailable">Details unavailable</string>
+    <string name="link_why_group">agents can\'t move alarms between groups</string>
+    <string name="link_status_reason">%1$s (%2$s)</string>
+    <string name="link_level_asked">Asked for: %1$s. Pick a level to confirm it.</string>
+    <string name="link_takeover_title">Wakelu Link started over</string>
+    <string name="link_takeover_text">Wakelu Link started over for this phone: another phone took over Link while it was off here. Check Connected agents.</string>
+    <string name="link_takeover_ok">Got it</string>
+</resources>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1.1 (per-row switch ids). Every switch a widget
+     draws gets its OWN view id: alarm rows w_row_sw_0..47 by position, Groups-block rows w_grp_sw_0..15, list items
+     (ListView rows: AdapterView never saves child state) w_row_sw_l / w_grp_sw_l, and a row past the pool (taller than
+     any phone widget: 48 x the 30 dp compact row = 1440 dp) w_row_sw_x / w_grp_sw_x. The ids go on the switch's own
+     nested RemoteViews (layout widget_sw, RemoteViews(pkg, layout, viewId), API 31), see WidgetSwitchIds. -->
+<resources>
+    <item name="w_row_sw_0" type="id" />
+    <item name="w_row_sw_1" type="id" />
+    <item name="w_row_sw_2" type="id" />
+    <item name="w_row_sw_3" type="id" />
+    <item name="w_row_sw_4" type="id" />
+    <item name="w_row_sw_5" type="id" />
+    <item name="w_row_sw_6" type="id" />
+    <item name="w_row_sw_7" type="id" />
+    <item name="w_row_sw_8" type="id" />
+    <item name="w_row_sw_9" type="id" />
+    <item name="w_row_sw_10" type="id" />
+    <item name="w_row_sw_11" type="id" />
+    <item name="w_row_sw_12" type="id" />
+    <item name="w_row_sw_13" type="id" />
+    <item name="w_row_sw_14" type="id" />
+    <item name="w_row_sw_15" type="id" />
+    <item name="w_row_sw_16" type="id" />
+    <item name="w_row_sw_17" type="id" />
+    <item name="w_row_sw_18" type="id" />
+    <item name="w_row_sw_19" type="id" />
+    <item name="w_row_sw_20" type="id" />
+    <item name="w_row_sw_21" type="id" />
+    <item name="w_row_sw_22" type="id" />
+    <item name="w_row_sw_23" type="id" />
+    <item name="w_row_sw_24" type="id" />
+    <item name="w_row_sw_25" type="id" />
+    <item name="w_row_sw_26" type="id" />
+    <item name="w_row_sw_27" type="id" />
+    <item name="w_row_sw_28" type="id" />
+    <item name="w_row_sw_29" type="id" />
+    <item name="w_row_sw_30" type="id" />
+    <item name="w_row_sw_31" type="id" />
+    <item name="w_row_sw_32" type="id" />
+    <item name="w_row_sw_33" type="id" />
+    <item name="w_row_sw_34" type="id" />
+    <item name="w_row_sw_35" type="id" />
+    <item name="w_row_sw_36" type="id" />
+    <item name="w_row_sw_37" type="id" />
+    <item name="w_row_sw_38" type="id" />
+    <item name="w_row_sw_39" type="id" />
+    <item name="w_row_sw_40" type="id" />
+    <item name="w_row_sw_41" type="id" />
+    <item name="w_row_sw_42" type="id" />
+    <item name="w_row_sw_43" type="id" />
+    <item name="w_row_sw_44" type="id" />
+    <item name="w_row_sw_45" type="id" />
+    <item name="w_row_sw_46" type="id" />
+    <item name="w_row_sw_47" type="id" />
+    <item name="w_row_sw_l" type="id" />
+    <item name="w_row_sw_x" type="id" />
+    <item name="w_grp_sw_0" type="id" />
+    <item name="w_grp_sw_1" type="id" />
+    <item name="w_grp_sw_2" type="id" />
+    <item name="w_grp_sw_3" type="id" />
+    <item name="w_grp_sw_4" type="id" />
+    <item name="w_grp_sw_5" type="id" />
+    <item name="w_grp_sw_6" type="id" />
+    <item name="w_grp_sw_7" type="id" />
+    <item name="w_grp_sw_8" type="id" />
+    <item name="w_grp_sw_9" type="id" />
+    <item name="w_grp_sw_10" type="id" />
+    <item name="w_grp_sw_11" type="id" />
+    <item name="w_grp_sw_12" type="id" />
+    <item name="w_grp_sw_13" type="id" />
+    <item name="w_grp_sw_14" type="id" />
+    <item name="w_grp_sw_15" type="id" />
+    <item name="w_grp_sw_l" type="id" />
+    <item name="w_grp_sw_x" type="id" />
+</resources>

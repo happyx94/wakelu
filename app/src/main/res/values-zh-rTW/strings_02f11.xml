@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.2.0 fix lane F11 (QA HyperOS vc13 NIT-2) — 繁體中文（台灣）. %1$s 時間已經過 X02Fmt.obj（數字開頭時前面加空格）. -->
+<resources>
+    <string name="x02f11_next_desc">下一個鬧鐘：%2$s%1$s。編輯</string>
+    <string name="x02f11_next_desc_l">下一個鬧鐘：%2$s%1$s，%3$s。編輯</string>
+    <string name="x02f11_next_desc_c">下一個鬧鐘：%2$s%1$s。%3$s。編輯</string>
+    <string name="x02f11_next_desc_lc">下一個鬧鐘：%2$s%1$s，%3$s。%4$s。編輯</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane W. Timer widget provider (base widget_*_info model). updatePeriodMillis 0: the widget redraws only
+     on state changes (ClocksWidgetHook from lane A1, its own buttons, boot / time / zone / language receivers);
+     the seconds are ticked by the launcher (Chronometer / TextClock), never by the app. -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/clocks_wg_timer_desc"
+    android:minWidth="250dp" android:minHeight="110dp"
+    android:targetCellWidth="4" android:targetCellHeight="2"
+    android:minResizeWidth="100dp" android:minResizeHeight="90dp"
+    android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="0"
+    android:initialLayout="@layout/clocks_wg_root"
+    android:previewLayout="@layout/clocks_wg_timer_preview"
+    android:previewImage="@drawable/clocks_wg_preview_timer"
+    android:configure="com.lulabs.wakelu.clocks.widget.ClocksWidgetConfigActivity"
+    android:widgetFeatures="reconfigurable|configuration_optional"
+    android:widgetCategory="home_screen" />

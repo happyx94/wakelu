@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 "Clocks", lane A2: Settings › Backup & restore carries timers + world clock (backup version 2, file
+     export only); quick add starts timers ("timer 10 min"). -->
+<resources>
+    <!-- Backup & restore -->
+    <string name="clocks_a2_bk_save_sub">Alarms, groups, days off, settings, timers and world clock in one small file, saved where you choose</string>
+    <plurals name="clocks_a2_bk_timers">
+        <item quantity="one">%d\u00A0timer</item>
+        <item quantity="other">%d\u00A0timers</item>
+    </plurals>
+    <plurals name="clocks_a2_bk_presets">
+        <item quantity="one">%d\u00A0preset</item>
+        <item quantity="other">%d\u00A0presets</item>
+    </plurals>
+    <plurals name="clocks_a2_bk_cities">
+        <item quantity="one">%d\u00A0city</item>
+        <item quantity="other">%d\u00A0cities</item>
+    </plurals>
+    <string name="clocks_a2_bk_modes_note">Timers and world clock: Add keeps yours and adds the ones that are new. Replace all swaps in the file\'s presets, saved timers and cities; timers that are running keep going.</string>
+    <string name="clocks_a2_bk_res_clocks">Timers and world clock restored.</string>
+    <plurals name="clocks_a2_bk_res_clocks_skipped">
+        <item quantity="one">Timers and world clock restored; %d item skipped.</item>
+        <item quantity="other">Timers and world clock restored; %d items skipped.</item>
+    </plurals>
+    <string name="clocks_a2_bk_res_clocks_failed">Couldn\'t restore timers and world clock. Your alarms were restored.</string>
+    <string name="clocks_a2_bk_clocks_missed">Timers and world clock couldn\'t be added to this file. Your alarms are in it.</string>
+
+    <!-- Quick add: timers -->
+    <string name="clocks_a2_dur_h">%1$d h</string>
+    <string name="clocks_a2_dur_m">%1$d min</string>
+    <string name="clocks_a2_dur_s">%1$d s</string>
+    <string name="clocks_a2_qa_timer">Timer</string>
+    <string name="clocks_a2_qa_ends_at">Ends at %1$s</string>
+    <string name="clocks_a2_qa_ends_day">Ends %1$s</string>
+    <string name="clocks_a2_qa_ask">Timer for how long?</string>
+    <string name="clocks_a2_qa_ask_one">Is this the length you meant?</string>
+    <string name="clocks_a2_qa_fail_no_length">How long? Try \"timer 10 min\".</string>
+    <string name="clocks_a2_qa_fail_zero">A timer needs at least 1 second.</string>
+    <string name="clocks_a2_qa_fail_too_long">Too long. Timers go up to 99:59:59.</string>
+    <string name="clocks_a2_qa_fail_bad_number">Couldn\'t read that length. Try \"timer 10 min\".</string>
+    <string name="clocks_a2_qa_start">Start timer</string>
+    <string name="clocks_a2_qa_started">Timer started · %1$s</string>
+    <string name="clocks_a2_qa_show">Show</string>
+    <string name="clocks_a2_qa_too_many">You can run up to %1$d timers. Delete one first.</string>
+    <string name="clocks_a2_qa_bad_length">Timers run from 1 second to 99:59:59.</string>
+    <string name="clocks_a2_qa_start_failed">Couldn\'t start the timer.</string>
+</resources>

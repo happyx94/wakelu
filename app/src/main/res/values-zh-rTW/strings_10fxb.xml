@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.0 lane FXB — 繁體中文（台灣）. Same names as values/strings_10fxb.xml. -->
+<resources>
+    <string name="x10b_do_delete_off_a11y">刪除休假日 %1$s</string>
+    <string name="x10b_do_delete_work_a11y">刪除照常上班日 %1$s</string>
+    <string name="x10b_missed_zone">時區已變更</string>
+    <string name="x10b_missed_clock">時間已變更</string>
+    <string name="x10b_task_waiting">等你確認</string>
+</resources>

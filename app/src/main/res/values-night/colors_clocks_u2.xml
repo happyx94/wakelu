@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane U2: the Undo snackbar, dark theme (light inverse surface). -->
+<resources>
+    <color name="clocks_u2_snack_bg">#E4E4E9</color>
+    <color name="clocks_u2_snack_text">#121212</color>
+    <color name="clocks_u2_snack_action">#1A56BD</color>
+</resources>

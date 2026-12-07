@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4「時鐘」lane X：就寢提醒（clocks/bed）。繁體中文（台灣）。 -->
+<resources>
+    <string name="clocks_x_title">就寢提醒</string>
+    <string name="clocks_x_intro">依下一個鬧鐘自動算好時間，在睡前輕輕提醒你。</string>
+    <string name="clocks_x_on">開啟</string>
+    <string name="clocks_x_off">關閉</string>
+    <string name="clocks_x_set_on">開啟 · %1$s</string>
+
+    <string name="clocks_x_goal">睡眠目標</string>
+    <string name="clocks_x_lead">提醒時間</string>
+    <string name="clocks_x_lead_bedtime">就寢時</string>
+    <string name="clocks_x_lead_before">就寢前 %1$s</string>
+    <plurals name="clocks_x_hours"><item quantity="other">%d 小時</item></plurals>
+    <plurals name="clocks_x_minutes"><item quantity="other">%d 分鐘</item></plurals>
+    <string name="clocks_x_hm">%1$d 小時 %2$d 分鐘</string>
+    <string name="clocks_x_notif_settings">通知音效與樣式</string>
+    <string name="clocks_x_notif_settings_sub">音效、震動、鎖定畫面</string>
+    <string name="clocks_x_note">不會響鈴，也不會更動你的鬧鐘，只會在睡前送出一則通知。就寢時間＝下一個鬧鐘的時間減去睡眠目標。若就寢時間落在 %1$s 到 %2$s 之間，就不提醒。</string>
+
+    <string name="clocks_x_pv_at">%1$s：%2$s 提醒就寢（%3$s 的鬧鐘）</string>
+    <string name="clocks_x_pv_at_sub">就寢 %1$s · 睡 %2$s</string>
+    <string name="clocks_x_pv_sent">%1$s：已送出提醒（%2$s 的鬧鐘）</string>
+    <string name="clocks_x_pv_off">目前關閉。開啟後，會在睡前提醒你。</string>
+    <string name="clocks_x_pv_no_alarm">目前沒有開啟的鬧鐘，所以沒有要安排的提醒。</string>
+    <string name="clocks_x_pv_not_eligible">下一次響鈴是貪睡、再次響鈴、起床確認或測試鬧鐘，響過之後會重新安排。</string>
+    <string name="clocks_x_pv_daytime">%1$s 的鬧鐘換算出的就寢時間是 %2$s，落在白天，所以不提醒。</string>
+    <string name="clocks_x_pv_past">%1$s 鬧鐘的就寢時間已過，響鈴後會為下一個鬧鐘安排。</string>
+    <string name="clocks_x_pv_dismissed">今晚不提醒。%1$s 的鬧鐘仍會照常響起。</string>
+    <string name="clocks_x_pv_undo">還是提醒我</string>
+    <string name="clocks_x_tonight">今晚</string>
+    <string name="clocks_x_tomorrow_night">明晚</string>
+    <string name="clocks_x_weekday_night">%1$s晚上</string>
+    <string name="clocks_x_date_night">%1$s晚上</string>
+    <string name="clocks_x_warn_app">晨曦時鐘的通知已關閉，所以無法顯示提醒。</string>
+    <string name="clocks_x_warn_channel">系統設定中已關閉「就寢提醒」通知。</string>
+    <string name="clocks_x_warn_fix">開啟</string>
+
+    <string name="clocks_x_ch_name">就寢提醒</string>
+    <string name="clocks_x_ch_desc">依下一個鬧鐘，在睡前送出一則通知。需自行開啟。</string>
+    <string name="clocks_x_n_in_m">%1$d 分鐘後就寢</string>
+    <string name="clocks_x_n_in_h">%1$d 小時後就寢</string>
+    <string name="clocks_x_n_in_hm">%1$d 小時 %2$d 分鐘後就寢</string>
+    <string name="clocks_x_n_now">該睡覺了</string>
+    <string name="clocks_x_n_text">%2$s 的鬧鐘響起前，睡滿 %1$s</string>
+    <string name="clocks_x_n_text_late">%1$s 的鬧鐘會在 %2$s響起</string>
+    <string name="clocks_x_n_sub">就寢 %1$s</string>
+    <string name="clocks_x_n_label">%1$s · %2$s</string>
+    <string name="clocks_x_n_not_tonight">今晚不提醒</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 "Clocks", lane T: bottom tabs (clocks.ui.TabBar / Tabs). Tab labels double as the tab screens'
+     big header titles (ClocksTabActivity). -->
+<resources>
+    <string name="clocks_tab_alarm">Alarm</string>
+    <string name="clocks_tab_world">World clock</string>
+    <string name="clocks_tab_stopwatch">Stopwatch</string>
+    <string name="clocks_tab_timer">Timer</string>
+    <!-- TalkBack role of one slot ("World clock, Tab, 2 of 4"), like Material's bottom navigation items. -->
+    <string name="clocks_tab_role">Tab</string>
+</resources>

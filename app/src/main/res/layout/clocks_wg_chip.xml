@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane W: one preset chip of the empty Timer widget (or the "+" cell). 1.1 lane WC (§e.5): a 48 dp touch
+     cell holding a 32 dp full pill (tonal fill, ClocksInk.chip), one label line `label` 13 medium on_tonal with 12 dp
+     side padding; a named preset reads "Pasta · 8m" when that fits whole, else its name (ClocksTimerWidget). The sub
+     view stays gone (its id is part of ClocksInk.chip). Margins 3 + 3 = 6 dp between chips. Always opaque, so no _sh
+     copy. Tap = start that preset (ClocksWidgetActionReceiver) / open Timer. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/clocks_wg_chip" android:layout_width="0dp" android:layout_height="48dp"
+    android:layout_weight="1" android:layout_marginStart="3dp" android:layout_marginEnd="3dp">
+    <ImageView android:id="@+id/clocks_wg_chip_fill" android:layout_width="match_parent" android:layout_height="32dp"
+        android:layout_gravity="center_vertical" android:src="@drawable/clocks_wg_chip" android:scaleType="fitXY"
+        android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="center" android:orientation="vertical" android:gravity="center_horizontal"
+        android:paddingStart="12dp" android:paddingEnd="12dp">
+        <TextView android:id="@+id/clocks_wg_chip_label" style="@style/W.T.Tk.Label" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:fontFeatureSettings="tnum" />
+        <TextView android:id="@+id/clocks_wg_chip_sub" style="@style/W.T.Tk.Small" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:fontFeatureSettings="tnum" android:visibility="gone" />
+    </LinearLayout>
+    <ImageView android:id="@+id/clocks_wg_chip_icon" android:layout_width="20dp" android:layout_height="20dp"
+        android:layout_gravity="center" android:src="@drawable/w_ic_add" android:importantForAccessibility="no"
+        android:visibility="gone" />
+</FrameLayout>

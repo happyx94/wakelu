@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Wakelu" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:colorAccent">@color/db_accent</item>
+        <item name="android:colorPrimary">@color/db_accent</item>
+        <item name="android:windowBackground">@color/db_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:textColorPrimary">@color/db_text</item>
+        <item name="android:textColorSecondary">@color/db_text_2</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+    </style>
+
+    <!-- 1.0 FXU M2: dark twin of values/themes.xml's picker overlay. Accent text blue #7FB0FF on db_surface_2 (7.04:1),
+         black on it for the selected day (9.56:1); the framework's #555555 header + dial replaced (db_text_2 was 3.20:1). -->
+    <style name="ThemeOverlay.Wakelu.Picker" parent="">
+        <item name="android:colorAccent">@color/db_accent_text</item>
+        <item name="android:colorControlActivated">@color/db_accent_text</item>
+        <item name="android:colorBackgroundFloating">@color/db_surface_2</item>
+        <item name="android:textColorPrimaryInverse">@color/db_on_accent</item>
+        <item name="android:textColorSecondaryInverse">@color/db_picker_head_text_2</item>
+        <item name="android:datePickerStyle">@style/Widget.Wakelu.DatePicker</item>
+        <item name="android:timePickerStyle">@style/Widget.Wakelu.TimePicker</item>
+    </style>
+    <style name="Widget.Wakelu.DatePicker" parent="@android:style/Widget.Material.DatePicker">
+        <item name="android:headerBackground">@color/db_picker_head</item>
+    </style>
+    <style name="Widget.Wakelu.TimePicker" parent="@android:style/Widget.Material.TimePicker">
+        <item name="android:headerBackground">@color/db_picker_head</item>
+        <item name="android:numbersBackgroundColor">@color/db_picker_dial</item>
+    </style>
+</resources>

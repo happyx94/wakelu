@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane P: "Next alarm (compact)", the 2x1 pill (WIDGET_DESIGN_1.1.md §e.1 / §f; spec names
+     widget_next_compact_name / _desc = p11_widget_name / _desc here). Everything else the pill says comes from the 1.0
+     strings (w_empty, w_empty_none, w_grp_off, w_off, w_snoozed_x, x02a_ch_wake, ring_default_label, w_sep, w_pv_l1,
+     w_pv_am_pre / w_pv_am_post). -->
+<resources>
+    <string name="p11_widget_name">Next alarm (compact)</string>
+    <string name="p11_widget_desc">The time of your very next alarm, at a glance</string>
+    <!-- the in-app gallery's kind chip, right after "Next alarm" -->
+    <string name="p11_chip">Compact</string>
+    <!-- empty-state sub lines under "No alarms on" / "Group off" -->
+    <string name="p11_tap_add">Tap to add</string>
+    <string name="p11_tap_open">Tap to open</string>
+    <!-- TalkBack for the empty pill: head, then the sub line -->
+    <string name="p11_empty_desc">%1$s. %2$s</string>
+    <!-- the picker preview's sample digits (§g: "Work" over "6:30 AM"; marker order from w_pv_am_pre / w_pv_am_post) -->
+    <string name="p11_pv_digits">6:30</string>
+</resources>

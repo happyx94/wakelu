@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane R1 (0.3 SHOULD-R1): the HyperOS background hint on the Agent access screen. -->
+<resources>
+    <string name="clocks_link_bg_hint">小米和 Redmi 手機的 HyperOS 可能會在背景停止晨曦時鐘，代理程式的變更會等到你開啟 App 才套用。請在「鬧鐘檢查」中開啟「自啟動」，並把「省電策略」設為「無限制」。</string>
+    <string name="clocks_link_bg_open">開啟鬧鐘檢查</string>
+</resources>

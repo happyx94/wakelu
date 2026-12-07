@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Formatting strings (util/Fmt.kt). Owned by lane C. -->
+<resources>
+    <string name="fmt_am">AM</string>
+    <string name="fmt_pm">PM</string>
+    <string name="fmt_until_now">in under a minute</string>
+    <string name="fmt_until_m">in %1$d min</string>
+    <string name="fmt_until_h">in %1$d h</string>
+    <string name="fmt_until_hm">in %1$d h %2$d min</string>
+    <string name="fmt_until_d">in %1$d d</string>
+    <string name="fmt_until_dh">in %1$d d %2$d h</string>
+    <string name="fmt_head_now">Alarm in less than a minute</string>
+    <string name="fmt_head_in">Alarm in %1$s</string>
+    <string name="fmt_join">" "</string>
+    <string name="fmt_list_sep">", "</string>
+    <plurals name="fmt_days"><item quantity="one">%d day</item><item quantity="other">%d days</item></plurals>
+    <plurals name="fmt_hours"><item quantity="one">%d hour</item><item quantity="other">%d hours</item></plurals>
+    <plurals name="fmt_minutes"><item quantity="one">%d minute</item><item quantity="other">%d minutes</item></plurals>
+    <string name="fmt_today">Today</string>
+    <string name="fmt_tomorrow">Tomorrow</string>
+    <!-- R2-N10: the same words inside a sentence ("Skipping tomorrow 6:30 AM") -->
+    <string name="fmt_today_mid">today</string>
+    <string name="fmt_tomorrow_mid">tomorrow</string>
+    <string name="fmt_every_day">Every day</string>
+    <string name="fmt_weekdays">Weekdays</string>
+    <string name="fmt_weekends">Weekends</string>
+    <string name="fmt_day_time">%1$s %2$s</string>
+    <!-- index = DayOfWeek.value - 1 (Monday first) -->
+    <string-array name="fmt_day_letters"><item>M</item><item>T</item><item>W</item><item>T</item><item>F</item><item>S</item><item>S</item></string-array>
+    <string-array name="fmt_day_short"><item>Mon</item><item>Tue</item><item>Wed</item><item>Thu</item><item>Fri</item><item>Sat</item><item>Sun</item></string-array>
+    <!-- added by lane C1 -->
+    <string name="fmt_date_dot_time">%1$s · %2$s</string>
+    <string name="fmt_series">then %2$d more, every %1$d min</string>
+    <string name="fmt_series_full">%1$s, %2$s (until %3$s)</string>
+</resources>

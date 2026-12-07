@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.0, lane FXU (UX review fixes for RC3). zh-TW twin: values-zh-rTW/strings_10fxu.xml. -->
+<resources>
+    <!-- S1: TalkBack, once when a test alarm starts (the countdown chip no longer announces every second) -->
+    <string name="fxu_test_announce_start">Test alarm rings in %1$d seconds</string>
+</resources>

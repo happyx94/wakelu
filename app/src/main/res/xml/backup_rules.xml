@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.2 (lane A): android:fullBackupContent for any path that still reads it (adb backup / older
+     transports). Same rule as data_extraction_rules.xml: only the alarm store. -->
+<full-backup-content>
+    <include domain="device_file" path="wakelu-store.json" />
+</full-backup-content>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane W2 (R2-M1). The "!" drawn on the badge disc (tinted warn_bg at runtime, so it reads as a cut-out). A drawn mark,
+     not a font glyph: same weight and position in every language and font scale. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="20dp" android:height="20dp"
+    android:viewportWidth="20" android:viewportHeight="20">
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M10,4.2c0.8,0 1.35,0.62 1.28,1.4l-0.5,6.1c-0.04,0.42 -0.38,0.73 -0.78,0.73s-0.74,-0.31 -0.78,-0.73l-0.5,-6.1c-0.07,-0.78 0.48,-1.4 1.28,-1.4z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M10,13.6a1.15,1.15 0,1 1,0 2.3a1.15,1.15 0,1 1,0 -2.3z" />
+</vector>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane U2: World clock tab, city picker, time converter. EN. Traditional Chinese (Taiwan) in
+     values-zh-rTW/strings_clocks_u2.xml (same names + placeholders; checked by test/jvm/clocks_world_ui). -->
+<resources>
+    <!-- Offset vs home, visible (U+2212 minus for "behind"). -->
+    <string name="clocks_w_off_same">Same time</string>
+    <string name="clocks_w_off_ahead_h">+%1$d h</string>
+    <string name="clocks_w_off_ahead_hm">+%1$d h %2$d min</string>
+    <string name="clocks_w_off_ahead_m">+%1$d min</string>
+    <string name="clocks_w_off_behind_h">−%1$d h</string>
+    <string name="clocks_w_off_behind_hm">−%1$d h %2$d min</string>
+    <string name="clocks_w_off_behind_m">−%1$d min</string>
+    <!-- Offset vs home, spoken (TalkBack). -->
+    <string name="clocks_w_sp_same">same time as here</string>
+    <string name="clocks_w_sp_hours_one">%1$d hour</string>
+    <string name="clocks_w_sp_hours_other">%1$d hours</string>
+    <string name="clocks_w_sp_minutes_one">%1$d minute</string>
+    <string name="clocks_w_sp_minutes_other">%1$d minutes</string>
+    <string name="clocks_w_sp_join_hm">%1$s %2$s</string>
+    <string name="clocks_w_sp_ahead">%1$s ahead</string>
+    <string name="clocks_w_sp_behind">%1$s behind</string>
+    <!-- Day vs home (visible + spoken). -->
+    <string name="clocks_w_day_m2">2 days ago</string>
+    <string name="clocks_w_day_m1">Yesterday</string>
+    <string name="clocks_w_day_0">Today</string>
+    <string name="clocks_w_day_p1">Tomorrow</string>
+    <string name="clocks_w_day_p2">In 2 days</string>
+    <string name="clocks_w_sday_m2">2 days ago</string>
+    <string name="clocks_w_sday_m1">yesterday</string>
+    <string name="clocks_w_sday_0">today</string>
+    <string name="clocks_w_sday_p1">tomorrow</string>
+    <string name="clocks_w_sday_p2">in 2 days</string>
+    <!-- Amounts / durations. -->
+    <string name="clocks_w_amt_h">%1$d h</string>
+    <string name="clocks_w_amt_m">%1$d min</string>
+    <string name="clocks_w_amt_hm">%1$d h %2$d min</string>
+    <!-- DST notes. %1$s = amount ("1 h"), %2$s = date ("Sun, Nov 1"). -->
+    <string name="clocks_w_dst_fwd">Clocks go forward %1$s on %2$s</string>
+    <string name="clocks_w_dst_back">Clocks go back %1$s on %2$s</string>
+    <string name="clocks_w_dst_then">%1$s · then %2$s</string>
+    <string name="clocks_w_dst_then_same">%1$s · then same time as here</string>
+    <string name="clocks_w_dst_same_here">%1$s · same as here</string>
+    <string name="clocks_w_home_first">From %1$s: %2$s</string>
+    <string name="clocks_w_home_first_same">From %1$s: same time</string>
+    <string name="clocks_w_home_fwd">Clocks here go forward %1$s on %2$s</string>
+    <string name="clocks_w_home_back">Clocks here go back %1$s on %2$s</string>
+    <!-- Spoken row: "Tokyo, Japan, 3:12 PM tomorrow, 17 hours ahead". -->
+    <string name="clocks_w_sp_place">%1$s, %2$s</string>
+    <string name="clocks_w_sp_time_day">%1$s %2$s</string>
+    <string name="clocks_w_sp_row">%1$s, %2$s, %3$s</string>
+    <string name="clocks_w_sp_note">%1$s. %2$s</string>
+    <string name="clocks_w_sp_home">Your time in %1$s: %2$s, %3$s</string>
+    <!-- Converter. -->
+    <string name="clocks_w_conv_hint">Now · drag to compare times</string>
+    <string name="clocks_w_conv_at">%1$s · %2$s</string>
+    <string name="clocks_w_rel_in">in %1$s</string>
+    <string name="clocks_w_rel_ago">%1$s ago</string>
+    <string name="clocks_w_rel_soon">in under a minute</string>
+    <string name="clocks_w_rel_just">under a minute ago</string>
+    <string name="clocks_w_conv_desc">Compare time</string>
+    <string name="clocks_w_now">Now</string>
+    <string name="clocks_w_now_desc">Back to now</string>
+    <!-- Set an alarm at this time. -->
+    <string name="clocks_w_alarm_set">Set an alarm at this time</string>
+    <string name="clocks_w_alarm_title">New alarm at this time</string>
+    <string name="clocks_w_alarm_your_time">%1$s · %2$s (your time)</string>
+    <string name="clocks_w_alarm_overlap">Clocks go back that night, so %1$s happens twice. The alarm rings at the first %1$s, %2$s before the moment you picked.</string>
+    <string name="clocks_w_alarm_continue">Continue</string>
+    <string name="clocks_w_alarm_label">%1$s %2$s</string>
+    <string name="clocks_w_alarm_hint">You can review it before saving.</string>
+    <!-- Screen + list. -->
+    <string name="clocks_w_add_city">Add city</string>
+    <string name="clocks_w_more">More options</string>
+    <string name="clocks_w_edit">Edit</string>
+    <string name="clocks_w_select_title">Select cities</string>
+    <string name="clocks_w_selected_n">%1$d selected</string>
+    <string name="clocks_w_all">All</string>
+    <string name="clocks_w_remove">Remove</string>
+    <string name="clocks_w_removed_one">Removed %1$s</string>
+    <string name="clocks_w_removed_n">Removed %1$d cities</string>
+    <string name="clocks_w_undo">Undo</string>
+    <string name="clocks_w_reorder">Drag to reorder %1$s</string>
+    <string name="clocks_w_move_up">Move up</string>
+    <string name="clocks_w_move_down">Move down</string>
+    <string name="clocks_w_moved_to">%1$s moved to position %2$d</string>
+    <string name="clocks_w_edit_list">Edit list</string>
+    <string name="clocks_w_swipe_hint">Swipe a city sideways to remove it</string>
+    <string name="clocks_w_loading">Loading cities…</string>
+    <string name="clocks_w_empty_title">No cities yet</string>
+    <string name="clocks_w_empty_body">Add cities to see their time at a glance and compare times with yours.</string>
+    <string name="clocks_w_quick_add">Quick add</string>
+    <string name="clocks_w_too_many">You can add up to %1$d cities</string>
+    <string name="clocks_w_dup">%1$s is already in your list</string>
+    <string name="clocks_w_failed">Couldn\'t save that change. Try again.</string>
+    <string name="clocks_w_added_toast">Added %1$s</string>
+    <!-- City picker. -->
+    <string name="clocks_w_search_hint">City, country or time zone</string>
+    <string name="clocks_w_clear">Clear search</string>
+    <string name="clocks_w_recent">Recently added</string>
+    <string name="clocks_w_popular">Popular cities</string>
+    <string name="clocks_w_results">Results</string>
+    <string name="clocks_w_no_results">No matching cities</string>
+    <string name="clocks_w_no_results_hint">Try a country, a time zone like Asia/Tokyo, or an offset like UTC+9.</string>
+    <string name="clocks_w_added">Added</string>
+    <string name="clocks_w_sp_added">%1$s, already in your list</string>
+    <!-- Saved cities this phone can't resolve (R2-S11, fix wave 1): a quiet footer under the list + its Remove. -->
+    <string name="clocks_w_hidden_one">%1$d city can\'t be shown on this phone</string>
+    <string name="clocks_w_hidden_other">%1$d cities can\'t be shown on this phone</string>
+    <string name="clocks_w_hidden_remove_a11y">Remove the cities that can\'t be shown</string>
+    <string name="clocks_w_removed_hidden_one">Removed %1$d city</string>
+    <!-- The city index failed to build (R2-S11): a distinct state with Retry, never "No cities yet". -->
+    <string name="clocks_w_load_failed">Couldn\'t load cities. Try again.</string>
+    <string name="clocks_w_retry">Retry</string>
+    <!-- City picker (fix wave 2): the same error state as the tab; TalkBack name of its Retry (starts with the visible word). -->
+    <string name="clocks_w_retry_a11y">Retry loading cities</string>
+</resources>

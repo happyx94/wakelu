@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane P: the pill PREVIEW's fixed sizes (widget_pill_preview.xml; a static layout can't measure). The
+     live pill is sized from the reported cell in code (WidgetPillRules). The preview is drawn at the launcher's own
+     2x1 size, as small as ~130 dp wide (Pixel 5-column) and up to ~185 dp (One UI 4x6), so it is laid out to stay
+     WHOLE at 130 dp: pill 64 dp, disc 38 dp (inset 13), glyph 20 dp, text column from 59 dp, end 14 dp -> 57 dp of
+     column; "6:30 AM" at 18 bold + 11 medium = 56.2 dp, 「上午 6:30」 at 16 + 11 = 56.5 dp (Noto Sans Bold / Medium /
+     CJK TC advances: test/v11/pill/gen/gen_preview.py, widths mode). Sizes in dp: a picture of the pill, so a large
+     font scale never cuts it. -->
+<resources>
+    <dimen name="p11_pv_time">18dp</dimen>
+</resources>

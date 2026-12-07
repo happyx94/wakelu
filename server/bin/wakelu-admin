@@ -1,0 +1,162 @@
+#!/usr/bin/env node
+'use strict';
+// wakelu-admin — run inside the container: docker exec [-i] wakelu-api wakelu-admin <command>
+// Never prints or accepts a secret on argv/env; stash-setup-key reads {"clientSecret":"…"} from STDIN only.
+process.umask(0o077);
+const path = require('node:path');
+const src = path.join(__dirname, '..', 'src');
+const dbm = require(path.join(src, 'db.js'));
+const { config } = require(path.join(src, 'server.js'));
+const { makeFcm, loopbackEndpoints } = require(path.join(src, 'fcm.js'));
+const C = require(path.join(src, 'commands.js'));
+const devices = require(path.join(src, 'devices.js'));
+
+const USAGE = `usage: wakelu-admin <command>
+  principal add --type phone|agent --name N --client-id ID [--level view|edit_own|full] [--rpm N] [--writes-per-day N]
+  principal list
+  principal revoke N | principal unrevoke N
+  principal level N view|edit_own|full   (revoke / downgrade also cancel the agent's queued + delivered commands)
+  stash-setup-key N --device ID
+                           (reads {"clientSecret":"…"} JSON from STDIN; ID = the full 16-hex id of the current phone from
+                            \`device list\` — refused unless it is the current linked phone (active, or Link off); bound to
+                            that phone, one reveal there only, 7 days; prints its full id, status, created, last seen)
+  enroll --minutes N       (1–30: lets ONE phone link without a device key, e.g. after a reinstall; prints only the end time)
+  device release           (every device replaced + their mirrors, setup keys and in-flight commands dropped; prints counts)
+  device list
+  fcm-test                 (push "sync" to the active device; prints HTTP status + FCM message name only)
+  fcm-test --dry-run       (mint the OAuth token + FCM validate_only to a fake token; prints only whether the mint worked,
+                            the HTTP status and FCM's error status: 400 INVALID_ARGUMENT = auth works, 401/403 = credential problem)
+  fcm-test --token-stdin   (reads ONE registration token from STDIN, sends the exact "sync" message; prints HTTP status +
+                            message name or FCM error status — never the token)`;
+
+function flags(args) {
+  const o = {}; const rest = [];
+  for (let i = 0; i < args.length; i++) {
+    if (args[i].startsWith('--')) { const k = args[i].slice(2); const v = args[i + 1]; if (v === undefined || v.startsWith('--')) throw new Error('missing value for --' + k); o[k] = v; i++; } else rest.push(args[i]);
+  }
+  return { o, rest };
+}
+const iso = (ms) => (ms ? new Date(ms).toISOString().replace(/\.\d+Z$/, 'Z') : '-');
+function readStdin(max = 4096) {
+  return new Promise((resolve, reject) => {
+    if (process.stdin.isTTY) { reject(new Error('pipe the JSON on stdin')); return; }
+    let s = ''; process.stdin.setEncoding('utf8');
+    process.stdin.on('data', (c) => { s += c; if (s.length > max) reject(new Error('stdin too large')); });
+    process.stdin.on('end', () => resolve(s)); process.stdin.on('error', reject);
+  });
+}
+
+async function main(argv) {
+  const cfg = config();
+  const db = dbm.open(cfg.dbFile);
+  const [cmd, sub, ...more] = argv;
+  const need = (name) => {
+    const p = db.get('SELECT * FROM principals WHERE name = ?', name || '');
+    if (!p) throw new Error('no principal named ' + JSON.stringify(String(name || '').slice(0, 30)));
+    return p;
+  };
+  if (cmd === 'principal' && sub === 'add') {
+    const { o } = flags(more);
+    dbm.addPrincipal(db, { type: o.type, name: o.name, clientId: o['client-id'], level: o.level, rpm: o.rpm, writesPerDay: o['writes-per-day'] });
+    const p = need(o.name);
+    console.log(`added ${p.type} ${p.name} level=${p.level} rpm=${p.rpm} writes/day=${p.writes_per_day}`);
+  } else if (cmd === 'principal' && sub === 'list') {
+    const rows = db.all('SELECT p.*, s.expires_at AS sk FROM principals p LEFT JOIN setup_keys s ON s.name = p.name ORDER BY p.type DESC, p.name');
+    console.log('name\ttype\tlevel\trpm\twrites/day\trevoked\tlast_seen\tsetup_key\tclient_id');
+    for (const p of rows) {
+      console.log([p.name, p.type, p.level, p.rpm, p.writes_per_day, p.revoked_at ? iso(p.revoked_at) : 'no', iso(p.last_seen_at),
+        p.sk && p.sk > Date.now() ? 'waiting (until ' + iso(p.sk) + ')' : '-', p.client_id].join('\t'));
+    }
+  } else if (cmd === 'principal' && (sub === 'revoke' || sub === 'unrevoke')) {
+    const p = need(more[0]);
+    const now = Date.now();
+    const n = db.tx(() => {
+      db.run('UPDATE principals SET revoked_at = ? WHERE name = ?', sub === 'revoke' ? now : null, p.name);
+      return sub === 'revoke' ? C.cancelForAgent(db, p.name, 'revoked', now) : 0;
+    });
+    console.log(`${sub}d ${p.name}` + (sub === 'revoke' ? ` (cancelled ${n} in-flight command${n === 1 ? '' : 's'})` : ''));
+  } else if (cmd === 'principal' && sub === 'level') {
+    const p = need(more[0]);
+    if (p.type !== 'agent' || !dbm.LEVELS.includes(more[1])) throw new Error('level must be one of ' + dbm.LEVELS.join('|') + ' (agents only)');
+    const n = db.tx(() => {
+      db.run('UPDATE principals SET level = ? WHERE name = ?', more[1], p.name);
+      return C.levelChanged(db, p.name, p.level, more[1]);
+    });
+    console.log(`${p.name} level=${more[1]}` + (n ? ` (cancelled ${n} in-flight command${n === 1 ? '' : 's'})` : ''));
+  } else if (cmd === 'stash-setup-key') {
+    // v1.5.1 R2-2(3): the admin names the phone (--device <full id> from `device list`); it must be the current live device
+    // (devices.liveDevice). The output shows that device's full id, status, created and last seen — never the secret.
+    const { o, rest } = flags(more);
+    if (rest.length || Object.keys(o).some((k) => k !== 'device') || o.device === undefined) {
+      throw new Error('usage: wakelu-admin stash-setup-key N --device <device id from `device list`> (JSON {"clientSecret":"…"} on STDIN)');
+    }
+    if (!/^[0-9a-f]{16}$/.test(o.device)) throw new Error('--device must be the full 16-hex device id from `wakelu-admin device list`');
+    const p = need(sub);
+    if (p.type !== 'agent') throw new Error('setup keys are for agents only');
+    let j;
+    try { j = JSON.parse(await readStdin()); } catch { throw new Error('stdin must be JSON {"clientSecret":"…"}'); }
+    const s = j && j.clientSecret;
+    if (!j || Object.keys(j).length !== 1 || typeof s !== 'string' || !/^[A-Za-z0-9._~+/=-]{16,256}$/.test(s)) throw new Error('stdin must be JSON {"clientSecret":"…"} (16–256 token chars)');
+    const exp = Date.now() + 7 * 86400e3;
+    const devLine = (d) => `${d.id} (status ${d.status}, created ${iso(d.created_at)}, last seen ${iso(d.last_seen_at)})`;
+    const dev = db.tx(() => { // the check and the insert in one transaction (no register can slip in between)
+      const live = devices.liveDevice(db);
+      if (!live) throw new Error('no-device: link the phone first (setup keys are bound to the phone that may reveal them)');
+      const d = db.get('SELECT id, status, created_at, last_seen_at FROM devices WHERE id = ?', live.id);
+      if (d.id !== o.device) throw new Error(`device-mismatch: --device ${o.device} is not the current phone, which is ${devLine(d)}; nothing stored`);
+      db.run(`INSERT INTO setup_keys(name, secret, expires_at, device_id) VALUES(?,?,?,?) ON CONFLICT(name) DO UPDATE SET
+              secret = excluded.secret, expires_at = excluded.expires_at, device_id = excluded.device_id`, p.name, s, exp, d.id);
+      return d;
+    });
+    console.log(`stored setup key for ${p.name} (one reveal on phone ${devLine(dev)}, expires ${iso(exp)})`);
+  } else if (cmd === 'enroll') {
+    const { o, rest } = flags([sub, ...more].filter((x) => x !== undefined));
+    if (rest.length || Object.keys(o).some((k) => k !== 'minutes') || o.minutes === undefined) throw new Error('usage: wakelu-admin enroll --minutes N (1–30)');
+    const until = devices.openEnroll(db, o.minutes);
+    console.log(`enrolment open until ${iso(until)} (one keyless register)`);
+  } else if (cmd === 'device' && sub === 'release' && !more.length) {
+    const r = devices.release(db);
+    console.log(`released: devices=${r.devices} mirrors=${r.mirrors} setup_keys=${r.setupKeys} commands=${r.commands}`);
+  } else if (cmd === 'device' && sub === 'list') {
+    console.log('device\tstatus\tlink_version\tpush\tcreated\tlast_seen\tmirror_seq\tmirror_at');
+    for (const d of db.all('SELECT d.*, m.device_seq, m.received_at FROM devices d LEFT JOIN mirror m ON m.device_id = d.id ORDER BY d.created_at DESC LIMIT 20')) {
+      console.log([d.id, d.status, d.link_version, d.push_token ? 'token' : (d.push_note || 'none'), iso(d.created_at), iso(d.last_seen_at),
+        d.device_seq ?? '-', iso(d.received_at)].join('\t'));
+    }
+  } else if (cmd === 'fcm-test' && sub === '--dry-run' && !more.length) {
+    const fcm = makeFcm({ saPath: cfg.saPath, projectId: cfg.projectId, ...loopbackEndpoints() });
+    if (!fcm.configured()) throw new Error('push not configured (no readable service-account file / project id)');
+    const r = await fcm.validate();
+    console.log(`oauth token mint: ${r.oauthOk ? 'ok' : `FAILED (HTTP ${r.oauthStatus || 0}${r.network ? ', network error' : ''})`}`);
+    if (r.oauthOk) {
+      const auth = r.httpStatus === 400 && (r.errorStatus === 'INVALID_ARGUMENT' || r.errorCode === 'INVALID_ARGUMENT') ? 'auth works (FCM accepted the credential and refused the fake token)'
+        : r.httpStatus === 404 || r.errorCode === 'UNREGISTERED' ? 'auth works (fake token reported unregistered)'
+          : r.httpStatus === 200 ? 'auth works (validate_only accepted)'
+            : r.httpStatus === 401 || r.httpStatus === 403 ? 'CREDENTIAL PROBLEM' : r.network ? 'network error' : 'unexpected';
+      console.log(`fcm validate_only: HTTP ${r.httpStatus} ${r.errorStatus || '-'}${r.errorCode ? ' (' + r.errorCode + ')' : ''} → ${auth}`);
+      if (!auth.startsWith('auth works')) process.exitCode = 1;
+    } else process.exitCode = 1;
+  } else if (cmd === 'fcm-test' && sub === '--token-stdin' && !more.length) {
+    const fcm = makeFcm({ saPath: cfg.saPath, projectId: cfg.projectId, ...loopbackEndpoints() });
+    if (!fcm.configured()) throw new Error('push not configured (no readable service-account file / project id)');
+    const t = (await readStdin(4200).catch(() => { throw new Error('pipe one FCM registration token on stdin'); })).trim();
+    if (!/^[A-Za-z0-9_:.-]{20,4096}$/.test(t)) throw new Error('stdin must be one FCM registration token (20–4096 chars of [A-Za-z0-9_:.-])');
+    const r = await fcm.sendSyncDetailed(t);
+    if (!r.oauthOk) { console.log(`oauth token mint: FAILED (HTTP ${r.oauthStatus || 0}${r.network ? ', network error' : ''})`); process.exitCode = 1; }
+    else if (r.ok) console.log(`HTTP ${r.httpStatus} ${r.name || '(no message name)'}`);
+    else { console.log(`HTTP ${r.httpStatus} ${r.errorStatus || (r.network ? 'network error' : '-')}${r.errorCode ? ' (' + r.errorCode + ')' : ''}`); process.exitCode = 1; }
+  } else if (cmd === 'fcm-test' && sub === undefined) {
+    const fcm = makeFcm({ saPath: cfg.saPath, projectId: cfg.projectId });
+    const d = db.get("SELECT id, push_token FROM devices WHERE status = 'active' ORDER BY created_at DESC LIMIT 1");
+    if (!d) throw new Error('no active device');
+    const r = await fcm.sendSync(d.push_token);
+    if (r.unregistered) db.run("UPDATE devices SET push_token = NULL, push_note = 'unregistered' WHERE id = ?", d.id);
+    console.log(`HTTP ${r.httpStatus} ${r.name || ''} (${r.note})`.replace('  ', ' '));
+    if (!r.sent) process.exitCode = 1;
+  } else {
+    console.error(USAGE); process.exitCode = 2;
+  }
+  db.close();
+}
+
+main(process.argv.slice(2)).catch((e) => { console.error('error: ' + e.message); process.exitCode = 1; });

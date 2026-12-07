@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 "Clocks" lane X: Bedtime reminder (clocks/bed). English. zh-TW twin in values-zh-rTW/. -->
+<resources>
+    <string name="clocks_x_title">Bedtime reminder</string>
+    <string name="clocks_x_intro">A gentle nudge before bed, worked out from your next alarm.</string>
+    <string name="clocks_x_on">On</string>
+    <string name="clocks_x_off">Off</string>
+    <!-- Settings > More row sub-line, %1$s = sleep goal ("8 hours"). -->
+    <string name="clocks_x_set_on">On · %1$s</string>
+
+    <string name="clocks_x_goal">Sleep goal</string>
+    <string name="clocks_x_lead">Remind me</string>
+    <string name="clocks_x_lead_bedtime">At bedtime</string>
+    <!-- %1$s = "15 minutes" / "1 hour" -->
+    <string name="clocks_x_lead_before">%1$s before</string>
+    <plurals name="clocks_x_hours"><item quantity="one">%d hour</item><item quantity="other">%d hours</item></plurals>
+    <plurals name="clocks_x_minutes"><item quantity="one">%d minute</item><item quantity="other">%d minutes</item></plurals>
+    <string name="clocks_x_hm">%1$d h %2$d min</string>
+    <string name="clocks_x_notif_settings">Notification sound and style</string>
+    <string name="clocks_x_notif_settings_sub">Sound, vibration, lock screen</string>
+    <!-- %1$s = 5:00 AM, %2$s = 6:00 PM (12/24 h per system) -->
+    <string name="clocks_x_note">It never rings and never changes your alarms: it\'s one notification before bed. Bedtime is your next alarm minus your sleep goal. Alarms that put bedtime between %1$s and %2$s are skipped.</string>
+
+    <!-- Preview. %1$s = night ("Tonight"), %2$s = reminder time, %3$s = alarm time. -->
+    <string name="clocks_x_pv_at">%1$s: reminder at %2$s for your %3$s alarm</string>
+    <!-- %1$s = bedtime, %2$s = sleep goal -->
+    <string name="clocks_x_pv_at_sub">Bedtime %1$s · %2$s of sleep</string>
+    <!-- %1$s = night, %2$s = alarm time -->
+    <string name="clocks_x_pv_sent">%1$s: reminder sent for your %2$s alarm</string>
+    <string name="clocks_x_pv_off">Off. Turn it on for a nudge before bed.</string>
+    <string name="clocks_x_pv_no_alarm">No alarm is on, so there\'s nothing to plan for.</string>
+    <string name="clocks_x_pv_not_eligible">Your next ring is a snooze, a repeat ring, a wake-up check or a test. Bedtime is planned again after it.</string>
+    <!-- %1$s = alarm time, %2$s = the bedtime it would give -->
+    <string name="clocks_x_pv_daytime">Bedtime for your %1$s alarm would be %2$s, in the daytime, so there\'s no reminder for it.</string>
+    <string name="clocks_x_pv_past">It\'s past bedtime for your %1$s alarm. The next one is planned after it rings.</string>
+    <string name="clocks_x_pv_dismissed">Not tonight: no reminder before your %1$s alarm. The alarm still rings as usual.</string>
+    <string name="clocks_x_pv_undo">Remind me after all</string>
+    <string name="clocks_x_tonight">Tonight</string>
+    <string name="clocks_x_tomorrow_night">Tomorrow night</string>
+    <!-- %1$s = weekday name ("Sunday") -->
+    <string name="clocks_x_weekday_night">%1$s night</string>
+    <!-- %1$s = short date ("Nov 17") -->
+    <string name="clocks_x_date_night">Night of %1$s</string>
+    <string name="clocks_x_warn_app">Notifications are off for Wakelu, so the reminder can\'t show.</string>
+    <string name="clocks_x_warn_channel">Bedtime reminder notifications are turned off in system settings.</string>
+    <string name="clocks_x_warn_fix">Turn on</string>
+
+    <!-- Notification -->
+    <string name="clocks_x_ch_name">Bedtime reminder</string>
+    <string name="clocks_x_ch_desc">One notification before bed, worked out from your next alarm. Off unless you turn it on.</string>
+    <string name="clocks_x_n_in_m">Bedtime in %1$d min</string>
+    <string name="clocks_x_n_in_h">Bedtime in %1$d h</string>
+    <string name="clocks_x_n_in_hm">Bedtime in %1$d h %2$d min</string>
+    <string name="clocks_x_n_now">Time for bed</string>
+    <!-- %1$s = sleep goal ("8 hours"), %2$s = alarm time ("6:45 AM") -->
+    <string name="clocks_x_n_text">Get %1$s of sleep before your %2$s alarm</string>
+    <!-- after bedtime. %1$s = alarm time, %2$s = "in 7 h 40 min" -->
+    <string name="clocks_x_n_text_late">Your %1$s alarm rings %2$s</string>
+    <!-- header sub-text, %1$s = bedtime -->
+    <string name="clocks_x_n_sub">Bedtime %1$s</string>
+    <!-- %1$s = text, %2$s = alarm label -->
+    <string name="clocks_x_n_label">%1$s · %2$s</string>
+    <string name="clocks_x_n_not_tonight">Not tonight</string>
+</resources>

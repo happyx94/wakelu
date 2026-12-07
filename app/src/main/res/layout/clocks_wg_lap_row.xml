@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane W: one completed lap under the Stopwatch widget's main block ("Lap 3" ... "00:12.34"), newest
+     first. 1.1 lane WC (§e.6): `small` 12 tabular, text2 (was accent: it competed with the hero); the fastest (from 3
+     laps, E1 LapRow.isBest) one step up in text + said by TalkBack. 20 dp rows on the 16 dp lines. Shadow copy
+     generated. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/clocks_wg_lap" android:layout_width="match_parent" android:layout_height="20dp"
+    android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="4dp"
+    android:paddingEnd="4dp">
+    <TextView android:id="@+id/clocks_wg_lap_name" style="@style/W.T.Tk.Small" android:layout_width="0dp"
+        android:layout_height="wrap_content" android:layout_weight="1" android:fontFeatureSettings="tnum" />
+    <TextView android:id="@+id/clocks_wg_lap_time" style="@style/W.T.Tk.Small" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:fontFeatureSettings="tnum" android:ellipsize="none" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane R1 (0.3 SHOULD-R1): the HyperOS background hint on the Agent access screen. -->
+<resources>
+    <string name="clocks_link_bg_hint">On Xiaomi and Redmi phones, HyperOS can stop Wakelu in the background, so agent changes wait until you open the app. In Alarm check, turn on Autostart and set Battery saver to No restrictions.</string>
+    <string name="clocks_link_bg_open">Open Alarm check</string>
+</resources>

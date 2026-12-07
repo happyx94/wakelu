@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4「時鐘」，lane A2：備份與還原包含計時器與世界時鐘（備份格式第 2 版，僅限匯出檔案）；快速新增可開始計時。 -->
+<resources>
+    <!-- 備份與還原 -->
+    <string name="clocks_a2_bk_save_sub">鬧鐘、群組、休假日、設定、計時器和世界時鐘都存在一個小檔案裡，存放位置由你決定</string>
+    <plurals name="clocks_a2_bk_timers">
+        <item quantity="other">%d\u00A0個計時器</item>
+    </plurals>
+    <plurals name="clocks_a2_bk_presets">
+        <item quantity="other">%d\u00A0個預設計時</item>
+    </plurals>
+    <plurals name="clocks_a2_bk_cities">
+        <item quantity="other">%d\u00A0個城市</item>
+    </plurals>
+    <string name="clocks_a2_bk_modes_note">計時器與世界時鐘：「加到我的鬧鐘」會保留你現有的，只加入檔案裡新的項目；「全部取代」會換成檔案裡的預設計時器、已存的計時器和城市，正在倒數的計時器會繼續。</string>
+    <string name="clocks_a2_bk_res_clocks">已還原計時器與世界時鐘。</string>
+    <plurals name="clocks_a2_bk_res_clocks_skipped">
+        <item quantity="other">已還原計時器與世界時鐘，有 %d 個項目略過。</item>
+    </plurals>
+    <string name="clocks_a2_bk_res_clocks_failed">無法還原計時器與世界時鐘，但鬧鐘已還原。</string>
+    <string name="clocks_a2_bk_clocks_missed">計時器與世界時鐘無法存入這個檔案，鬧鐘已經存好。</string>
+
+    <!-- 快速新增：計時器 -->
+    <string name="clocks_a2_dur_h">%1$d 小時</string>
+    <string name="clocks_a2_dur_m">%1$d 分鐘</string>
+    <string name="clocks_a2_dur_s">%1$d 秒</string>
+    <string name="clocks_a2_qa_timer">計時器</string>
+    <string name="clocks_a2_qa_ends_at">%1$s 結束</string>
+    <string name="clocks_a2_qa_ends_day">%1$s 結束</string>
+    <string name="clocks_a2_qa_ask">要計時多久？</string>
+    <string name="clocks_a2_qa_ask_one">是這個長度嗎？</string>
+    <string name="clocks_a2_qa_fail_no_length">要計時多久？可以試試「計時 10 分鐘」。</string>
+    <string name="clocks_a2_qa_fail_zero">計時至少要 1 秒。</string>
+    <string name="clocks_a2_qa_fail_too_long">太長了，計時最長 99:59:59。</string>
+    <string name="clocks_a2_qa_fail_bad_number">看不懂這個時間長度，可以試試「計時 10 分鐘」。</string>
+    <string name="clocks_a2_qa_start">開始計時</string>
+    <string name="clocks_a2_qa_started">已開始計時：%1$s</string>
+    <string name="clocks_a2_qa_show">查看</string>
+    <string name="clocks_a2_qa_too_many">最多同時使用 %1$d 個計時器，請先刪除一個。</string>
+    <string name="clocks_a2_qa_bad_length">計時長度要介於 1 秒到 99:59:59。</string>
+    <string name="clocks_a2_qa_start_failed">無法開始計時。</string>
+</resources>

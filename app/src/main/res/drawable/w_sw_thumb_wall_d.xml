@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane T, spec WIDGET_DESIGN_1.1 b.5 (GENERATED, gen_theme_11.py). Switch thumb, mode "wall_d": each state is a
+     24x24dp layer-list (a transparent 24dp sizing oval + the visible oval), NOT an <inset> (1.0 W4 R4-M1: an InsetDrawable
+     reports optical insets and the framework Switch then shrinks the track). on = 18dp disc (inset 3dp)
+     w_wall_d_sw_on_thumb; off = 12dp disc (inset 6dp) w_wall_d_sw_off_thumb. Disc centres at x = 12 / 36 of the 48dp track. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true">
+        <layer-list>
+            <item android:width="24dp" android:height="24dp">
+                <shape android:shape="oval">
+                    <solid android:color="#00000000" />
+                </shape>
+            </item>
+            <item android:left="3dp" android:top="3dp" android:right="3dp" android:bottom="3dp">
+                <shape android:shape="oval">
+                    <solid android:color="@color/w_wall_d_sw_on_thumb" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item android:width="24dp" android:height="24dp">
+                <shape android:shape="oval">
+                    <solid android:color="#00000000" />
+                </shape>
+            </item>
+            <item android:left="6dp" android:top="6dp" android:right="6dp" android:bottom="6dp">
+                <shape android:shape="oval">
+                    <solid android:color="@color/w_wall_d_sw_off_thumb" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

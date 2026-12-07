@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane W; 1.1 lane T: the tonal fill of the clocks widgets' secondary button discs (Lap / Reset / +1 min)
+     and preset chips IS the 1.1 `tonal` role (colors_widget_11.xml; only on_tonal is drawn on it, tokens.json tonal_rule).
+     These names stay for the clocks code and tests: light = Wakelu day, dark = Wakelu night, auto / wall follow dark
+     mode through the role resources themselves (no values-night copy needed any more). -->
+<resources>
+    <color name="clocks_wg_light_tonal">@color/w_day_tonal</color>
+    <color name="clocks_wg_dark_tonal">@color/w_night_tonal</color>
+    <color name="clocks_wg_auto_tonal">@color/w_auto_tonal</color>
+    <color name="clocks_wg_wall_tonal">@color/w_wall_tonal</color>
+</resources>

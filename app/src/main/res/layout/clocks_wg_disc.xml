@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane W: one 48 dp button (the touch target). 1.1 lane WC (§b.3): a 40 dp opaque disc + a 20 dp glyph
+     (0.5 x the disc), both tinted by ClocksInk (primary: disc / on_disc; secondary: tonal / on_tonal). Boxes abut (no
+     margin), so two discs are 8 dp apart; the strip holding them keeps the 8 dp from the text. The box carries the click
+     and the TalkBack description. No text. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/clocks_wg_disc_box" android:layout_width="48dp" android:layout_height="48dp"
+    android:layout_gravity="center_vertical">
+    <ImageView android:id="@+id/clocks_wg_disc_fill" android:layout_width="40dp" android:layout_height="40dp"
+        android:layout_gravity="center" android:src="@drawable/clocks_wg_disc" android:importantForAccessibility="no" />
+    <ImageView android:id="@+id/clocks_wg_disc_icon" android:layout_width="20dp" android:layout_height="20dp"
+        android:layout_gravity="center" android:src="@drawable/ic_clocks_wg_play" android:importantForAccessibility="no" />
+</FrameLayout>

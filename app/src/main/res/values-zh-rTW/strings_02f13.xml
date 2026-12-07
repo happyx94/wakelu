@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.2.0 fix lane F13 — 繁體中文（台灣）. 時鐘＋鬧鐘小工具的鬧鐘列：日期、時間、標籤，再加完整提示（同「下一個鬧鐘」小工具的規則）.
+     %1$s 時間已經過 X02Fmt.obj（數字開頭時前面加空格）. -->
+<resources>
+    <string name="x02f13_row_desc">鬧鐘：%2$s%1$s。編輯</string>
+    <string name="x02f13_row_desc_l">鬧鐘：%2$s%1$s，%3$s。編輯</string>
+    <string name="x02f13_row_desc_c">鬧鐘：%2$s%1$s。%3$s。編輯</string>
+    <string name="x02f13_row_desc_lc">鬧鐘：%2$s%1$s，%3$s。%4$s。編輯</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.0 lane FXW (widgets): see values/strings_10fxw.xml. -->
+<resources>
+    <!-- %s = 「今天」、「週三」（一週內）或「11月22日」 -->
+    <string name="w10_resumes">%s恢復</string>
+    <plurals name="w10_more_desc">
+        <item quantity="other">還有 %1$d 個鬧鐘，開啟%2$s</item>
+    </plurals>
+    <!-- HyperOS zh-TW 的權限名稱是「桌面捷徑」 -->
+    <string name="w10_gallery_add_xiaomi">如果沒有出現，請到「設定 › 應用程式 › 晨⁠曦⁠時⁠鐘 › 其他權限」允許「桌面捷徑」</string>
+</resources>

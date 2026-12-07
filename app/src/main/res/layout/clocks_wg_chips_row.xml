@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane W: one row of preset chips. 1.1 lane WC: a 48 dp touch row (rows abut: 16 dp between the 32 dp
+     pills of two rows), inset 1 dp inside the 12 dp box so the first / last chip's 3 dp margin puts its pill on the 16 dp
+     content line (ClocksWidgetRules.presetPlan / chipsW mirror this geometry). No text. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/clocks_wg_chips" android:layout_width="match_parent" android:layout_height="48dp"
+    android:paddingStart="1dp" android:paddingEnd="1dp" android:orientation="horizontal" />

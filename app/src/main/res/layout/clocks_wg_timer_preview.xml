@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane WC (WIDGET_DESIGN_1.1 §g, §e.5). Static picker preview of the Timer widget at a Pixel 4x2 (260 x 135 dp)
+     in the Wallpaper colors (w_wall_*, day / night by the system): "Pasta" running (8:14, +1 tonal + pause primary) and
+     "Paused · Tea" (2:50 in text2, reset tonal + play primary). Budget: 14 + 2 x 54.5 + 12 = 135 dp; a row = title 14
+     (16.4 dp) + time 28 sp (32.8 dp) = 49.2 dp; width 228 = text 128 + 12 + 40 + 8 + 40. Static text only (R2-S6). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:clipToOutline="true">
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/w_bg"
+        android:scaleType="fitXY" android:tint="@color/w_wall_card" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
+        android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingTop="14dp" android:paddingBottom="12dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+            android:orientation="horizontal" android:gravity="center_vertical" android:baselineAligned="false">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:orientation="vertical">
+                <TextView style="@style/W.T.Tk.Title" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:maxLines="1" android:textColor="@color/w_wall_text2" android:text="@string/wc11_pv_t1" />
+                <TextView style="@style/W.T.Tk.DisplayTime" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textSize="28sp" android:textColor="@color/w_wall_text" android:text="@string/wc11_pv_t1_time" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp"
+                android:orientation="horizontal">
+                <FrameLayout android:layout_width="40dp" android:layout_height="40dp">
+                    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/clocks_wg_disc"
+                        android:tint="@color/w_wall_tonal" android:importantForAccessibility="no" />
+                    <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_gravity="center"
+                        android:src="@drawable/ic_clocks_wg_plus1" android:tint="@color/w_wall_on_tonal" android:importantForAccessibility="no" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="40dp" android:layout_height="40dp" android:layout_marginStart="8dp">
+                    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/clocks_wg_disc"
+                        android:tint="@color/w_wall_disc" android:importantForAccessibility="no" />
+                    <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_gravity="center"
+                        android:src="@drawable/ic_clocks_wg_pause" android:tint="@color/w_wall_on_disc" android:importantForAccessibility="no" />
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+            android:orientation="horizontal" android:gravity="center_vertical" android:baselineAligned="false">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:orientation="vertical">
+                <TextView style="@style/W.T.Tk.Title" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:maxLines="1" android:textColor="@color/w_wall_text2" android:text="@string/wc11_pv_t2_line" />
+                <TextView style="@style/W.T.Tk.DisplayTime" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textSize="28sp" android:textColor="@color/w_wall_text2" android:text="@string/wc11_pv_t2_time" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp"
+                android:orientation="horizontal">
+                <FrameLayout android:layout_width="40dp" android:layout_height="40dp">
+                    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/clocks_wg_disc"
+                        android:tint="@color/w_wall_tonal" android:importantForAccessibility="no" />
+                    <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_gravity="center"
+                        android:src="@drawable/ic_clocks_wg_reset" android:tint="@color/w_wall_on_tonal" android:importantForAccessibility="no" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="40dp" android:layout_height="40dp" android:layout_marginStart="8dp">
+                    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/clocks_wg_disc"
+                        android:tint="@color/w_wall_disc" android:importantForAccessibility="no" />
+                    <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_gravity="center"
+                        android:src="@drawable/ic_clocks_wg_play" android:tint="@color/w_wall_on_disc" android:importantForAccessibility="no" />
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

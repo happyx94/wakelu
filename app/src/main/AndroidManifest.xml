@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu (Lu Labs). CONTRACT FILE: component class names are fixed; change the manifest only together
+     with the tests that pin it.
+     Network permissions (INTERNET, ACCESS_NETWORK_STATE, c2dm RECEIVE) are used ONLY by Wakelu Link
+     (0.3, the single owner-approved exception). Only link/LinkClient.kt and link/push/Fis.kt may open a
+     connection, and both ask LinkNet.allowed() (closed while Link is off) before every request. No other
+     code may open a connection. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.lulabs.wakelu"
+    android:versionCode="113" android:versionName="1.1.1">
+
+    <!-- ringing -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <!-- systemExempted: allowed for apps holding USE_EXACT_ALARM / SCHEDULE_EXACT_ALARM (developer.android.com
+         "Foreground service types", System exempted). mediaPlayback is the fallback type if the system refuses it. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- Alarm check one-tap "let it run in the background" (system dialog). Household build only: tools/play_flavor.py
+         removes it from the Play build (Play restricts it), whose Alarm check opens the battery optimization list. -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+
+    <!-- Wakelu Link only (see header): Link's sync + push. Install-time permissions; "internet only while
+         Link is on" is enforced in code (LinkNet / NetGate, INTEGRATION.md section 6). -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+    <!-- wakelu-0.4:a1:perms begin -->
+    <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS" />
+    <!-- wakelu-0.4:a1:perms end -->
+
+    <!-- Alarm check one-tap fixes (lane B request): since API 30 resolveActivity() only sees other apps' components
+         declared here. OEM battery / autostart screens; no permission, no internet. -->
+    <queries>
+        <package android:name="com.samsung.android.lool" />
+        <package android:name="com.samsung.android.sm" />
+        <package android:name="com.samsung.android.sm_cn" />
+        <package android:name="com.miui.securitycenter" />
+        <package android:name="com.miui.powerkeeper" />
+        <!-- Wakelu Link push: Google Play services (package visibility, not a permission) -->
+        <package android:name="com.google.android.gms" />
+    </queries>
+
+    <application
+        android:name=".WakeluApp"
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:theme="@style/Theme.Wakelu"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:supportsRtl="true"
+        android:localeConfig="@xml/locales_config"
+        android:enableOnBackInvokedCallback="true"
+        android:appCategory="productivity"
+        tools:targetApi="36">
+
+        <!-- ================================================================ UI (lane C) -->
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="stateHidden"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|density|uiMode">
+            <!-- 0.4 lane-C2:obs4 (OBS-4): singleTop, not singleTask - a launcher tap brings the task back as it
+                 was (an unsaved editor or an open tab stays); every in-app / widget / notification / link entry is
+                 Nav.main (NEW_TASK|CLEAR_TOP) and still reaches the existing list through onNewIntent. -->
+            <!-- fix lane F2 (BUG E3): stateHidden = opening the list (launcher, a ring, DISMISS_ALARM, a widget, a link)
+                 never pops the keyboard; only a tap on the quick-add field opens it. -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ui.EditAlarmActivity" android:exported="false"
+            android:windowSoftInputMode="adjustResize|stateHidden" />
+        <activity android:name=".ui.AlarmCheckActivity" android:exported="false" />
+        <activity android:name=".ui.WidgetGalleryActivity" android:exported="false" />
+        <activity android:name=".ui.SettingsActivity" android:exported="false" />
+
+        <!-- ================================================================ 0.2 screens (lane U) + wiring (lane A) -->
+        <activity android:name=".ui.x02.DaysOffActivity" android:exported="false" android:theme="@style/Theme.Wakelu" />
+        <activity android:name=".ui.x02.BackupActivity" android:exported="false" android:theme="@style/Theme.Wakelu" />
+        <activity android:name=".ui.x02.RecentChangesActivity" android:exported="false" android:theme="@style/Theme.Wakelu" />
+        <activity android:name=".ui.x02.StillUpActivity" android:exported="false" android:directBootAware="true"
+            android:showWhenLocked="true" android:turnScreenOn="true" android:launchMode="singleInstance"
+            android:taskAffinity="" android:excludeFromRecents="true"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"
+            android:theme="@style/Theme.Wakelu.Ring" />
+        <activity android:name=".ui.x02.SunriseActivity" android:exported="false" android:directBootAware="true"
+            android:showWhenLocked="true" android:turnScreenOn="true" android:launchMode="singleInstance"
+            android:taskAffinity="" android:excludeFromRecents="true"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"
+            android:theme="@style/Theme.Wakelu.Ring" />
+        <!-- Not showWhenLocked: approving an outside change needs an unlocked phone. FX1 (OBS-5): a Recents task, see the activity. -->
+        <activity android:name=".ui.x02.DeepLinkConfirmActivity" android:exported="false"
+            android:taskAffinity="" android:launchMode="singleTop" android:autoRemoveFromRecents="true" android:persistableMode="persistNever"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+        <!-- wakelu:// links (agent-ready.md §6). Exported; every change goes through External.apply (by = "deeplink"),
+             add / off / delete / skip-next / pause open the confirm screen first. No UI of its own.
+             R5c SHOULD-3: no BROWSABLE category (web pages and WebView ads can't fire these links); no android:permission,
+             so other apps on the phone and adb `am start -a android.intent.action.VIEW -d wakelu://…` (QA) still work. -->
+        <activity
+            android:name=".alarm.DeepLinkActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="wakelu" />
+            </intent-filter>
+        </activity>
+
+        <!-- ================================================================ alarm core (lane B) -->
+        <activity
+            android:name=".alarm.RingActivity"
+            android:exported="false"
+            android:directBootAware="true"
+            android:showWhenLocked="true"
+            android:turnScreenOn="true"
+            android:launchMode="singleInstance"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:showOnLockScreen="true"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"
+            android:theme="@style/Theme.Wakelu.Ring" />
+
+        <!-- Handles AlarmClock intents from other apps (assistants, launchers): SET_ALARM, SHOW_ALARMS,
+             DISMISS_ALARM, SNOOZE_ALARM. Caller must hold SET_ALARM, like AOSP DeskClock's HandleApiCalls. -->
+        <activity
+            android:name=".alarm.AlarmIntentActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:permission="com.android.alarm.permission.SET_ALARM"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.SET_ALARM" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SHOW_ALARMS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.DISMISS_ALARM" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SNOOZE_ALARM" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".alarm.RingService"
+            android:exported="false"
+            android:directBootAware="true"
+            android:foregroundServiceType="systemExempted|mediaPlayback" />
+
+        <!-- AlarmManager targets (ring, upcoming notification) + notification actions. Not exported. -->
+        <receiver android:name=".alarm.AlarmReceiver" android:exported="false" android:directBootAware="true" />
+        <receiver android:name=".alarm.NotificationActionReceiver" android:exported="false" android:directBootAware="true" />
+        <!-- 0.2: wake-up check prompt, sunrise start, daily re-arm, "I'm up" action. Not exported. -->
+        <receiver android:name=".alarm.X02Receiver" android:exported="false" android:directBootAware="true" />
+
+        <!-- Re-arm from the single source of truth after anything that can drop or shift an alarm. -->
+        <receiver android:name=".alarm.SystemEventReceiver" android:exported="true" android:directBootAware="true">
+            <intent-filter>
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- ================================================================ widgets (lane D) -->
+        <receiver android:name=".widget.AlarmsWidgetProvider" android:exported="true" android:label="@string/widget_alarms_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_alarms_info" />
+        </receiver>
+        <receiver android:name=".widget.NextAlarmWidgetProvider" android:exported="true" android:label="@string/widget_next_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_next_info" />
+        </receiver>
+        <receiver android:name=".widget.ClockWidgetProvider" android:exported="true" android:label="@string/widget_clock_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_clock_info" />
+        </receiver>
+        <!-- 1.1 lane P: "Next alarm (compact)", the 2x1 pill (the user's Nov 11 ask; WIDGET_DESIGN_1.1 §e.1). -->
+        <receiver android:name=".widget.NextCompactWidgetProvider" android:exported="true" android:label="@string/p11_widget_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_next_compact_info" />
+        </receiver>
+        <receiver android:name=".widget.WidgetActionReceiver" android:exported="false" />
+        <!-- Coordinator (R1 M3): no-display trampoline for the large Alarms widget's list (row tap / switches). -->
+        <activity android:name=".widget.WidgetListTapActivity" android:exported="false"
+            android:theme="@android:style/Theme.NoDisplay" android:excludeFromRecents="true" android:noHistory="true"
+            android:taskAffinity="" />
+        <activity android:name=".widget.WidgetConfigActivity" android:exported="true"
+            android:excludeFromRecents="true" android:taskAffinity="com.lulabs.wakelu.widgetconfig">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" /></intent-filter>
+        </activity>
+
+        <!-- ================================================================ Wakelu Link 0.3 (phase B) -->
+        <!-- Settings -> Agent access (Wakelu Link) -->
+        <activity android:name=".ui.link.LinkSettingsActivity" android:exported="false" />
+
+        <!-- Sync jobs 7301 (now: expedited, or the backoff retry / 30 s follow-up) / 7302 (upload, debounced) / 7303
+             (periodic 30 min or 6 h). v1.4: all three persisted (needs RECEIVE_BOOT_COMPLETED, already in the app manifest). -->
+        <service
+            android:name=".link.LinkJobService"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+
+        <!-- Undo / Allow / Deny notification actions (only this app's own immutable PendingIntents). -->
+        <receiver android:name=".link.LinkActionReceiver" android:exported="false" />
+
+        <!-- FCM delivery (lane F). Declared disabled; enabled only while Link is on (FcmPushClient.setReceiverEnabled ->
+             PackageManager COMPONENT_ENABLED_STATE_*, DONT_KILL_APP). Exported only because Google Play services (another
+             app) delivers to it; c2dm SEND is signature-level, so no other app can. In code it also requires
+             from == our sender id for a sync, and it only calls LinkPushEntry.onSyncPing (t="sync" or FCM's
+             deleted_messages notice). -->
+        <receiver
+            android:name=".link.push.LinkPushReceiver"
+            android:enabled="false"
+            android:exported="true"
+            android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+            </intent-filter>
+            <meta-data
+                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+                android:value="true" />
+        </receiver>
+        <!-- wakelu-0.4:x:app begin -->
+        <!-- lane X: Bedtime reminder - non-wakeup window alarm + "Not tonight" (not exported; direct boot like X02Receiver) and its settings screen -->
+        <receiver android:name=".clocks.bed.BedtimeReceiver" android:exported="false" android:directBootAware="true" />
+        <activity android:name=".clocks.bed.BedtimeActivity" android:exported="false" android:theme="@style/Theme.Wakelu" />
+        <!-- wakelu-0.4:x:app end -->
+        <!-- wakelu-0.4:u2:app begin -->
+        <!-- lane U2: exported=false, standard launchMode, app theme; the tab keeps itself on rotation (ClocksTabActivity recreates on a night-mode flip); the picker keeps its query on rotation and resizes for the keyboard (it applies the IME inset itself, edge-to-edge) -->
+        <activity android:name=".clocks.ui.WorldClockActivity" android:exported="false" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|uiMode" />
+        <activity android:name=".clocks.ui.world.CityPickerActivity" android:exported="false" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden" android:windowSoftInputMode="adjustResize|stateVisible" />
+        <!-- wakelu-0.4:u2:app end -->
+        <!-- wakelu-0.4:a1:app begin -->
+        <!-- lane A1: the "Time's up" screen for timers (over the lock screen, like RingActivity; built in code, always dark). -->
+        <activity
+            android:name=".clocks.rt.TimerRingActivity"
+            android:exported="false"
+            android:directBootAware="true"
+            android:showWhenLocked="true"
+            android:turnScreenOn="true"
+            android:launchMode="singleInstance"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"
+            android:theme="@style/Theme.Wakelu.Ring" />
+        <!-- lane A1: AlarmClock timer intents from other apps; SET_ALARM like AlarmIntentActivity. Translucent, finishes at once. -->
+        <activity
+            android:name=".clocks.rt.ClocksIntentActivity"
+            android:exported="true"
+            android:permission="com.android.alarm.permission.SET_ALARM"
+            android:noHistory="true"
+            android:excludeFromRecents="true"
+            android:taskAffinity=""
+            android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.SET_TIMER" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.DISMISS_TIMER" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.DISMISS_TIMER" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="wakelu-timer" />
+            </intent-filter>
+        </activity>
+        <!-- lane A1: SHOW_TIMERS needs no permission (AlarmClock reference); the activity honours ONLY SHOW_TIMERS via this alias. -->
+        <activity-alias
+            android:name=".clocks.rt.ShowTimersAlias"
+            android:targetActivity=".clocks.rt.ClocksIntentActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.SHOW_TIMERS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity-alias>
+        <!-- lane A1: plays a ringing timer (types like RingService: systemExempted on 34+, mediaPlayback fallback). -->
+        <service
+            android:name=".clocks.rt.TimerRingService"
+            android:exported="false"
+            android:directBootAware="true"
+            android:foregroundServiceType="systemExempted|mediaPlayback" />
+        <!-- lane A1: the one timer wake-up (AlarmManager) + timer / stopwatch notification actions. Not exported. -->
+        <receiver android:name=".clocks.rt.TimerReceiver" android:exported="false" android:directBootAware="true" />
+        <receiver android:name=".clocks.rt.TimerActionReceiver" android:exported="false" android:directBootAware="true" />
+        <!-- lane A1: re-arm timers after boot / update / clock change / exact-alarm re-grant (system broadcasts; FX4 adds QUICKBOOT_POWERON + the exact-permission change like base SystemEventReceiver). -->
+        <receiver android:name=".clocks.rt.ClocksSystemReceiver" android:exported="true" android:directBootAware="true">
+            <intent-filter>
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
+            </intent-filter>
+        </receiver>
+        <!-- wakelu-0.4:a1:app end -->
+        <!-- wakelu-0.4:u1:app begin -->
+        <!-- lane U1: exported=false, standard launchMode, no taskAffinity, Theme.Wakelu (as the x02 screens); rotation keeps the screen, a night-mode flip recreates (ClocksTabActivity) -->
+        <activity android:name=".clocks.ui.TimerActivity" android:exported="false" android:theme="@style/Theme.Wakelu" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|uiMode" />
+        <activity android:name=".clocks.ui.StopwatchActivity" android:exported="false" android:theme="@style/Theme.Wakelu" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|uiMode" />
+        <!-- wakelu-0.4:u1:app end -->
+        <!-- wakelu-0.4:w:app begin -->
+        <!-- lane W: the three clocks widget providers (exported for the launcher, APPWIDGET_UPDATE only; updatePeriodMillis 0) -->
+        <receiver android:name=".clocks.widget.TimerWidgetProvider" android:exported="true" android:label="@string/clocks_wg_timer_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/clocks_wg_timer_info" />
+        </receiver>
+        <receiver android:name=".clocks.widget.StopwatchWidgetProvider" android:exported="true" android:label="@string/clocks_wg_sw_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/clocks_wg_sw_info" />
+        </receiver>
+        <receiver android:name=".clocks.widget.WorldClockWidgetProvider" android:exported="true" android:label="@string/clocks_wg_world_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/clocks_wg_world_info" />
+        </receiver>
+        <!-- lane W: widget buttons + pin callback + (fix1 R1-N6) the World clock's own non-wakeup boundary alarm at its
+             next local midnight / noon / offset change (explicit IMMUTABLE / pin-callback PendingIntents only) -->
+        <receiver android:name=".clocks.widget.ClocksWidgetActionReceiver" android:exported="false" />
+        <!-- lane W: re-push Chronometer bases after a reboot (new elapsedRealtime), redraw on time / zone / language change
+             (protected system broadcasts only) -->
+        <receiver android:name=".clocks.widget.ClocksWidgetSystemReceiver" android:exported="true" android:directBootAware="true">
+            <intent-filter>
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+            </intent-filter>
+        </receiver>
+        <activity android:name=".clocks.widget.ClocksWidgetConfigActivity" android:exported="true"
+            android:excludeFromRecents="true" android:taskAffinity="com.lulabs.wakelu.widgetconfig">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" /></intent-filter>
+        </activity>
+        <!-- wakelu-0.4:w:app end -->
+    </application>
+</manifest>

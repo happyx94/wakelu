@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.1 lane PL：Play 版覆蓋（aapt2 -R，只覆蓋既有名稱 h_batt_d，資源 ID 與家用版相同）。 -->
+<resources>
+    <string name="h_batt_d">鬧鐘不受 Android 省電機制限制，但有些手機會另外加上限制。設為「不限制」最保險。在 Android 的電池最佳化清單中切換為顯示所有應用程式，就能找到晨曦時鐘。</string>
+</resources>

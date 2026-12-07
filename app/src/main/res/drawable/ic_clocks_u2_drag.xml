@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane U2: drag handle for reordering cities (edit mode). Three pen-weight bars on a 24-unit grid,
+     outline family of ic_ui_*; tinted in code (db_text_2). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24"
+    android:autoMirrored="false">
+    <path android:pathData="M5,8.2H19M5,12H19M5,15.8H19" android:fillColor="#00000000" android:strokeColor="#FF000000"
+        android:strokeWidth="1.8" android:strokeLineCap="round" />
+</vector>

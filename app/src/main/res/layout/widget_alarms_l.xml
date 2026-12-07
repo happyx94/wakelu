@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane D / W2. Alarms widget, large (4x4-class): one-line header, then a scrolling list (RemoteCollectionItems) with
+     group headers and 2-line rows (time aligned, label + day letters on the sub-line, R2-S11). The empty view says the
+     hint only when there are no alarms at all (QA N19: "No alarms" is said once, in the header). Shadow copy generated.
+     W4 (R4-M1): paddingEnd 4 -> 6dp (WidgetAlarms.M_PAD_H 20 -> 22), as widget_alarms_m.
+     1.1 lane WA: padding 16 / 10 / 6 / 4 (M_PAD_H 26, L_PAD_V 10), as widget_alarms_m; the empty view stays the 13 sp
+     hint (a ListView empty view fills its weight, so it can't be a wrap-sized chip; the header's "+" disc is beside it). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:clipToOutline="true">
+    <ImageView android:id="@+id/w_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:src="@drawable/w_bg" android:scaleType="fitXY" android:importantForAccessibility="no" />
+    <LinearLayout android:id="@+id/w_body" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="10dp"
+        android:paddingTop="6dp" android:paddingBottom="4dp">
+        <include layout="@layout/widget_head" />
+        <ListView android:id="@+id/w_list" android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:divider="@null" android:dividerHeight="0dp"
+            android:scrollbars="none" android:listSelector="@android:color/transparent" />
+        <TextView android:id="@+id/w_list_empty" style="@style/W.T.Tk.Label" android:layout_width="match_parent"
+            android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:maxLines="2"
+            android:paddingEnd="12dp" android:visibility="gone" />
+    </LinearLayout>
+</FrameLayout>

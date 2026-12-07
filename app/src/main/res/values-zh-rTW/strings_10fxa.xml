@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.0 lane FXA (clocks fixes). Names clocks_10fxa_*; counted with the 0.4 clocks files by the app2 witness. -->
+<resources>
+    <string name="clocks_10fxa_header_ringing_unnamed">時間到 · %1$s</string>
+    <string name="clocks_10fxa_new_timer">新增計時器</string>
+    <string name="clocks_10fxa_sign_ahead">快</string>
+    <string name="clocks_10fxa_sign_behind">慢</string>
+</resources>

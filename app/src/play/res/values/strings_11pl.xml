@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane PL: Play flavor overlay (aapt2 link -R, override-only like strings_10play.xml: the name already
+     exists in app/src/main/res/values/strings_alarm.xml, so resource ids stay the household ones).
+     h_batt_d: Alarm check's battery text. The Play build has no REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, so its button
+     opens Android's battery optimization list, which starts filtered to apps that are not optimized (AOSP; Samsung's
+     "Apps not optimized"), where Wakelu isn't listed yet. Worded for both states (OK and WARN). -->
+<resources>
+    <string name="h_batt_d">Alarms are exempt from Android\'s battery saving, but some phones add their own limits. Allowing unrestricted use is the safest setting. In Android\'s battery optimization list, show all apps to find Wakelu.</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane W: Start / Resume. Hand-drawn 24 dp play triangle, corners rounded r=1, optically centred
+     (nudged 1 dp right of the box centre, as a triangle's mass sits left). Tinted by ClocksInk. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24" android:autoMirrored="false">
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M8,6.1v11.8a1.1,1.1 0,0 0,1.66 0.94l9.3,-5.9a1.1,1.1 0,0 0,0 -1.88l-9.3,-5.9A1.1,1.1 0,0 0,8 6.1z" />
+</vector>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 繁體中文（台灣）。0.4「時鐘」lane T：底部分頁。 -->
+<resources>
+    <string name="clocks_tab_alarm">鬧鐘</string>
+    <string name="clocks_tab_world">世界時鐘</string>
+    <string name="clocks_tab_stopwatch">碼錶</string>
+    <string name="clocks_tab_timer">計時器</string>
+    <string name="clocks_tab_role">分頁</string>
+</resources>

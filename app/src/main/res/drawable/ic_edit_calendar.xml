@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane C2 edit-screen icon: calendar outline with a picked-day dot (24dp, tinted in code via Ui.iconButton). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FF000000"
+        android:pathData="M7,2.5h1.8v2h6.4v-2H17v2h1.5c1.38,0 2.5,1.12 2.5,2.5v12c0,1.38 -1.12,2.5 -2.5,2.5h-13C4.12,21.5 3,20.38 3,19V7c0,-1.38 1.12,-2.5 2.5,-2.5H7V2.5zM4.8,9.5V19c0,0.39 0.31,0.7 0.7,0.7h13c0.39,0 0.7,-0.31 0.7,-0.7V9.5H4.8z" />
+    <path android:fillColor="#FF000000"
+        android:pathData="M15.5,13.2a2.3,2.3 0,1 1,0 4.6a2.3,2.3 0,1 1,0 -4.6z" />
+</vector>

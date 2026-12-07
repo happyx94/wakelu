@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane P: "Next alarm (compact)", the 2x1 pill (WIDGET_DESIGN_1.1 §e.1 provider block + C4).
+     Target 2x1. min 110 x 40 dp for pre-target launchers (110 = 2 cells on a 5-column grid minus padding; 40 = a short
+     row, where the pill draws its compact one-line form). Resize horizontal|vertical (C4): wider = 3x1 / 4x1 with a
+     countdown; taller rows keep the pill at its 80 dp cap, centred. No periodic update (WidgetTick + data changes
+     redraw it). Long-press > reconfigure opens the shared WidgetConfigActivity: transparency, colors and text color
+     apply to the pill; "show all alarms" is Alarms-only and hidden for it. -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/p11_widget_desc"
+    android:minWidth="110dp" android:minHeight="40dp"
+    android:targetCellWidth="2" android:targetCellHeight="1"
+    android:minResizeWidth="110dp" android:minResizeHeight="40dp"
+    android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="0"
+    android:initialLayout="@layout/widget_pill"
+    android:previewLayout="@layout/widget_pill_preview"
+    android:previewImage="@drawable/w11p_preview"
+    android:configure="com.lulabs.wakelu.widget.WidgetConfigActivity"
+    android:widgetFeatures="reconfigurable|configuration_optional"
+    android:widgetCategory="home_screen" />

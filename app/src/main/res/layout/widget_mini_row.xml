@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane D / W2 (R2-M4). Clock widget alarm line: [AM/PM] time 15sp medium [AM/PM] + "Mon · Work" 13sp text2.
+     Height (24-28dp) set from code. Tap = edit. Shadow copy generated.
+     1.1 lane WA (WIDGET_DESIGN_1.1 e.4): the lines sit in the Clock's inner tonal panel, all on_tonal, so their styles are
+     lane WA's W11A.Panel.* (no shadow twin: the panel is opaque, spec c.4): [6 dp "next" dot (disc colour; first row,
+     INVISIBLE on the others so the times align) + 6 dp] time 15 medium tnum, AM/PM 11 medium 3 dp from it, line 13
+     regular 8 dp after. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/w_mini" android:layout_width="match_parent" android:layout_height="28dp"
+    android:orientation="horizontal" android:gravity="center_vertical" android:baselineAligned="true">
+    <ImageView android:id="@+id/w_mini_dot" android:layout_width="6dp" android:layout_height="6dp"
+        android:layout_marginEnd="6dp" android:layout_gravity="center_vertical" android:src="@drawable/w_dot"
+        android:scaleType="fitXY" android:importantForAccessibility="no" android:visibility="invisible" />
+    <TextView android:id="@+id/w_mini_pre" style="@style/W11A.Panel.Mark" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_marginEnd="3dp" android:visibility="gone" />
+    <TextView android:id="@+id/w_mini_time" style="@style/W11A.Panel.Time" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+    <TextView android:id="@+id/w_mini_post" style="@style/W11A.Panel.Mark" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_marginStart="3dp" android:visibility="gone" />
+    <TextView android:id="@+id/w_mini_sub" style="@style/W11A.Panel.Line" android:layout_width="0dp"
+        android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="8dp" />
+</LinearLayout>

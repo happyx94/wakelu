@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.2 (lane A, Android wiring) — 繁體中文（台灣）. -->
+<resources>
+    <string name="x02a_ch_wake">起床確認</string>
+    <string name="x02a_ch_wake_desc">關閉設有起床確認的鬧鐘後，詢問你是否已起床</string>
+    <string name="x02a_ch_sunrise">日出</string>
+    <string name="x02a_ch_sunrise_desc">在設有日出的鬧鐘響起前，讓螢幕慢慢變亮。不會發出任何聲音。</string>
+    <string name="x02a_su_text">%1$s · %2$s 會再響</string>
+    <string name="x02a_sr_text">%1$s · 鬧鐘%2$s</string>
+    <string name="x02a_ring_wake_title">醒了嗎？· %1$s</string>
+    <string name="x02a_ring_wake_note">起床確認</string>
+    <string name="x02a_skips_day_off">略過%1$s · 休假日</string>
+    <string name="x02a_skips_ring">略過%1$s</string>
+    <string name="x02a_cancel_skip">取消略過</string>
+    <string name="x02a_dl_bad">晨曦時鐘無法使用這個連結。</string>
+    <string name="x02a_dl_done">已完成：%1$s</string>
+    <string name="x02a_dl_refused">晨曦時鐘沒有進行這項變更。</string>
+    <string name="x02a_dl_repeat">已經完成了，沒有任何變更</string>
+    <string name="x02a_restored_system">晨曦時鐘已從你的 Google 備份還原鬧鐘，請檢查一下。</string>
+    <string name="x02a_already_skipping">已略過%1$s，請先取消</string>
+    <string name="x02a_set_daysoff_sub">鬧鐘可以略過的假日與休假</string>
+    <string name="x02a_set_recent_sub">鬧鐘的變更紀錄與來源</string>
+    <string name="x02a_backup_truncated">部分鬧鐘沒有放進這份備份，你自己設的鬧鐘會優先保留。</string>
+    <string name="x02a_ext_refused">晨曦時鐘沒有新增其他 App 要求的鬧鐘。</string>
+    <!-- R5c N-3 -->
+    <string name="x02a_dl_also">另外：%1$s</string>
+    <!-- R5c E3-2 -->
+    <plurals name="x02a_missed_times">
+        <item quantity="other">錯過 %d 次</item>
+    </plurals>
+    <!-- 0.2.0 fix lane F. R5 N5 -->
+    <string name="x02f_wake_check">起床確認 · %1$s 再響</string>
+    <!-- HyperOS N-R2 -->
+    <string name="x02f_log_do_add">休假日：新增%1$s</string>
+    <string name="x02f_log_do_remove">休假日：移除%1$s</string>
+    <string name="x02f_log_do_us_on">休假日：開啟美國國定假日</string>
+    <string name="x02f_log_do_us_off">休假日：關閉美國國定假日</string>
+    <string name="x02f_log_do_work_add">休假日：%1$s照常上班</string>
+    <string name="x02f_log_do_work_remove">休假日：取消%1$s照常上班</string>
+    <!-- 0.2.0 fix lane F4 (E4 / E5 / N2 / N1) -->
+    <string name="x02f4_cant">晨曦時鐘無法執行：%1$s</string>
+    <string name="x02f4_r_unknown">找不到這個鬧鐘</string>
+    <string name="x02f4_r_deleted">這個鬧鐘已被刪除</string>
+    <string name="x02f4_r_past">那個日期已經過了</string>
+    <string name="x02f4_r_time">時間無效</string>
+    <string name="x02f4_r_date">日期無效</string>
+    <string name="x02f4_r_not_allowed">不允許這項操作</string>
+    <string name="x02f4_r_nothing_to_skip">沒有可以略過的響鈴</string>
+    <string name="x02f4_r_skipping">已設定略過，請先取消</string>
+    <string name="x02f4_r_too_many">這個來源建立的鬧鐘已達上限</string>
+    <string name="x02f4_dup_refused">先前已拒絕，沒有任何變更</string>
+    <string name="x02f4_dup_waiting">已在等待你的確認，沒有任何變更</string>
+    <string name="x02f4_waiting">尚未變更，仍需要你的確認</string>
+    <!-- 0.2.0 fix lane F6 (R5-delta2 S1 / N1 / N2) -->
+    <string name="x02f6_expired">這個要求已過期，沒有任何變更。請再試一次。</string>
+    <string name="x02f6_expired_title">這個要求已過期</string>
+    <string name="x02f6_expired_body">要求只會等你確認 %1$d 分鐘。沒有任何變更，請再試一次。</string>
+    <string name="x02f6_mixed">已完成 %2$d 項中的 %1$d 項，其餘沒有完成：%3$s</string>
+    <string name="x02f6_mixed_plain">已完成 %2$d 項中的 %1$d 項，其餘沒有完成</string>
+    <string name="x02f6_r_expired">要求已過期</string>
+    <string name="x02f6_r_dup_done">先前已完成</string>
+    <string name="x02f6_r_dup_refused">先前已拒絕</string>
+    <string name="x02f6_r_waiting">仍需要你的確認</string>
+    <string name="x02f6_dup_expired">這個要求已過期，沒有任何變更。請用新的要求 ID 再試一次。</string>
+    <string name="x02f4_req_skip_any">略過某個鬧鐘的下一次響鈴</string>
+    <string name="x02f4_hours_min">%1$d 小時 %2$d 分鐘</string>
+    <string name="x02f4_hourly_summary">%1$s，之後每%2$s再響 %3$d 次（至%4$s）</string>
+</resources>

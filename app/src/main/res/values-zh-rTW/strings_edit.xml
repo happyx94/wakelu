@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane C2: 編輯／新增鬧鐘畫面（台灣繁體中文）。 -->
+<resources>
+    <string name="edit_title_new">新增鬧鐘</string>
+    <string name="edit_title_edit">編輯鬧鐘</string>
+    <string name="edit_cancel">取消</string>
+    <string name="edit_save">儲存</string>
+    <string name="edit_done">完成</string>
+    <string name="edit_more">更多選項</string>
+    <string name="edit_off">關閉</string>
+    <string name="edit_missing">這個鬧鐘已被刪除。</string>
+    <string name="edit_save_failed">無法儲存鬧鐘，請再試一次。</string>
+
+    <string name="edit_a11y_hour">小時</string>
+    <string name="edit_a11y_minute">分鐘</string>
+    <string name="edit_a11y_ampm">上午或下午</string>
+    <string name="edit_a11y_type_hour">輸入小時</string>
+    <string name="edit_a11y_type_minute">輸入分鐘</string>
+    <plurals name="edit_a11y_hour_value">
+        <item quantity="other">%d 點</item>
+    </plurals>
+    <plurals name="edit_a11y_minute_value">
+        <item quantity="other">%d 分</item>
+    </plurals>
+
+    <string name="edit_wont_ring_short">這個時間不會響鈴</string>
+    <string name="edit_wont_ring">這個時間已經過了，請選擇較晚的時間或其他日期。</string>
+    <string name="edit_group_off_line">「%1$s」群組已關閉，這個鬧鐘不會響鈴</string>
+    <string name="edit_series_summary">%1$s，之後每 %2$d 分鐘再響 %3$d 次（至%4$s）</string>
+
+    <string name="edit_repeat_every_day">每天</string>
+    <string name="edit_repeat_weekdays">每個平日</string>
+    <string name="edit_repeat_weekends">每個週末</string>
+    <string name="edit_repeat_days">每%1$s</string>
+    <string name="edit_date_today">今天・%1$s</string>
+    <string name="edit_date_tomorrow">明天・%1$s</string>
+    <string name="edit_pick_date">選擇日期</string>
+    <string name="edit_clear_date">清除日期</string>
+    <string name="edit_label_hint">鬧鐘名稱</string>
+
+    <string name="edit_sound">鬧鐘鈴聲</string>
+    <string name="edit_sound_bundled">晨曦鈴聲</string>
+    <string name="edit_sound_default">%1$s（預設）</string>
+    <string name="edit_sound_custom">自訂鈴聲</string>
+    <string name="edit_sound_custom_sub">目前的鈴聲</string>
+    <string name="edit_sound_system">系統鬧鐘鈴聲</string>
+    <string name="edit_sound_system_sub">手機內建的鈴聲</string>
+    <string name="edit_sound_file">從我的檔案</string>
+    <string name="edit_sound_file_sub">這支手機上的音樂或任何音訊檔</string>
+    <string name="edit_sound_failed">無法使用這個檔案，請選擇其他檔案。</string>
+    <string name="edit_no_picker">這支手機上沒有可選擇鈴聲的應用程式。</string>
+    <string name="edit_volume">音量</string>
+    <string name="edit_volume_value">%1$d%%</string>
+    <string name="edit_volume_silent">這個鬧鐘會靜音響鈴（只顯示畫面）</string>
+    <string name="edit_vibration">震動</string>
+    <string name="edit_vibration_pattern">震動模式</string>
+
+    <string name="edit_snooze">貪睡</string>
+    <string name="edit_interval">間隔</string>
+    <string name="edit_repeat">重複</string>
+    <string name="edit_snooze_value">%1$s，%2$s</string>
+    <string name="edit_snooze_unlimited">不限次數</string>
+    <plurals name="edit_minutes">
+        <item quantity="other">%d 分鐘</item>
+    </plurals>
+    <plurals name="edit_seconds">
+        <item quantity="other">%d 秒</item>
+    </plurals>
+    <plurals name="edit_times">
+        <item quantity="other">%d 次</item>
+    </plurals>
+    <string name="edit_gradual">音量漸強</string>
+    <string name="edit_gradual_note">從小聲開始，逐漸變大聲，直到這個鬧鐘的音量。</string>
+    <string name="edit_series">再次響鈴</string>
+    <string name="edit_series_note">關閉鬧鐘後，會再響幾次，讓你不會又睡著。你可以在響鈴畫面停止後續的響鈴。</string>
+    <string name="edit_series_value">每 %1$d 分鐘再響 %2$d 次</string>
+    <string name="edit_series_times">再響次數</string>
+    <plurals name="edit_more_rings">
+        <item quantity="other">再響 %d 次</item>
+    </plurals>
+
+    <string name="edit_group">群組</string>
+    <string name="edit_group_none">無</string>
+    <string name="edit_group_off_sub">%1$s（群組已關閉）</string>
+    <string name="edit_group_is_off">群組已關閉</string>
+    <string name="edit_group_new">新增群組…</string>
+    <string name="edit_group_new_title">新增群組</string>
+    <string name="edit_group_name_hint">群組名稱</string>
+    <string name="edit_group_create">建立</string>
+    <string name="edit_group_new_sub">%1$s（新群組）</string>
+    <string name="edit_group_new_pending">儲存時建立</string>
+
+    <string name="edit_this_alarm">這個鬧鐘</string>
+    <string name="edit_this_alarm_off">開啟鬧鐘後，才能略過或暫停。</string>
+    <string name="edit_this_alarm_locked">請先儲存時間變更，才能略過或暫停這個鬧鐘。</string>
+    <string name="edit_this_alarm_group_off">「%1$s」群組已關閉，沒有可略過的響鈴。</string>
+    <string name="edit_skip_title">略過%1$s</string>
+    <string name="edit_skip_title_plain">略過下一次</string>
+    <string name="edit_skip_sub">只略過那一次，鬧鐘仍保持開啟。</string>
+    <string name="edit_skip_btn">略過</string>
+    <string name="edit_skipping_title">將略過%1$s</string>
+    <string name="edit_skipping_sub">下次響鈴：%1$s</string>
+    <string name="edit_undo">復原</string>
+    <string name="edit_skipped_toast">將略過%1$s</string>
+    <string name="edit_skip_none">沒有可略過的響鈴。</string>
+    <string name="edit_pause_title">暫停至…</string>
+    <string name="edit_pause_sub">適合放假：在你選的日期前都不會響鈴。</string>
+    <string name="edit_paused_title">暫停至%1$s</string>
+    <string name="edit_paused_sub">從那天起恢復響鈴。</string>
+    <string name="edit_resume">恢復</string>
+    <string name="edit_paused_toast">已暫停至%1$s</string>
+    <string name="edit_resumed_toast">鬧鐘已恢復</string>
+
+    <string name="edit_toast_set">鬧鐘已設定為 %1$s後響起</string>
+    <string name="edit_toast_saved">鬧鐘已儲存</string>
+    <string name="edit_toast_group_off">鬧鐘已儲存。「%1$s」群組已關閉，開啟群組後才會響鈴。</string>
+    <string name="edit_dur_now">不到 1 分鐘</string>
+    <string name="edit_dur_m">%1$d 分鐘</string>
+    <string name="edit_dur_h">%1$d 小時</string>
+    <string name="edit_dur_hm">%1$d 小時 %2$d 分鐘</string>
+    <string name="edit_dur_d">%1$d 天</string>
+    <string name="edit_dur_dh">%1$d 天 %2$d 小時</string>
+    <string name="edit_discard_title">要捨棄變更嗎？</string>
+    <string name="edit_discard_body">你對這個鬧鐘做的變更將不會儲存。</string>
+    <string name="edit_keep_editing">繼續編輯</string>
+    <string name="edit_discard">捨棄</string>
+    <string name="edit_delete">刪除鬧鐘</string>
+    <string name="edit_delete_title">要刪除這個鬧鐘嗎？</string>
+    <string name="edit_delete_body">這個動作無法復原。</string>
+    <string name="edit_deleted">鬧鐘已刪除</string>
+</resources>

@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.2 lane U strings (繁體中文・台灣). Same names as values/strings_02.xml. -->
+<resources>
+    <!-- shared -->
+    <string name="x02_dot">%1$s · %2$s</string>
+    <string name="x02_sep">" · "</string>
+    <string name="x02_range">%1$s 至 %2$s</string>
+    <string name="x02_add">新增</string>
+    <string name="x02_edit">編輯</string>
+    <string name="x02_close">完成</string>
+    <string name="x02_yesterday">昨天</string>
+    <string name="x02_save_failed">無法儲存，請再試一次。</string>
+    <string name="x02_an_alarm">一個鬧鐘</string>
+    <string name="x02_alarm_is_off">鬧鐘已關閉</string>
+    <string name="x02_next_skip">下次略過：%1$s</string>
+    <string name="x02_hourly_value">每%1$s至%2$s</string>
+    <string name="x02_hours_short">%1$s 小時</string>
+    <string name="x02_unavailable_title">尚未就緒</string>
+    <string name="x02_unavailable_body">這個畫面無法開啟，請關閉後再試一次。</string>
+    <plurals name="x02_days">
+        <item quantity="other">%d 天</item>
+    </plurals>
+
+    <!-- US holidays -->
+    <string name="x02_hol_new_year">元旦</string>
+    <string name="x02_hol_mlk">馬丁·路德·金恩紀念日</string>
+    <string name="x02_hol_presidents">總統日</string>
+    <string name="x02_hol_memorial">陣亡將士紀念日</string>
+    <string name="x02_hol_juneteenth">六月節</string>
+    <string name="x02_hol_independence">美國獨立紀念日</string>
+    <string name="x02_hol_labor">美國勞工節</string>
+    <string name="x02_hol_columbus">哥倫布日</string>
+    <string name="x02_hol_veterans">退伍軍人節</string>
+    <string name="x02_hol_thanksgiving">感恩節</string>
+    <string name="x02_hol_thanksgiving_friday">感恩節隔天</string>
+    <string name="x02_hol_christmas_eve">平安夜</string>
+    <string name="x02_hol_christmas">聖誕節</string>
+
+    <!-- Settings › Days off -->
+    <string name="x02_do_title">休假日</string>
+    <string name="x02_do_none_set">尚未設定休假日</string>
+    <string name="x02_do_next">下個休假日：%1$s · %2$s</string>
+    <string name="x02_do_vacation">休假</string>
+    <string name="x02_do_sec_holidays">節日</string>
+    <string name="x02_do_us">美國國定假日</string>
+    <string name="x02_do_us_sub">設為「休假日略過」的鬧鐘，在你勾選的節日不會響。</string>
+    <string name="x02_do_us_note">節日遇到週末時，休假日會改到前一個週五或後一個週一（補假），和多數公司一樣。</string>
+    <string name="x02_do_hol_observed">%1$s（%2$s的補假）</string>
+    <string name="x02_do_sec_ranges">休假與其他日子</string>
+    <string name="x02_do_ended">已結束</string>
+    <string name="x02_do_delete_a11y">刪除 %1$s</string>
+    <string name="x02_do_add_range">新增休假日</string>
+    <string name="x02_do_ranges_note">可加入旅行或任何休假的日子。已結束的項目會在結束 30 天後自動隱藏。</string>
+    <string name="x02_do_add_range_title">新增休假日</string>
+    <string name="x02_do_edit_range_title">編輯休假日</string>
+    <string name="x02_do_starts">開始</string>
+    <string name="x02_do_ends">結束</string>
+    <string name="x02_do_note">備註</string>
+    <string name="x02_do_note_hint">備註（選填）</string>
+    <string name="x02_do_range_hint">只休一天的話，開始和結束選同一天即可。</string>
+    <string name="x02_do_sec_work">這天照常上班</string>
+    <string name="x02_do_work_overrides">%1$s · 鬧鐘照常響</string>
+    <string name="x02_do_work_not_off">這天本來就不是休假日</string>
+    <string name="x02_do_add_work">新增日期</string>
+    <string name="x02_do_work_note">節日或休假期間要上班嗎？加入那天，鬧鐘就會照常響。</string>
+    <string name="x02_do_alarms_count">設為休假日略過的鬧鐘：%1$d 個</string>
+    <string name="x02_do_alarms_none">在鬧鐘裡開啟「休假日略過」就會套用這份行事曆。新的平日鬧鐘預設開啟。</string>
+    <string name="x02_do_alarms_sub">這些鬧鐘在休假日不響，下個上班日再響。</string>
+    <string name="x02_do_alarms_title">休假日略過的鬧鐘</string>
+    <string name="x02_do_alarm_no_skip">下次響鈴前沒有休假日</string>
+
+    <!-- Editor rows -->
+    <string name="x02_ed_skip_title">休假日略過</string>
+    <string name="x02_ed_skip_off">休假日也會響</string>
+    <string name="x02_ed_skip_none">下次響鈴前沒有休假日</string>
+    <string name="x02_wc_title">起床確認</string>
+    <string name="x02_wc_value">關閉後 %1$s</string>
+    <string name="x02_wc_note">關掉鬧鐘後，晨曦時鐘會問你醒了沒。2 分鐘內沒回應 → 再響一次。</string>
+    <string name="x02_wc_note_test">測試鬧鐘不會詢問。</string>
+    <string name="x02_srs_title">日出</string>
+    <string name="x02_srs_value">提前 %1$s</string>
+    <string name="x02_srs_needs_perm">需要「全螢幕鬧鐘」權限</string>
+    <string name="x02_srs_note">響鈴前，螢幕會從深紅慢慢亮成柔和的日光。只有螢幕變亮，沒有聲音。</string>
+    <string name="x02_srs_perm_note">晨曦時鐘目前不能顯示全螢幕鬧鐘，所以不會有日出。</string>
+    <string name="x02_srs_fix">允許全螢幕鬧鐘</string>
+    <string name="x02_rp_title">當天重複響鈴</string>
+    <string name="x02_rp_note">讓同一個鬧鐘響好幾次。</string>
+    <string name="x02_rp_then">之後每 … 分鐘</string>
+    <string name="x02_rp_then_sub">關閉後再響幾次</string>
+    <string name="x02_rp_hourly">每 … 小時</string>
+    <string name="x02_rp_hourly_sub">每隔幾小時響一次，直到你選的時間</string>
+    <string name="x02_rp_every">間隔</string>
+    <string name="x02_rp_every_a11y">每 %1$s</string>
+    <string name="x02_rp_shorter">縮短間隔</string>
+    <string name="x02_rp_longer">拉長間隔</string>
+    <string name="x02_rp_until">直到</string>
+    <string name="x02_rp_line">%1$s · 每%2$s至%3$s · %4$s</string>
+    <plurals name="x02_rp_rings">
+        <item quantity="other">共響 %d 次</item>
+    </plurals>
+    <string name="x02_rp_err_short">結束時間至少要在 %2$s 之後 %1$s。</string>
+    <string name="x02_rp_night_hint">適合夜間餵奶。</string>
+
+    <!-- Backup & restore -->
+    <string name="x02_bk_title">備份與還原</string>
+    <string name="x02_bk_sub">把鬧鐘存成一個檔案保留</string>
+    <string name="x02_bk_sec_file">備份檔案</string>
+    <string name="x02_bk_save">儲存備份檔</string>
+    <string name="x02_bk_save_sub">鬧鐘、群組、休假日和設定都存在一個小檔案裡，存放位置由你決定</string>
+    <string name="x02_bk_restore">從檔案還原</string>
+    <string name="x02_bk_restore_sub">選擇晨曦時鐘備份檔。變更之前會先讓你看裡面有什麼。</string>
+    <string name="x02_bk_preview_title">這份備份包含</string>
+    <plurals name="x02_bk_alarms">
+        <item quantity="other">%d\u00A0個鬧鐘</item>
+    </plurals>
+    <plurals name="x02_bk_groups">
+        <item quantity="other">%d\u00A0個群組</item>
+    </plurals>
+    <string name="x02_bk_days_off">休假日</string>
+    <string name="x02_bk_settings">設定</string>
+    <string name="x02_bk_saved_from">%1$s 由晨曦時鐘 %2$s 儲存</string>
+    <string name="x02_bk_from">來自晨曦時鐘 %1$s</string>
+    <plurals name="x02_bk_warnings">
+        <item quantity="other">有 %d 個項目無法讀取，將略過</item>
+    </plurals>
+    <string name="x02_bk_replace">全部取代</string>
+    <string name="x02_bk_add">加到我的鬧鐘</string>
+    <string name="x02_bk_modes_note">「加到我的鬧鐘」會保留你現有的鬧鐘，再加入檔案裡的鬧鐘；「全部取代」會先移除你現有的鬧鐘。</string>
+    <string name="x02_bk_replace_title">要取代所有鬧鐘嗎？</string>
+    <plurals name="x02_bk_replace_body">
+        <item quantity="other">你現有的 %1$d 個鬧鐘會被移除，換成檔案裡的 %2$d 個。這個動作無法復原。</item>
+    </plurals>
+    <string name="x02_bk_file_name">wakelu-backup-%1$s.json</string>
+    <string name="x02_bk_no_picker">這支手機沒有檔案選擇器。</string>
+    <string name="x02_bk_saved">已儲存 %1$s</string>
+    <string name="x02_bk_save_failed">無法儲存檔案，沒有任何變更。</string>
+    <string name="x02_bk_read_failed">無法開啟這個檔案。</string>
+    <string name="x02_bk_restore_failed">無法還原，你的鬧鐘沒有變更。</string>
+    <string name="x02_bk_the_file">檔案</string>
+    <string name="x02_bk_auto_note">Android 也會透過你的 Google 備份自動備份晨曦時鐘，換新手機時會還原回來。</string>
+    <string name="x02_bk_privacy_note">檔案只會留在你存放的地方，晨曦時鐘不會上傳。</string>
+    <string name="x02_bk_err_empty">這個檔案是空的。</string>
+    <string name="x02_bk_err_too_big">這個檔案太大，不是晨曦時鐘備份檔。</string>
+    <string name="x02_bk_err_not_backup">這不是晨曦時鐘備份檔。</string>
+    <string name="x02_bk_err_too_new">這份備份來自較新版的晨曦時鐘。請先更新 App 再試一次。</string>
+    <string name="x02_bk_err_broken">這份備份已損壞，無法讀取。</string>
+    <plurals name="x02_bk_res_added">
+        <item quantity="other">新增 %d 個鬧鐘</item>
+    </plurals>
+    <plurals name="x02_bk_res_removed">
+        <item quantity="other">移除 %d 個</item>
+    </plurals>
+    <plurals name="x02_bk_res_kept">
+        <item quantity="other">%d 個已存在，保留原樣</item>
+    </plurals>
+    <plurals name="x02_bk_res_off">
+        <item quantity="other">%d 個時間已過，還原為關閉</item>
+    </plurals>
+    <string name="x02_bk_res_days_off">已還原休假日</string>
+    <string name="x02_bk_res_settings">已還原設定</string>
+    <string name="x02_bk_result">還原完成：%1$s。</string>
+
+    <!-- Recent changes: who / what -->
+    <string name="x02_rc_title">最近的變更</string>
+    <plurals name="x02_rc_count">
+        <item quantity="other">%d 筆變更</item>
+    </plurals>
+    <string name="x02_rc_empty_title">還沒有變更</string>
+    <string name="x02_rc_empty_body">你、還原或其他 App 變更鬧鐘時，都會列在這裡。</string>
+    <string name="x02_rc_note">晨曦時鐘會保留最近 200 筆變更。</string>
+    <string name="x02_rc_open_alarm">開啟鬧鐘</string>
+    <string name="x02_who_you">你</string>
+    <string name="x02_who_restore">還原</string>
+    <string name="x02_who_link">連結</string>
+    <string name="x02_who_agent">助理</string>
+    <string name="x02_log_needs_ok">已拒絕：%1$s，需要你同意</string>
+    <string name="x02_log_rejected">已拒絕：%1$s</string>
+    <string name="x02_log_duplicate">已忽略重複要求：%1$s</string>
+    <string name="x02_log_add">新增了%1$s</string>
+    <string name="x02_log_edit_time">將%1$s 改為 %2$s</string>
+    <string name="x02_log_edit">編輯了%1$s</string>
+    <string name="x02_log_enable">開啟了%1$s</string>
+    <string name="x02_log_disable">關閉了%1$s</string>
+    <string name="x02_log_skip">略過下次的%1$s</string>
+    <string name="x02_log_cancel_skip">取消略過%1$s</string>
+    <string name="x02_log_pause_until">暫停%1$s 至 %2$s</string>
+    <string name="x02_log_pause">暫停了%1$s</string>
+    <string name="x02_log_resume">恢復了%1$s</string>
+    <string name="x02_log_delete">刪除了%1$s</string>
+    <string name="x02_log_days_off">變更了休假日</string>
+    <string name="x02_log_restore">從備份還原</string>
+    <string name="x02_log_undo_alarm">復原了%1$s 的變更</string>
+    <string name="x02_log_undo">復原了一項變更</string>
+    <string name="x02_req_add">新增%1$s</string>
+    <string name="x02_req_edit">變更%1$s</string>
+    <string name="x02_req_enable">開啟%1$s</string>
+    <string name="x02_req_disable">關閉%1$s</string>
+    <string name="x02_req_skip">略過下次的%1$s</string>
+    <string name="x02_req_cancel_skip">取消略過%1$s</string>
+    <string name="x02_req_pause">暫停%1$s</string>
+    <string name="x02_req_pause_until">暫停%1$s至%2$s</string>
+    <string name="x02_req_resume">恢復%1$s</string>
+    <string name="x02_req_delete">刪除%1$s</string>
+    <string name="x02_req_days_off">變更你的休假日</string>
+    <string name="x02_req_restore">還原一份備份</string>
+    <string name="x02_req_undo">復原一項變更</string>
+    <string name="x02_req_days_off_add">把 %1$s 設為休假日</string>
+    <string name="x02_req_days_off_remove">移除休假日 %1$s</string>
+
+    <!-- Guard-rail confirm -->
+    <string name="x02_dl_title">%1$s想要%2$s</string>
+    <string name="x02_dl_body">除非你允許，否則不會有任何變更。</string>
+    <string name="x02_dl_body_silence">這會停止或移動你設定的鬧鐘。除非你允許，否則不會有任何變更。</string>
+    <string name="x02_dl_asked">要求時間：%1$s</string>
+    <string name="x02_dl_allow">允許</string>
+    <string name="x02_dl_deny">不允許</string>
+
+    <!-- Still up? (wake-up check) -->
+    <string name="x02_su_kicker">起床確認</string>
+    <string name="x02_su_kicker_n">起床確認（第 %1$d 次，共 %2$d 次）</string>
+    <string name="x02_su_title">醒了嗎？</string>
+    <string name="x02_su_until">後再響一次</string>
+    <string name="x02_su_up">我醒了</string>
+    <string name="x02_su_note">沒有回應的話，鬧鐘會再響。</string>
+    <string name="x02_su_left">%1$d:%2$02d</string>
+    <plurals name="x02_su_left_a11y_min">
+        <item quantity="other">大約 %d 分鐘後再響一次</item>
+    </plurals>
+    <plurals name="x02_su_left_a11y_sec">
+        <item quantity="other">%d 秒後再響一次</item>
+    </plurals>
+
+    <!-- Sunrise screen -->
+    <string name="x02_sr_alarm_at">%1$s 響鈴</string>
+    <string name="x02_sr_now">正在響</string>
+    <string name="x02_sr_stop">停止日出</string>
+    <string name="x02_sr_skip">略過這次鬧鐘</string>
+    <string name="x02_sr_skip_title">要略過%1$s嗎？</string>
+    <string name="x02_sr_skip_body">這次不會響。重複的鬧鐘下次還是會響。</string>
+    <string name="x02_sr_skip_yes">略過</string>
+
+    <!-- Quick add -->
+    <!-- 0.4 lane-C3:qa-hint (R2-S5): quick add also starts timers (lane A2) -->
+    <string name="x02_qa_hint">輸入鬧鐘或計時器…</string>
+    <string name="x02_qa_clear">清除</string>
+    <string name="x02_qa_open_editor">開啟編輯器</string>
+    <string name="x02_qa_edit">編輯詳細設定</string>
+    <string name="x02_qa_save">儲存</string>
+    <string name="x02_qa_skips_days_off">休假日略過</string>
+    <string name="x02_qa_rings_days_off">休假日也會響</string>
+    <string name="x02_qa_never">不會響</string>
+    <string name="x02_qa_rings_in">%1$s響鈴</string>
+    <string name="x02_qa_ask_ampm">上午還是下午？</string>
+    <string name="x02_qa_ask_noon">中午還是午夜？</string>
+    <string name="x02_qa_ask_past">這個時間已經過了，你是指：</string>
+    <string name="x02_qa_fail_no_time">請加上時間，例如 6:45 或晚上 7 點。</string>
+    <string name="x02_qa_fail_bad_time">沒有這個時間。</string>
+    <string name="x02_qa_fail_bad_date">沒有這個日期。</string>
+    <string name="x02_qa_fail_conflict">有兩個部分互相矛盾，請只留一個。</string>
+    <string name="x02_qa_fail_bad_repeat">無法這樣重複，請在編輯器裡選擇重複方式。</string>
+    <string name="x02_qa_fail_too_long">太長了，請少於 120 個字元。</string>
+</resources>

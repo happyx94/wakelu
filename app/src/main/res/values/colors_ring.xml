@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Owned by lane B: ringing screen + notification accent. The ring screen is always dark (no night variant).
+     Measured contrast ratios: alarm.md. -->
+<resources>
+    <color name="ring_bg">#FF0B0C10</color>
+    <color name="ring_text">#FFFFFFFF</color>
+    <color name="ring_text_2">#FFC4C7D0</color>
+    <color name="ring_late">#FFFFC062</color>
+    <color name="ring_accent_text">#FF8DB8FF</color>
+    <color name="ring_snooze_bg">#FF262B36</color>
+    <color name="ring_snooze_bg_pressed">#FF343B4A</color>
+    <color name="ring_snooze_stroke">#FF8E96A8</color>
+    <color name="ring_snooze_text">#FFFFFFFF</color>
+    <color name="ring_handle_fill">#FF1D2029</color>
+    <color name="ring_handle_stroke">#FFFFFFFF</color>
+    <color name="ring_handle_icon">#FFFFFFFF</color>
+    <color name="ring_handle_armed">#FF7FB0FF</color>
+    <color name="ring_handle_armed_icon">#FF0B0C10</color>
+    <color name="ring_handle_guide">#5CFFFFFF</color>
+    <color name="ring_notif_accent">#FF2F6FE0</color>
+</resources>

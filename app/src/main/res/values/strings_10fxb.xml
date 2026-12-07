@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.0 lane FXB (alarms, editor, list, engine, data fixes). EN; zh-TW in values-zh-rTW/strings_10fxb.xml. -->
+<resources>
+    <!-- NIT-a11y-1: the delete buttons of the two Days off lists say which list they remove the date from. -->
+    <string name="x10b_do_delete_off_a11y">Delete day off %1$s</string>
+    <string name="x10b_do_delete_work_a11y">Delete work day %1$s</string>
+    <!-- OBS-1 (QA-EMU-17): a Missed notice posted by a clock / time-zone change says why. -->
+    <string name="x10b_missed_zone">time zone changed</string>
+    <string name="x10b_missed_clock">clock changed</string>
+    <!-- QE2b NIT-3: the waiting confirm card's own task in Recents. -->
+    <string name="x10b_task_waiting">Waiting for your OK</string>
+</resources>

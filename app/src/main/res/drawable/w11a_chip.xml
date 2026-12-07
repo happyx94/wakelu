@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane WA (WIDGET_DESIGN_1.1 b.3): chip / pill shape — full radius (the 100 dp corner clamps to half the
+     height: 24 dp "+N", 32 dp Skip / Undo, 40 dp "Add alarm"). White: tinted TONAL by Ink.backgroundTint, its text
+     on_tonal (the tonal rule). Opaque in see-through mode too (c.4). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#FFFFFFFF" />
+    <corners android:radius="100dp" />
+</shape>

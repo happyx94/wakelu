@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane W3 (switch contrast, WCAG 1.4.11) / W4 (R4-S2). The 2-tone outline drawn OVER a widget switch on see-through
+     cards, kept (W4) only where the wallpaper is unknown / MID or mixed (Ink.ringStyle PAIR): 1dp black outside, 1dp white
+     inside, exactly the 48x24dp track's bounds (W4, R4-M1: the live track now really is 48x24dp, so the outer edge lies
+     on the track edge). On any wallpaper one of the two clears 4.58:1 against what is behind the card (black and white
+     can't both lose). On a known, uniform wallpaper Ink draws w_sw_ring_solid instead (one 1.5dp stroke in the
+     see-through colour), and nothing at all where the bare track already keeps >= 3:1 (R4-S2). The thumb (3dp inset)
+     stays clear of it. ImageView overlay, not a track swap, so no extra layout copies (w4.md).
+     0.1.1 vc11 (EMU-vc7 Step 5 MUST): each shape carries an explicit transparent solid. Without it GradientDrawable
+     fills the shape with opaque black whenever a colour filter is set (Ink.switchSlot sets one on every ring), which
+     covered the whole switch with a black pill at >= 10 % see-through. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <size android:width="48dp" android:height="24dp" />
+            <corners android:radius="12dp" />
+            <solid android:color="@android:color/transparent" />
+            <stroke android:width="1dp" android:color="@color/w_switch_edge" />
+        </shape>
+    </item>
+    <item android:left="1dp" android:top="1dp" android:right="1dp" android:bottom="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="11dp" />
+            <solid android:color="@android:color/transparent" />
+            <stroke android:width="1dp" android:color="@color/w_switch_halo" />
+        </shape>
+    </item>
+</layer-list>

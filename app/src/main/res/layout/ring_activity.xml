@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Owned by lane B: the ringing screen (always dark). -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ring_scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ring_bg"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true"
+    android:overScrollMode="never">
+
+<LinearLayout
+    android:id="@+id/ring_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp"
+    android:paddingTop="@dimen/ring_pad_top"
+    android:paddingBottom="24dp">
+
+    <TextView
+        android:id="@+id/ring_ampm_top"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/ring_text_2"
+        android:textSize="24sp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/ring_time"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/ring_time_h"
+        android:autoSizeMaxTextSize="@dimen/ring_time_max"
+        android:autoSizeMinTextSize="48sp"
+        android:autoSizeTextType="uniform"
+        android:fontFamily="sans-serif-thin"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:maxLines="1"
+        android:textColor="@color/ring_text" />
+
+    <TextView
+        android:id="@+id/ring_ampm"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/ring_text_2"
+        android:textSize="24sp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/ring_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/ring_text_2"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/ring_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ring_label_top"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxLines="2"
+        android:textColor="@color/ring_text"
+        android:textSize="28sp" />
+
+    <TextView
+        android:id="@+id/ring_note"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:textColor="@color/ring_late"
+        android:textSize="16sp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/ring_note2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="center"
+        android:textColor="@color/ring_text_2"
+        android:textSize="16sp"
+        android:visibility="gone" />
+
+    <View
+        android:layout_width="1dp"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <Button
+        android:id="@+id/ring_snooze"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ring_snooze_gap"
+        android:minHeight="@dimen/ring_snooze_h"
+        android:background="@drawable/ic_ring_snooze_bg"
+        android:stateListAnimator="@null"
+        android:textAllCaps="false"
+        android:textColor="@color/ring_snooze_text"
+        android:textSize="22sp" />
+
+    <com.lulabs.wakelu.alarm.DismissHandleView
+        android:id="@+id/ring_dismiss"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/ring_dismiss_h"
+        android:layout_marginTop="8dp"
+        android:contentDescription="@string/ring_dismiss_desc" />
+
+    <TextView
+        android:id="@+id/ring_hint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/ring_swipe_hint"
+        android:textColor="@color/ring_text_2"
+        android:textSize="15sp"
+        android:importantForAccessibility="no" />
+
+    <Button
+        android:id="@+id/ring_rest"
+        style="?android:attr/borderlessButtonStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:minHeight="48dp"
+        android:textAllCaps="false"
+        android:textColor="@color/ring_accent_text"
+        android:textSize="16sp"
+        android:visibility="gone" />
+</LinearLayout>
+</ScrollView>

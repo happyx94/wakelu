@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane D / W2 (QA N12). Next alarm, 1x1: AM/PM line + time (digits) + "● Today". Heights and the time size are set
+     from the reported size (WidgetNext); the day line is dropped when it can't fit, never clipped. Tap = edit.
+     Shadow copy generated.
+     1.1 lane WA (WIDGET_DESIGN_1.1 e.2 + amendment C1): the card itself is clear (w_bg alpha 0 at 1x1) and a container
+     circle (w_n_disc, w11a_circle, sized min(w, h) - 4 in code, the transparency applied to it) holds, centred: the
+     marker (W.T.Tk.PillMark drawn 11 sp, container2), the BOLD digits (W.T.Tk.OneDigits 20 sp, floor 15, on_container)
+     and the weekday (11 sp medium, container2) for a ring > 24 h away, else the 16 dp alarm glyph (w_n_glyph).
+     None: the slashed glyph (w_n_add, w11a_alarm_off) + "None" / 「無」 (w_n_none, 11 sp) — tap = new alarm as 1.0.
+     w_n_none stays VISIBLE (empty text with an alarm) so the empty state flips only w_n_main + w_n_add (1.0 OBS-2). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:clipToOutline="true">
+    <ImageView android:id="@+id/w_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:src="@drawable/w_bg" android:scaleType="fitXY" android:importantForAccessibility="no" />
+    <ImageView android:id="@+id/w_n_disc" android:layout_width="56dp" android:layout_height="56dp"
+        android:layout_gravity="center" android:src="@drawable/w11a_circle" android:scaleType="fitXY"
+        android:importantForAccessibility="no" />
+    <LinearLayout android:id="@+id/w_n_main" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:gravity="center" android:padding="4dp">
+        <TextView android:id="@+id/w_n_ampm" style="@style/W.T.Tk.PillMark" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <TextView android:id="@+id/w_n_time" style="@style/W.T.Tk.OneDigits" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <LinearLayout android:id="@+id/w_n_dayline" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <ImageView android:id="@+id/w_n_dot" android:layout_width="6dp" android:layout_height="6dp"
+                android:layout_marginEnd="3dp" android:src="@drawable/w_dot" android:importantForAccessibility="no"
+                android:visibility="gone" />
+            <ImageView android:id="@+id/w_n_glyph" android:layout_width="16dp" android:layout_height="16dp"
+                android:src="@drawable/w11a_alarm" android:scaleType="fitXY" android:importantForAccessibility="no"
+                android:visibility="gone" />
+            <TextView android:id="@+id/w_n_sub" style="@style/W.T.Tk.Letter" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center" android:orientation="vertical" android:gravity="center_horizontal">
+        <ImageView android:id="@+id/w_n_add" android:layout_width="48dp" android:layout_height="32dp"
+            android:paddingStart="14dp" android:paddingEnd="14dp" android:paddingTop="6dp" android:paddingBottom="6dp"
+            android:src="@drawable/w11a_alarm_off" android:scaleType="fitCenter" android:visibility="gone" />
+        <TextView android:id="@+id/w_n_none" style="@style/W.T.Tk.Letter" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:importantForAccessibility="no" />
+    </LinearLayout>
+</FrameLayout>

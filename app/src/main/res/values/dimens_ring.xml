@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Coordinator (emulator QA B5): ring screen sizes for short screens (< 720dp tall incl. bars on targetSdk 35+),
+     so the dismiss circle and the snooze pill fit without scrolling. Tall phones: values-h720dp. -->
+<resources>
+    <dimen name="ring_pad_top">12dp</dimen>
+    <dimen name="ring_time_h">96dp</dimen>
+    <dimen name="ring_time_max">88sp</dimen>
+    <dimen name="ring_label_top">14dp</dimen>
+    <dimen name="ring_snooze_h">64dp</dimen>
+    <dimen name="ring_dismiss_h">184dp</dimen>
+    <dimen name="ring_snooze_gap">12dp</dimen>
+</resources>

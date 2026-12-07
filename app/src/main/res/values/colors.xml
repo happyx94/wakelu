@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App design tokens, light (One UI-like). Owned by lane C1; lanes B/C2/D may READ these names (they are stable).
+     Every text/background pair is measured (ui_contrast.py -> ui.md): text >= 4.5:1,
+     non-text UI parts (switch, checkbox, icons) >= 3:1. -->
+<resources>
+    <!-- surfaces -->
+    <color name="db_bg">#FFF4F4F6</color>
+    <color name="db_surface">#FFFFFFFF</color>
+    <color name="db_surface_2">#FFEDEDF0</color>
+    <!-- text -->
+    <color name="db_text">#FF121212</color>
+    <color name="db_text_2">#FF5E5E66</color>
+    <!-- dimmed (alarm off): text on cards, pressed + selected rows and db_bg (1.0 FXU N1: was #737379, 3.96:1 on the
+         pressed row; now 4.65 pressed / 4.70 selected / 5.54 card / 4.74 surface_2 / 5.04 bg, still dimmer than db_text_2) -->
+    <color name="db_text_off">#FF68686E</color>
+    <!-- accent -->
+    <color name="db_accent">#FF2F6FE0</color>
+    <color name="db_accent_text">#FF1F5FCC</color>
+    <color name="db_on_accent">#FFFFFFFF</color>
+    <color name="db_accent_soft">#FFE7EEFB</color>
+    <!-- selection / highlight flash (card background) -->
+    <color name="db_selected">#FFE5EDFB</color>
+    <!-- switch (OneUiSwitch): on track, off outline/thumb ring, off track fill, thumb -->
+    <color name="db_switch_on">#FF3478F0</color>
+    <color name="db_switch_off">#FF7B7B83</color>
+    <color name="db_switch_track_off">#FFDCDCE1</color>
+    <color name="db_switch_thumb">#FFFFFFFF</color>
+    <!-- checkbox outline (OneUiCheck, unchecked) -->
+    <color name="db_check_off">#FF7B7B83</color>
+    <color name="db_divider">#1F000000</color>
+    <!-- status -->
+    <color name="db_warn">#FF8F5600</color>
+    <color name="db_warn_bg">#FFFFF1DC</color>
+    <color name="db_danger">#FFC62828</color>
+    <color name="db_ok">#FF1E7B34</color>
+    <color name="db_info">#FF1F5FCC</color>
+    <!-- bottom action bar -->
+    <color name="db_bar_bg">#FFF4F4F6</color>
+    <!-- widget gallery wallpaper samples (soft gradients; widget text pairs on them are lane D's measurements) -->
+    <color name="db_wall_light_a">#FFF3D9C4</color>
+    <color name="db_wall_light_b">#FFC9DBF2</color>
+    <color name="db_wall_light_c">#FFE9E2F5</color>
+    <color name="db_wall_dark_a">#FF1B2238</color>
+    <color name="db_wall_dark_b">#FF3A2B45</color>
+    <color name="db_wall_dark_c">#FF0E1A2A</color>
+    <color name="db_wall_text_light">#FF33302E</color>
+    <color name="db_wall_text_dark">#FFF2F0F5</color>
+    <!-- 1.0 FXU M2 (UX_10 L50-74): the framework date / time pickers (ThemeOverlay.Wakelu.Picker). Header = the accent
+         text blue (white date 5.89:1, this pale year line 4.60:1); dial = the framework's own #EEEEEE. -->
+    <color name="db_picker_head">#FF1F5FCC</color>
+    <color name="db_picker_head_text_2">#FFD9E4F9</color>
+    <color name="db_picker_dial">#FFEEEEEE</color>
+</resources>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Owned by lane D (widgets); reworked by lane W2. Text styles for widget layouts. W.T.* = plain; W.TS.* = same + soft
+     shadow, used only by the generated *_sh.xml layouts (white see-through text; RemoteViews can't setShadowLayer).
+     Sizes are the design maximums: WidgetFit measures each string at runtime (font scale included) and the code may set a
+     smaller size with setTextViewTextSize so nothing clips. Floor 12sp, except W.T.Letter (11sp day letters, R2-S11)
+     and the 2x2's state line under a sole-cue row's time (0.2 lane W P3: 11sp; 10sp only above font scale 1.0).
+     Colors are set at runtime per color mode.
+     1.1 lane T (spec WIDGET_DESIGN_1.1 b.2 + amendment C1): sans-serif-light is retired; the 1.0 W.T.Clock/Huge/Big/Time
+     keep their sizes (the code sets every size) but are sans-serif 400 tnum = WidgetFit.LIGHT_NUM (now REGULAR_NUM).
+     W.T.Tk.* = the 1.1 type tokens, one style per token, for the restyled layouts; W.TS.Tk.* = their shadow copies.
+     Measure each with its WidgetFit face: REGULAR_NUM (display/row time), BOLD_NUM (pill time, 1x1 digits),
+     MEDIUM (marks, title, label, letter), REGULAR (body, small). -->
+<resources>
+    <style name="W.T" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">#FF121212</item>
+    </style>
+    <style name="W.T.Clock"><item name="android:textSize">56sp</item><item name="android:fontFamily">sans-serif</item>
+        <item name="android:fontFeatureSettings">tnum</item><item name="android:ellipsize">none</item></style>
+    <style name="W.T.Huge"><item name="android:textSize">40sp</item><item name="android:fontFamily">sans-serif</item>
+        <item name="android:fontFeatureSettings">tnum</item><item name="android:ellipsize">none</item></style>
+    <style name="W.T.Big"><item name="android:textSize">28sp</item><item name="android:fontFamily">sans-serif</item>
+        <item name="android:fontFeatureSettings">tnum</item><item name="android:ellipsize">none</item></style>
+    <!-- alarm row time (R2-M1: 22 sp; 1.1 spec b.2: sans-serif 400, light retired; 24sp = W.T.Tk.RowTime) -->
+    <style name="W.T.Time"><item name="android:textSize">22sp</item><item name="android:fontFamily">sans-serif</item>
+        <item name="android:fontFeatureSettings">tnum</item><item name="android:ellipsize">none</item></style>
+    <!-- Clock widget alarm lines (R2-M4: 15 sp medium) -->
+    <style name="W.T.MiniTime"><item name="android:textSize">15sp</item><item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:fontFeatureSettings">tnum</item><item name="android:ellipsize">none</item></style>
+    <!-- AM/PM marker beside a time (own TextView, before the digits in zh, after in en: QA B11) -->
+    <style name="W.T.Mark"><item name="android:textSize">12sp</item><item name="android:ellipsize">none</item></style>
+    <style name="W.T.Head"><item name="android:textSize">14sp</item><item name="android:fontFamily">sans-serif-medium</item></style>
+    <style name="W.T.Plus"><item name="android:textSize">13sp</item><item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:ellipsize">none</item></style>
+    <style name="W.T.Group"><item name="android:textSize">13sp</item><item name="android:fontFamily">sans-serif-medium</item></style>
+    <style name="W.T.Label"><item name="android:textSize">13sp</item></style>
+    <style name="W.T.Letter"><item name="android:textSize">11sp</item><item name="android:ellipsize">none</item></style>
+    <style name="W.T.Title"><item name="android:textSize">15sp</item><item name="android:fontFamily">sans-serif-medium</item></style>
+    <!-- AM/PM beside the big clock -->
+    <style name="W.T.Date"><item name="android:textSize">15sp</item></style>
+    <style name="W.T.Body"><item name="android:textSize">14sp</item></style>
+    <style name="W.T.Small"><item name="android:textSize">12sp</item></style>
+    <style name="W.T.Action"><item name="android:textSize">13sp</item><item name="android:fontFamily">sans-serif-medium</item></style>
+
+    <!-- 1.1 type tokens (spec b.2) -->
+    <!-- display_clock: Clock + Alarms big clock (40-64 sized to the box, floor 40) -->
+    <style name="W.T.Tk.DisplayClock" parent="W.T"><item name="android:textSize">56sp</item><item name="android:fontFamily">sans-serif</item>
+        <item name="android:fontFeatureSettings">tnum</item><item name="android:ellipsize">none</item></style>
+    <!-- display_time: Next 2x2 time, Stopwatch / Timer hero (floor 28) -->
+    <style name="W.T.Tk.DisplayTime" parent="W.T"><item name="android:textSize">40sp</item><item name="android:fontFamily">sans-serif</item>
+        <item name="android:fontFeatureSettings">tnum</item><item name="android:ellipsize">none</item></style>
+    <!-- pill_time (C1 bold 700): 0.36 x pill h, clamp 18-30, 29 at 80dp; compact 0.50 x h, clamp 18-24 -->
+    <style name="W.T.Tk.PillTime" parent="W.T"><item name="android:textSize">29sp</item><item name="android:fontFamily">sans-serif</item><item name="android:textStyle">bold</item>
+        <item name="android:fontFeatureSettings">tnum</item><item name="android:ellipsize">none</item></style>
+    <!-- pill_mark: 0.46 x the drawn digits, floor 11 -->
+    <style name="W.T.Tk.PillMark" parent="W.T"><item name="android:textSize">13sp</item><item name="android:fontFamily">sans-serif-medium</item><item name="android:ellipsize">none</item></style>
+    <!-- the 1x1 Next digits (C1 bold; sized by the layout lane) -->
+    <style name="W.T.Tk.OneDigits" parent="W.T"><item name="android:textSize">20sp</item><item name="android:fontFamily">sans-serif</item><item name="android:textStyle">bold</item>
+        <item name="android:fontFeatureSettings">tnum</item><item name="android:ellipsize">none</item></style>
+    <!-- row_time: list row time (floor 18) -->
+    <style name="W.T.Tk.RowTime" parent="W.T"><item name="android:textSize">24sp</item><item name="android:fontFamily">sans-serif</item>
+        <item name="android:fontFeatureSettings">tnum</item><item name="android:ellipsize">none</item></style>
+    <!-- row_mark: AM/PM beside row time, 3dp gap (floor 11) -->
+    <style name="W.T.Tk.RowMark" parent="W.T"><item name="android:textSize">12sp</item><item name="android:fontFamily">sans-serif-medium</item><item name="android:ellipsize">none</item></style>
+    <!-- title: header countdown, city, timer name, Next 2x2 label (floor 12) -->
+    <style name="W.T.Tk.Title" parent="W.T"><item name="android:textSize">14sp</item><item name="android:fontFamily">sans-serif-medium</item></style>
+    <!-- label: row label (floor 12) -->
+    <style name="W.T.Tk.Label" parent="W.T"><item name="android:textSize">13sp</item><item name="android:fontFamily">sans-serif-medium</item></style>
+    <!-- pill label line (C1: starts at 14, floor 12) -->
+    <style name="W.T.Tk.PillLabel" parent="W.T"><item name="android:textSize">14sp</item><item name="android:fontFamily">sans-serif-medium</item></style>
+    <!-- body: sub-lines, when-line, date, state (floor 12) -->
+    <style name="W.T.Tk.Body" parent="W.T"><item name="android:textSize">13sp</item><item name="android:fontFamily">sans-serif</item></style>
+    <!-- small: the floor for any line except day letters -->
+    <style name="W.T.Tk.Small" parent="W.T"><item name="android:textSize">12sp</item><item name="android:fontFamily">sans-serif</item></style>
+    <!-- letter: day letters only (10 at font scale > 1.0) -->
+    <style name="W.T.Tk.Letter" parent="W.T"><item name="android:textSize">11sp</item><item name="android:fontFamily">sans-serif-medium</item><item name="android:ellipsize">none</item></style>
+
+    <style name="W.TS" parent="">
+        <item name="android:shadowColor">@color/w_shadow</item>
+        <item name="android:shadowRadius">6</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">1</item>
+    </style>
+    <style name="W.TS.Clock" parent="W.T.Clock"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Huge" parent="W.T.Huge"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Big" parent="W.T.Big"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Time" parent="W.T.Time"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.MiniTime" parent="W.T.MiniTime"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Mark" parent="W.T.Mark"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Head" parent="W.T.Head"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Plus" parent="W.T.Plus"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Group" parent="W.T.Group"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Label" parent="W.T.Label"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Letter" parent="W.T.Letter"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Title" parent="W.T.Title"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Date" parent="W.T.Date"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Body" parent="W.T.Body"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Small" parent="W.T.Small"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Action" parent="W.T.Action"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <!-- 1.1 type tokens, shadow copies (*_sh layouts) -->
+    <style name="W.TS.Tk.DisplayClock" parent="W.T.Tk.DisplayClock"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Tk.DisplayTime" parent="W.T.Tk.DisplayTime"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Tk.PillTime" parent="W.T.Tk.PillTime"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Tk.PillMark" parent="W.T.Tk.PillMark"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Tk.OneDigits" parent="W.T.Tk.OneDigits"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Tk.RowTime" parent="W.T.Tk.RowTime"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Tk.RowMark" parent="W.T.Tk.RowMark"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Tk.Title" parent="W.T.Tk.Title"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Tk.Label" parent="W.T.Tk.Label"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Tk.PillLabel" parent="W.T.Tk.PillLabel"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Tk.Body" parent="W.T.Tk.Body"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Tk.Small" parent="W.T.Tk.Small"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+    <style name="W.TS.Tk.Letter" parent="W.T.Tk.Letter"><item name="android:shadowColor">@color/w_shadow</item><item name="android:shadowRadius">6</item><item name="android:shadowDy">1</item></style>
+</resources>

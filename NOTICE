@@ -1,0 +1,14 @@
+Wakelu
+Copyright 2026 Lu Labs
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party material
+- None is bundled in the app. The app uses only the Android SDK and the Kotlin standard library (Apache License 2.0),
+  which the build adds as a dependency.
+- Alarm tones (app/src/main/res/raw/tone_*.ogg) are original Lu Labs works, synthesised by art/tools/tones.py.
+- Icons (art/src/*.svg and the app's vector drawables) are original Lu Labs works.
+- The app ships no fonts; it uses the device's system fonts.
+- gradle/wrapper/gradle-wrapper.jar is the Gradle Wrapper, Copyright Gradle, Inc., Apache License 2.0.
+- test/v10/shim/org/json/ (test code only, not shipped) re-implements the documented behaviour of the org.json API as
+  found in the Android Open Source Project (Apache License 2.0).

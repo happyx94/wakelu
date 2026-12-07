@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane WA (WIDGET_DESIGN_1.1 b.3 / e.4): the Clock + alarms inner panel, inset 8 dp in the card, so its
+     radius is the launcher's inner widget radius. White: tinted TONAL by Ink.backgroundTint; rows on_tonal. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#FFFFFFFF" />
+    <corners android:radius="@android:dimen/system_app_widget_inner_radius" />
+</shape>

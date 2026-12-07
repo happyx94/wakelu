@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane D / W2 (R2-M1). Alarms widget header, ONE line: [! badge] [next / skipped text] [+N] [Skip|Undo] [+].
+     Heights, text size and which parts show are set per reported size by WidgetAlarms.header (measured with WidgetFit).
+     Included by the Alarms layouts. Shadow copy generated.
+     1.1 lane WA (WIDGET_DESIGN_1.1 e.3): countdown W.T.Tk.Title (14 medium, text, tabular digits); "+N" = a 24 dp tonal
+     chip (on_tonal 12 medium, 8 dp padding; W11A.Chip.Small has no shadow twin: it sits on an opaque chip) inside a
+     >= 48 dp tap box (w11a_more_hit, width set by header()); Skip accent 13 medium (W.T.Tk.Label) in a 48 dp hit; "+" =
+     a 20 dp glyph box in a 32 dp tonal disc (w11a_disc_add: the disc's end edge on the switch column's end, the glyph
+     centred in the disc: 22 + 20 + 6 = 48, the disc spans 16..48). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/w_head_row" android:layout_width="match_parent" android:layout_height="32dp"
+    android:orientation="horizontal" android:gravity="center_vertical">
+    <include layout="@layout/widget_badge" android:layout_width="48dp" android:layout_height="match_parent" />
+    <TextView android:id="@+id/w_head" style="@style/W.T.Tk.Title" android:layout_width="0dp"
+        android:layout_height="match_parent" android:layout_weight="1" android:gravity="start|center_vertical"
+        android:fontFeatureSettings="tnum" />
+    <FrameLayout android:id="@+id/w11a_more_hit" android:layout_width="48dp" android:layout_height="match_parent"
+        android:visibility="gone">
+        <TextView android:id="@+id/w_more_n" style="@style/W11A.Chip.Small" android:layout_width="wrap_content"
+            android:layout_height="24dp" android:layout_gravity="center" android:background="@drawable/w11a_chip"
+            android:paddingStart="8dp" android:paddingEnd="8dp" />
+    </FrameLayout>
+    <TextView android:id="@+id/w_skip" style="@style/W.T.Tk.Label" android:layout_width="wrap_content"
+        android:layout_height="match_parent" android:minWidth="48dp" android:gravity="center"
+        android:paddingStart="8dp" android:paddingEnd="8dp" android:visibility="gone" />
+    <ImageView android:id="@+id/w_add" android:layout_width="48dp" android:layout_height="match_parent"
+        android:background="@drawable/w11a_disc_add"
+        android:paddingStart="22dp" android:paddingEnd="6dp" android:paddingTop="6dp" android:paddingBottom="6dp"
+        android:scaleType="centerInside" android:src="@drawable/w_ic_add" />
+</LinearLayout>

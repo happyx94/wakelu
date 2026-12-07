@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane WA (WIDGET_DESIGN_1.1 e.3 header): the "+" disc, a 32 dp circle at the END of the header's 48 dp
+     wide tap target, so its end edge lines up with the row switches' end edge (the spec's 40 dp disc would not fit
+     the 32 dp header). Any height >= 32 keeps it round (the font-2.0 header is ~49 dp tall). White: tinted TONAL by
+     Ink.backgroundTint; the "+" glyph (w_ic_add) on it on_tonal. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:width="32dp" android:height="32dp" android:gravity="end|center_vertical">
+        <shape android:shape="oval"><solid android:color="#FFFFFFFF" /></shape>
+    </item>
+</layer-list>

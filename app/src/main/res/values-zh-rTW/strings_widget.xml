@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Owned by lane D (widgets); reworked by lane W2. Traditional Chinese (Taiwan). Countdowns: U+00A0 between number and
+     unit, U+2060 (word joiner) between the ideographs of a unit, so 「2 小時」 never breaks (R2-S2). -->
+<resources>
+    <string name="widget_alarms_name">鬧鐘清單</string>
+    <string name="widget_next_name">下一個鬧鐘</string>
+    <string name="widget_clock_name">時鐘＋鬧鐘</string>
+    <string name="widget_alarms_desc">一眼看到所有鬧鐘，每個都有自己的開關</string>
+    <string name="widget_next_desc">下一個要響的鬧鐘和倒數時間</string>
+    <string name="widget_clock_desc">時間、日期和接下來的鬧鐘</string>
+
+    <string name="w_sep">"·"</string>
+    <string name="w_next_head">下一個·%1$s·%2$s</string>
+    <string name="w_skipped_head">已略過·%s</string>
+    <string name="w_skipped">已略過</string>
+    <string name="w_next_title">下一個鬧鐘</string>
+    <string name="w_skip">略過</string>
+    <string name="w_undo">復原</string>
+    <string name="w_skip_desc">略過下一次 %s 的鬧鐘</string>
+    <string name="w_undo_desc">復原略過 %s 的鬧鐘</string>
+    <string name="w_add_desc">新增鬧鐘</string>
+    <string name="w_empty">沒有開啟的鬧鐘</string>
+    <string name="w_empty_none">沒有鬧鐘</string>
+    <string name="w_empty_hint">點一下＋新增鬧鐘</string>
+    <string name="w_check">檢查鬧鐘</string>
+    <string name="w_check_desc">部分鬧鐘可能不會響，開啟鬧鐘檢查</string>
+    <string name="w_more_n">+%d</string>
+    <string name="w_more_desc">還有 %1$d 個鬧鐘，開啟%2$s</string>
+    <string name="w_skipping">略過%s</string>
+    <string name="w_paused">暫停至%s</string>
+    <string name="w_series">之後每 %1$d 分鐘再響 %2$d 次</string>
+    <string name="w_snoozed">貪睡至%s</string>
+    <!-- W5 (R5-N4): 列寬不足時才用的較短狀態（完整的那個放不下才用；TalkBack 一律念完整的）。與前一個相同的會略過。 -->
+    <string name="w_skipping_x">略過%s</string>
+    <string name="w_snoozed_s">貪睡至%s</string>
+    <string name="w_snoozed_x">貪睡中</string>
+    <string name="w_series_s">之後再響 %d 次</string>
+    <string name="w_series_x">再響 %d 次</string>
+    <string name="w_off">已關閉</string>
+    <string name="w_state_on">已開啟</string>
+    <string name="w_state_off">已關閉</string>
+    <!-- W3 (QA N28) -->
+    <string name="w_grp_off">群組已關閉</string>
+    <string name="w_state_grp_off">已關閉，「%1$s」群組已關閉</string>
+    <!-- W3: 群組區塊 -->
+    <string name="w_groups">群組</string>
+    <plurals name="w_grp_count">
+        <item quantity="other">%d 個鬧鐘</item>
+    </plurals>
+    <string name="w_sw_desc">%1$s 鬧鐘，%2$s，%3$s</string>
+    <string name="w_grp_desc">%1$s 群組，%2$s</string>
+    <string name="w_row_desc">%1$s 鬧鐘，%2$s。編輯</string>
+    <!-- W5 (R5-N4): 有狀態的列：「上午 6:45 鬧鐘，健身，略過明天。編輯」（一律完整狀態） -->
+    <string name="w_row_desc_state">%1$s 鬧鐘，%2$s，%3$s。編輯</string>
+    <string name="w_open_desc">開啟%1$s</string>
+    <string name="w_open_app">開啟晨曦時鐘</string>
+    <string name="w_date_fmt">M月d日 EEE</string>
+    <string name="w_clock_next">⏰ %1$s</string>
+
+    <string name="w_until_now">不到\u00A01\u00A0分\u2060鐘\u2060後</string>
+    <string name="w_until_m">%1$d\u00A0分\u2060鐘\u2060後</string>
+    <string name="w_until_h">%1$d\u00A0小\u2060時\u2060後</string>
+    <string name="w_until_hm">%1$d\u00A0小\u2060時\u00A0%2$d\u00A0分\u2060鐘\u2060後</string>
+    <string name="w_until_d">%1$d\u00A0天\u2060後</string>
+    <string name="w_until_dh">%1$d\u00A0天\u00A0%2$d\u00A0小\u2060時\u2060後</string>
+    <string name="w_until_now_s">不到\u00A01\u00A0分\u2060後</string>
+    <string name="w_until_m_s">%1$d\u00A0分\u2060後</string>
+    <string name="w_until_h_s">%1$d\u00A0小\u2060時\u2060後</string>
+    <string name="w_until_hm_s">%1$d\u00A0小\u2060時\u00A0%2$d\u00A0分\u2060後</string>
+    <string name="w_until_d_s">%1$d\u00A0天\u2060後</string>
+    <string name="w_until_dh_s">%1$d\u00A0天\u00A0%2$d\u00A0小\u2060時\u2060後</string>
+    <string name="w_until_now_x">&lt;1\u2060分\u2060後</string>
+    <string name="w_until_m_x">%1$d\u2060分\u2060後</string>
+    <string name="w_until_h_x">%1$d\u2060小\u2060時\u2060後</string>
+    <string name="w_until_hm_x">%1$d\u2060小\u2060時\u2060%2$d\u2060分\u2060後</string>
+    <string name="w_until_d_x">%1$d\u2060天\u2060後</string>
+    <string name="w_until_dh_x">%1$d\u2060天\u2060%2$d\u2060小\u2060時\u2060後</string>
+
+    <string name="w_cfg_title">小工具設定</string>
+    <string name="w_cfg_preview">預覽</string>
+    <string name="w_cfg_transparency">背景透明度</string>
+    <string name="w_cfg_pct">%d%%</string>
+    <string name="w_cfg_color">顏色</string>
+    <string name="w_cfg_auto">晨曦</string>
+    <string name="w_cfg_auto_sub">跟隨深色模式</string>
+    <string name="w_cfg_light">淺色</string>
+    <string name="w_cfg_dark">深色</string>
+    <string name="w_cfg_wall">桌布顏色</string>
+    <string name="w_cfg_show_all">顯示已關閉的鬧鐘</string>
+    <string name="w_cfg_show_all_sub">已關閉的鬧鐘會變淡，排在已開啟的鬧鐘下方</string>
+    <string name="w_cfg_save">儲存</string>
+    <string name="w_cfg_cancel">取消</string>
+    <string name="w_cfg_see_through_note" formatted="false">透明度超過 10% 時，文字會改成黑色或白色，在桌布上也清楚易讀</string>
+    <string name="w_cfg_text">文字顏色</string>
+    <string name="w_cfg_text_auto">自動</string>
+    <string name="w_cfg_text_auto_sub">依桌布選擇黑色或白色</string>
+    <string name="w_cfg_text_white">白色</string>
+    <string name="w_cfg_text_black">黑色</string>
+    <string name="w_cfg_text_note" formatted="false">背景透明度超過 10% 時套用</string>
+
+    <string name="w_gal_caption">實際大小依主畫面而定</string>
+    <string name="w_gal_pin_note">小工具會以預設大小加入，可在主畫面長按它來調⁠整大小</string>
+    <!-- W3 (QA V4-N2 / V4-N3): 頁面內提示，不用 Toast；「步⁠驟」以 U+2060 連字，不會斷在中間。
+         W4 (QA hyperos6 V6-N1): 「小⁠工⁠具」也以 U+2060 連字，HyperOS 不會把「具。」單獨留在第二行 -->
+    <string name="w_gal_add_none">主畫面沒有回應。請依照下方步\u2060驟手動新增小\u2060工\u2060具。</string>
+
+    <string name="w_pv_t1">6:45</string>
+    <string name="w_pv_t2">7:30</string>
+    <string name="w_pv_t3">9:00</string>
+    <string name="w_pv_l1">上班</string>
+    <string name="w_pv_l2">健身</string>
+    <string name="w_pv_l3">週末</string>
+    <string name="w_pv_until">6 小時 12 分鐘後</string>
+    <string name="w_pv_head">週一 上午 6:45·6\u00A0小\u2060時\u00A012\u00A0分\u2060後</string>
+    <string name="w_pv_d1">週一 上午 6:45</string>
+    <string name="w_pv_more">+1</string>
+    <string name="w_pv_r1">上班·平日</string>
+    <string name="w_pv_r2">健身·週一、週三、週五</string>
+    <string name="w_pv_digits">6:45</string>
+    <string name="w_pv_am_pre">"上午 "</string>
+    <string name="w_pv_am_post">""</string>
+    <string name="w_pv_next_sub">週一·6\u00A0小\u2060時\u00A012\u00A0分\u2060後</string>
+    <string name="w_pv_clock">10:08</string>
+    <string name="w_pv_date">11月9日 週一</string>
+    <string name="w_pv_c1">週一·上班</string>
+    <string name="w_pv_c2">週一·健身</string>
+    <!-- 0.2 lane W (leftovers plan P2 / P5): short widget forms of the 0.2 row states + the short days word -->
+    <string name="w_grp_off_s">群組關閉</string>
+    <string name="w_day_off">休假日</string>
+    <string name="w_hourly_s">每 %1$s</string>
+    <string name="w_wake_check">起床確認·%1$s</string>
+    <string name="w_days_daily">每天</string>
+</resources>

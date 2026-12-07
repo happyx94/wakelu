@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.0 lane P: Play flavor overlay (aapt2 link -R, override-only: every name here already exists in
+     app/src/main/res, so the resource ids stay the household ones; aapt2 refuses a new name without auto-add-overlay).
+     settings_privacy: Settings > About in the Play build, which has no Wakelu Link and no network permission.
+     link_google_body: Link screen text, unreachable in the Play build; replaced so no Firebase wording ships on Play. -->
+<resources>
+    <string name="settings_privacy">Wakelu never uses the internet. Nothing leaves your phone.</string>
+    <string name="link_google_body">This version of Wakelu has no Wakelu Link and never uses the internet.</string>
+</resources>

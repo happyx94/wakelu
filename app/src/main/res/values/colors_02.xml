@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.2 lane U: colours of the two lock-screen screens (StillUp = always dark, like the ring screen; Sunrise
+     colours live in SunriseCurve.kt because they are computed per frame). Measured in ui.md. -->
+<resources>
+    <color name="x02_still_bg">#FF0E1016</color>
+    <color name="x02_still_text">#FFF4F5F8</color>
+    <color name="x02_still_text_2">#FFB9BECB</color>
+    <color name="x02_still_accent">#FF9CC2FF</color>
+    <color name="x02_still_on_accent">#FF0B1220</color>
+    <color name="x02_still_track">#FF2A303C</color>
+    <!-- Scrim behind the guard-rail confirm card (DeepLinkConfirmActivity), both themes. -->
+    <color name="x02_scrim">#99000000</color>
+</resources>

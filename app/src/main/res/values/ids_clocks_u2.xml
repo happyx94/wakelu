@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane U2: custom TalkBack actions on World clock rows. -->
+<resources>
+    <item name="clocks_u2_a11y_up" type="id" />
+    <item name="clocks_u2_a11y_down" type="id" />
+    <item name="clocks_u2_a11y_remove" type="id" />
+</resources>

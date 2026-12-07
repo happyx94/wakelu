@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane W: one World clock city as a CELL (name, time, day line, centred) for side-by-side cities (2x1,
+     narrow sizes). Same ids as clocks_wg_city_row. 1.1 lane WC (§e.7): cells after the first get a 16 dp start margin
+     from ClocksWorldWidget (ClocksWidgetRules.CELL_GAP); 1x1 / 1-row = city 12 medium text2 over the time 22 regular
+     tabular, taller cells city 14 medium text; day line `small` 12 text2. Shadow copy generated. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/clocks_wg_city" android:layout_width="0dp" android:layout_height="match_parent"
+    android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+    <TextView android:id="@+id/clocks_wg_city_name" style="@style/W.T.Tk.Label" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:gravity="center_horizontal" />
+    <LinearLayout android:id="@+id/clocks_wg_city_timebox" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:orientation="horizontal" android:baselineAligned="true">
+        <TextView android:id="@+id/clocks_wg_city_ampm_pre" style="@style/W.T.Tk.RowMark" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_marginEnd="2dp" android:visibility="gone" />
+        <TextClock android:id="@+id/clocks_wg_city_time" style="@style/W.T.Tk.RowTime" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:format12Hour="h:mm" android:format24Hour="HH:mm" />
+        <TextView android:id="@+id/clocks_wg_city_ampm" style="@style/W.T.Tk.RowMark" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_marginStart="2dp" android:visibility="gone" />
+    </LinearLayout>
+    <TextView android:id="@+id/clocks_wg_city_day" style="@style/W.T.Tk.Small" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:gravity="center_horizontal" android:fontFeatureSettings="tnum" />
+</LinearLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane W: the card of every clocks widget (Timer / Stopwatch / World clock). The content is added at
+     run time (RemoteViews.addView of clocks_wg_* parts) into clocks_wg_box, built for each reported size
+     (ClocksWidgetHost). No text here, so no _sh copy. Also the initialLayout (an empty card until the first update).
+     1.1 lane WC (§e.0): the system-radius card (@android:id/background + clipToOutline); box padding = the disc widgets'
+     12 / 14 / 12 / 8 (a 40 dp disc's edge, 4 dp inside its 48 dp box, lands on the 16 / 12 dp content lines); set again
+     on every build by ClocksWidgetViews.root (World clock: 16 / 14 / 16 / 12; 1-row cells give way). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:clipToOutline="true">
+    <ImageView android:id="@+id/w_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:src="@drawable/w_bg" android:scaleType="fitXY" android:importantForAccessibility="no" />
+    <LinearLayout android:id="@+id/clocks_wg_box" android:layout_width="match_parent"
+        android:layout_height="match_parent" android:orientation="vertical" android:paddingStart="12dp"
+        android:paddingEnd="12dp" android:paddingTop="14dp" android:paddingBottom="8dp" />
+</FrameLayout>

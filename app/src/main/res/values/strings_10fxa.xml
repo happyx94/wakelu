@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.0 lane FXA (clocks fixes). Names clocks_10fxa_*; counted with the 0.4 clocks files by the app2 witness. -->
+<resources>
+    <!-- UX-N7: Timer tab header while an unnamed timer rings; %1$s = the overtime, e.g. "−0:04" -->
+    <string name="clocks_10fxa_header_ringing_unnamed">Time\'s up · %1$s</string>
+    <!-- P2-N3: Timer tab header while the new-timer screen is open over existing timers -->
+    <string name="clocks_10fxa_new_timer">New timer</string>
+    <!-- P2-N11: the sign of the World widget's compact offset ("+15h" / 「快15小時」, "−3:30" / 「慢3:30」) -->
+    <string name="clocks_10fxa_sign_ahead">+</string>
+    <string name="clocks_10fxa_sign_behind">−</string>
+</resources>

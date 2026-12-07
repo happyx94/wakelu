@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane W: one timer as a TILE (name, count-down, buttons centred below) for side-by-side timers. Same
+     ids as clocks_wg_timer_row, so one builder fills both. 1.1 lane WC: tiles after the first get a 6 dp start margin
+     from ClocksTimerWidget (ClocksWidgetRules.GAP); buttons 8 dp under the time. Shadow copy generated. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/clocks_wg_t_item" android:layout_width="0dp" android:layout_height="match_parent"
+    android:layout_weight="1" android:orientation="vertical"
+    android:gravity="center" android:baselineAligned="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_horizontal">
+        <TextView android:id="@+id/clocks_wg_t_name" style="@style/W.T.Tk.Title" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:gravity="center_horizontal" />
+        <TextView android:id="@+id/clocks_wg_t_more" style="@style/W.T.Tk.Label" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_marginStart="4dp" android:fontFeatureSettings="tnum"
+            android:ellipsize="none" android:visibility="gone" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <Chronometer android:id="@+id/clocks_wg_t_chrono" style="@style/W.T.Tk.DisplayTime" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <TextView android:id="@+id/clocks_wg_t_static" style="@style/W.T.Tk.DisplayTime" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:visibility="gone" />
+    </FrameLayout>
+    <LinearLayout android:id="@+id/clocks_wg_t_btns" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal" />
+</LinearLayout>

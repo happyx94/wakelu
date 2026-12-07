@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.2 (lane A, Android wiring): strings the wiring needs beyond lane U's strings_02.xml. EN + zh-TW. -->
+<resources>
+    <string name="x02a_ch_wake">Wake-up check</string>
+    <string name="x02a_ch_wake_desc">Asks if you\'re up after you dismiss an alarm with a wake-up check</string>
+    <string name="x02a_ch_sunrise">Sunrise</string>
+    <string name="x02a_ch_sunrise_desc">Lights the screen slowly before an alarm with Sunrise. Never makes a sound.</string>
+    <string name="x02a_su_text">%1$s · rings again at %2$s</string>
+    <string name="x02a_sr_text">%1$s · alarm at %2$s</string>
+    <string name="x02a_ring_wake_title">Still up? · %1$s</string>
+    <string name="x02a_ring_wake_note">Wake-up check</string>
+    <string name="x02a_skips_day_off">Skips %1$s · day off</string>
+    <string name="x02a_skips_ring">Skips %1$s</string>
+    <string name="x02a_cancel_skip">Cancel skip</string>
+    <string name="x02a_dl_bad">Wakelu couldn\'t use that link.</string>
+    <string name="x02a_dl_done">Done: %1$s</string>
+    <string name="x02a_dl_refused">Wakelu didn\'t make that change.</string>
+    <string name="x02a_dl_repeat">Already done — nothing changed</string>
+    <string name="x02a_restored_system">Wakelu restored your alarms from your Google backup. Check them.</string>
+    <string name="x02a_already_skipping">Already skipping %1$s — cancel that skip first</string>
+    <string name="x02a_set_daysoff_sub">Holidays and vacations your alarms can skip</string>
+    <string name="x02a_set_recent_sub">What changed your alarms, and who</string>
+    <string name="x02a_backup_truncated">Some alarms didn\'t fit in this backup. Your own alarms come first.</string>
+    <string name="x02a_ext_refused">Wakelu didn\'t add the alarm another app asked for.</string>
+    <!-- R5c N-3: the other requests on one confirm screen -->
+    <string name="x02a_dl_also">Also: %1$s</string>
+    <!-- R5c E3-2: one Missed notice for several missed rings of the same alarm -->
+    <plurals name="x02a_missed_times">
+        <item quantity="one">missed %d time</item>
+        <item quantity="other">missed %d times</item>
+    </plurals>
+    <!-- 0.2.0 fix lane F. R5 N5: alarm-list card state while a wake-up check is pending (the re-ring time) -->
+    <string name="x02f_wake_check">Wake-up check · rings again at %1$s</string>
+    <!-- HyperOS N-R2: Recent changes, one row per days-off edit (%1$s = a date, a date range or a holiday's name) -->
+    <string name="x02f_log_do_add">Days off: added %1$s</string>
+    <string name="x02f_log_do_remove">Days off: removed %1$s</string>
+    <string name="x02f_log_do_us_on">Days off: US holidays on</string>
+    <string name="x02f_log_do_us_off">Days off: US holidays off</string>
+    <string name="x02f_log_do_work_add">Days off: work %1$s anyway</string>
+    <string name="x02f_log_do_work_remove">Days off: removed work day %1$s</string>
+    <!-- 0.2.0 fix lane F4. Emulator QA E4 / E5: why a link's / another app's request didn't go through (toast).
+         %1$s = one of the x02f4_r_* reasons below, lower case because it continues the sentence. -->
+    <string name="x02f4_cant">Wakelu couldn\'t do that: %1$s</string>
+    <string name="x02f4_r_unknown">alarm not found</string>
+    <string name="x02f4_r_deleted">that alarm was deleted</string>
+    <string name="x02f4_r_past">that date has already passed</string>
+    <string name="x02f4_r_time">invalid time</string>
+    <string name="x02f4_r_date">invalid date</string>
+    <string name="x02f4_r_not_allowed">not allowed</string>
+    <string name="x02f4_r_nothing_to_skip">nothing to skip</string>
+    <string name="x02f4_r_skipping">a skip is already set — cancel it first</string>
+    <string name="x02f4_r_too_many">too many alarms from this source</string>
+    <string name="x02f4_dup_refused">Already refused — nothing changed</string>
+    <string name="x02f4_dup_waiting">Already waiting for your OK — nothing changed</string>
+    <string name="x02f4_waiting">Not changed yet — it still needs your OK</string>
+    <!-- 0.2.0 fix lane F6 (R5-delta2 S1 / N1 / N2): what the user is told after Allow (one toast) and the confirm card's
+         expired state. S1: Allow on a request that waited too long for the user's OK (or was lost when the app was closed). -->
+    <string name="x02f6_expired">This request expired — nothing changed. Try again.</string>
+    <string name="x02f6_expired_title">This request expired</string>
+    <!-- %1$d = how many minutes a request waits for the user's OK (10) -->
+    <string name="x02f6_expired_body">Requests wait %1$d minutes for your OK. Nothing changed — try again.</string>
+    <!-- N1: one Allow answered several requests and only some went through. %1$d done, of %2$d asked; %3$s = why the
+         rest didn't (an x02f4_r_* / x02f6_r_* reason, lower case because it continues the sentence) -->
+    <string name="x02f6_mixed">Done %1$d of %2$d — the rest didn\'t go through: %3$s</string>
+    <string name="x02f6_mixed_plain">Done %1$d of %2$d — the rest didn\'t go through</string>
+    <string name="x02f6_r_expired">the request expired</string>
+    <string name="x02f6_r_dup_done">already done earlier</string>
+    <string name="x02f6_r_dup_refused">refused earlier</string>
+    <string name="x02f6_r_waiting">it still needs your OK</string>
+    <!-- N2: the same request ID again after its confirm expired (nothing can give that OK any more) -->
+    <string name="x02f6_dup_expired">That request expired — nothing changed. Try again with a new request ID.</string>
+    <!-- N2: the request line of a skip whose alarm isn't on the phone (x02_req_skip needs a time: "skip the next 6:30 AM") -->
+    <string name="x02f4_req_skip_any">skip an alarm\'s next ring</string>
+    <!-- N1: an Every-N-hours interval that isn't whole hours, e.g. 3 h 30 min (%1$d hours, %2$d minutes) -->
+    <string name="x02f4_hours_min">%1$d h %2$d min</string>
+    <!-- N1: editor header of an Every-N-hours series: %1$s first ring, %2$s interval ("3 h"), %3$d more rings, %4$s last ring -->
+    <string name="x02f4_hourly_summary">%1$s, then %3$d more, every %2$s (until %4$s)</string>
+</resources>

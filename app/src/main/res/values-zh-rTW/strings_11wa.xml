@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane WA: zh-TW (Taiwan usage) twin of values/strings_11wa.xml, same names. -->
+<resources>
+    <string name="w11a_none">無</string>
+    <string name="w11a_pv_t1">6:30</string>
+    <string name="w11a_pv_t2">8:00</string>
+    <string name="w11a_pv_t3">9:30</string>
+    <string name="w11a_pv_until">8\u00A0小\u2060時\u00A030\u00A0分\u2060後</string>
+    <string name="w11a_pv_more">+2</string>
+    <string name="w11a_pv_next_top">上班·明天</string>
+    <string name="w11a_pv_date">11月10日 週二</string>
+    <string name="w11a_pv_c1">明天·上班</string>
+    <string name="w11a_pv_c2">明天·健身</string>
+</resources>

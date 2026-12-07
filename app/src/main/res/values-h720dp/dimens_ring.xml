@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Coordinator: ring screen sizes for normal/tall phones (the original lane B values). -->
+<resources>
+    <dimen name="ring_pad_top">40dp</dimen>
+    <dimen name="ring_time_h">120dp</dimen>
+    <dimen name="ring_time_max">112sp</dimen>
+    <dimen name="ring_label_top">28dp</dimen>
+    <dimen name="ring_snooze_h">76dp</dimen>
+    <dimen name="ring_dismiss_h">240dp</dimen>
+    <dimen name="ring_snooze_gap">16dp</dimen>
+</resources>

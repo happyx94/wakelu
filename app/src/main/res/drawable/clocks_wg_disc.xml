@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane W: round button fill, tinted per palette by ClocksInk with setColorFilter; always opaque, so its
+     icon contrast never depends on the widget's transparency. 1.1 lane WC: 40 dp inside a 48 dp touch box
+     (WIDGET_DESIGN_1.1 §b.4: 8 dp between abutting discs); primary = the disc role, secondary = the tonal role. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <solid android:color="#FFFFFFFF" />
+</shape>

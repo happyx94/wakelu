@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane D / W2 (R2-M1, R2-S3); 1.1 lane WA (WIDGET_DESIGN_1.1 g). Static picker preview of the Alarms widget
+     (previewLayout): the header "in 8 h 30 m" + the "+2" tonal chip + "+" in its tonal disc, then three rows: 6:30 AM
+     Work (on), 8:00 AM Gym (on), 9:30 AM Weekend (off). Colours are the Wallpaper colors tones themselves
+     (@android:color/system_*, spec c.2 day; layout-night has the night tones), so the picker shows the owner's own
+     palette, as the default colour mode does. Type and spacing are the 1.1 tokens (header 32 dp; time 24 regular,
+     AM/PM 12 medium, label 13 medium; padding 16 / 10 / 10 / 6). The rows share the height left under the header
+     (Pixel 4x2 260 x 135 dp: 3 x 29 dp; One UI 4x2: 3 x ~50 dp), so all three stay whole at every launcher size. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:clipToOutline="true">
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/w_bg"
+        android:scaleType="fitXY" android:tint="@android:color/system_accent2_50" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
+        android:paddingStart="16dp" android:paddingEnd="10dp" android:paddingTop="10dp" android:paddingBottom="6dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="32dp" android:orientation="horizontal"
+            android:gravity="center_vertical">
+            <TextView style="@style/W.T.Tk.Title" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:textColor="@android:color/system_neutral1_900"
+                android:text="@string/w11a_pv_until" />
+            <FrameLayout android:layout_width="48dp" android:layout_height="match_parent">
+                <TextView style="@style/W11A.Chip.Small" android:layout_width="wrap_content" android:layout_height="24dp"
+                    android:layout_gravity="center" android:background="@drawable/w11a_chip"
+                    android:backgroundTint="@android:color/system_accent2_100" android:paddingStart="8dp"
+                    android:paddingEnd="8dp" android:textColor="@android:color/system_accent2_900"
+                    android:text="@string/w11a_pv_more" />
+            </FrameLayout>
+            <ImageView android:layout_width="48dp" android:layout_height="match_parent"
+                android:background="@drawable/w11a_disc_add" android:backgroundTint="@android:color/system_accent2_100"
+                android:paddingStart="22dp" android:paddingEnd="6dp" android:paddingTop="6dp" android:paddingBottom="6dp"
+                android:src="@drawable/w_ic_add" android:tint="@android:color/system_accent2_900"
+                android:importantForAccessibility="no" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+            android:orientation="horizontal" android:gravity="center_vertical" android:baselineAligned="true">
+            <TextView style="@style/W.T.Tk.RowMark" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@android:color/system_neutral1_900" android:text="@string/w_pv_am_pre" />
+            <TextView style="@style/W.T.Tk.RowTime" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@android:color/system_neutral1_900" android:text="@string/w11a_pv_t1" />
+            <TextView style="@style/W.T.Tk.RowMark" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@android:color/system_neutral1_900" android:text="@string/w_pv_am_post" />
+            <TextView style="@style/W.T.Tk.Label" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginStart="10dp"
+                android:textColor="@android:color/system_neutral2_700" android:text="@string/w_pv_l1" />
+            <Switch android:layout_width="48dp" android:layout_height="match_parent" android:padding="0dp"
+                android:gravity="center_vertical" android:thumb="@drawable/w_sw_thumb_wall"
+                android:track="@drawable/w_sw_track_wall" android:switchMinWidth="48dp" android:checked="true"
+                android:showText="false" android:text="" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+            android:orientation="horizontal" android:gravity="center_vertical" android:baselineAligned="true">
+            <TextView style="@style/W.T.Tk.RowMark" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@android:color/system_neutral1_900" android:text="@string/w_pv_am_pre" />
+            <TextView style="@style/W.T.Tk.RowTime" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@android:color/system_neutral1_900" android:text="@string/w11a_pv_t2" />
+            <TextView style="@style/W.T.Tk.RowMark" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@android:color/system_neutral1_900" android:text="@string/w_pv_am_post" />
+            <TextView style="@style/W.T.Tk.Label" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginStart="10dp"
+                android:textColor="@android:color/system_neutral2_700" android:text="@string/w_pv_l2" />
+            <Switch android:layout_width="48dp" android:layout_height="match_parent" android:padding="0dp"
+                android:gravity="center_vertical" android:thumb="@drawable/w_sw_thumb_wall"
+                android:track="@drawable/w_sw_track_wall" android:switchMinWidth="48dp" android:checked="true"
+                android:showText="false" android:text="" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+            android:orientation="horizontal" android:gravity="center_vertical" android:baselineAligned="true">
+            <TextView style="@style/W.T.Tk.RowMark" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@android:color/system_neutral2_700" android:text="@string/w_pv_am_pre" />
+            <TextView style="@style/W.T.Tk.RowTime" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@android:color/system_neutral2_700" android:text="@string/w11a_pv_t3" />
+            <TextView style="@style/W.T.Tk.RowMark" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@android:color/system_neutral2_700" android:text="@string/w_pv_am_post" />
+            <TextView style="@style/W.T.Tk.Label" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginStart="10dp"
+                android:textColor="@android:color/system_neutral2_700" android:text="@string/w_pv_l3" />
+            <Switch android:layout_width="48dp" android:layout_height="match_parent" android:padding="0dp"
+                android:gravity="center_vertical" android:thumb="@drawable/w_sw_thumb_wall"
+                android:track="@drawable/w_sw_track_wall" android:switchMinWidth="48dp" android:checked="false"
+                android:showText="false" android:text="" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

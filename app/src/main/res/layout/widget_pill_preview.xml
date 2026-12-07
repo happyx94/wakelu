@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane P: the picker preview of "Next alarm (compact)" (WIDGET_DESIGN_1.1 §g): the pill in the Wallpaper
+     colors roles (lane T's @color/w_wall_*, = @android:color/system_accent1_*, following dark mode), the disc + lane A's glyph,
+     "Work" / 「上班」 over "6:30 AM" / 「上午 6:30」 (§g; the 1.0 sample strings w_pv_l1 / w_pv_am_pre / w_pv_am_post,
+     which carry their own space, + p11_pv_digits). No live data, no _sh copy. Fixed sizes that stay whole at a 130 dp wide
+     2x1 (values/dimens_11pill.xml): pill 64 dp, disc 38 dp, glyph 20 dp, column 59 dp .. 14 dp from the end. Text sizes
+     in dp, not sp: the preview is a picture of the pill, so a large font scale must not cut its "AM" (the live pill
+     measures every text at the real font scale instead). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:clipToOutline="true">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="64dp" android:layout_gravity="center_vertical"
+        android:clipToOutline="true" android:background="@drawable/w11p_bg" android:backgroundTint="@color/w_wall_container">
+        <FrameLayout android:layout_width="38dp" android:layout_height="38dp" android:layout_gravity="start|center_vertical"
+            android:layout_marginStart="13dp">
+            <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/w11p_disc"
+                android:tint="@color/w_wall_pill_disc" android:importantForAccessibility="no" />
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_gravity="center"
+                android:src="@drawable/ic_w11_alarm" android:tint="@color/w_wall_pill_icon" android:importantForAccessibility="no" />
+        </FrameLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="center_vertical"
+            android:layout_marginStart="59dp" android:layout_marginEnd="14dp" android:orientation="vertical">
+            <TextView android:id="@+id/w11p_pv_line" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginBottom="1dp" android:fontFamily="sans-serif-medium" android:textSize="13dp"
+                android:textColor="@color/w_wall_container2" android:includeFontPadding="false" android:maxLines="1"
+                android:ellipsize="none" android:text="@string/w_pv_l1" />
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal"
+                android:baselineAligned="true">
+                <TextView android:id="@+id/w11p_pv_pre" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium" android:textSize="11dp" android:textColor="@color/w_wall_container2"
+                    android:includeFontPadding="false" android:maxLines="1" android:ellipsize="none" android:text="@string/w_pv_am_pre" />
+                <TextView android:id="@+id/w11p_pv_time" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif" android:textStyle="bold" android:fontFeatureSettings="tnum"
+                    android:textSize="@dimen/p11_pv_time" android:textColor="@color/w_wall_on_container"
+                    android:includeFontPadding="false" android:maxLines="1" android:ellipsize="none" android:text="@string/p11_pv_digits" />
+                <TextView android:id="@+id/w11p_pv_post" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium" android:textSize="11dp" android:textColor="@color/w_wall_container2"
+                    android:includeFontPadding="false" android:maxLines="1" android:ellipsize="none" android:text="@string/w_pv_am_post" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 "Clocks", lane W: 繁體中文（台灣）. Same names and placeholders as values/strings_clocks_wg.xml. -->
+<resources>
+    <string name="clocks_wg_timer_name">計時器</string>
+    <string name="clocks_wg_sw_name">碼錶</string>
+    <string name="clocks_wg_world_name">世界時鐘</string>
+    <string name="clocks_wg_timer_desc">顯示進行中的計時器，可暫停或停止；點一下預設計時即可開始。</string>
+    <string name="clocks_wg_sw_desc">碼錶，可開始、暫停及分圈。</string>
+    <string name="clocks_wg_world_desc">最多顯示 4 個城市的時間，以及日期與時差。</string>
+
+    <string name="clocks_wg_join">%1$s · %2$s</string>
+    <string name="clocks_wg_more">+%1$d</string>
+    <string name="clocks_wg_more_desc">還有 %1$d 個計時器。開啟計時器。</string>
+    <string name="clocks_wg_open_timer">開啟計時器</string>
+    <string name="clocks_wg_open_sw">開啟碼錶</string>
+    <string name="clocks_wg_open_world">開啟世界時鐘</string>
+
+    <string name="clocks_wg_len_s">%1$d 秒</string>
+    <string name="clocks_wg_len_m">%1$d 分鐘</string>
+    <string name="clocks_wg_len_ms">%1$d 分 %2$d 秒</string>
+    <string name="clocks_wg_len_h">%1$d 小時</string>
+    <string name="clocks_wg_len_hm">%1$d 小時 %2$d 分</string>
+    <string name="clocks_wg_len_s_x">%1$d秒</string>
+    <string name="clocks_wg_len_m_x">%1$d分</string>
+    <string name="clocks_wg_len_ms_x">%1$d分%2$d秒</string>
+    <string name="clocks_wg_len_h_x">%1$d小時</string>
+    <string name="clocks_wg_len_hm_x">%1$d小時%2$d分</string>
+
+    <string name="clocks_wg_timer_of">%1$s計時器</string>
+    <string name="clocks_wg_round">第 %1$d/%2$d 輪</string>
+    <string name="clocks_wg_round_open">第 %1$d 輪</string>
+    <string name="clocks_wg_paused">已暫停</string>
+    <string name="clocks_wg_times_up">時間到</string>
+    <string name="clocks_wg_new_timer">新增計時器</string>
+    <string name="clocks_wg_a_pause">暫停「%1$s」</string>
+    <string name="clocks_wg_a_resume">繼續「%1$s」</string>
+    <string name="clocks_wg_a_reset">重設「%1$s」</string>
+    <string name="clocks_wg_a_add">「%1$s」加 1 分鐘</string>
+    <string name="clocks_wg_a_stop">停止「%1$s」</string>
+    <string name="clocks_wg_a_start_preset">開始「%1$s」</string>
+    <string name="clocks_wg_a_left">還剩 %1$s</string>
+    <string name="clocks_wg_a_over">已超過 %1$s</string>
+
+    <string name="clocks_wg_lap_fmt">第 %1$d 圈 · %2$s</string>
+    <string name="clocks_wg_lap_n">第 %1$d 圈</string>
+    <plurals name="clocks_wg_laps">
+        <item quantity="other">%1$d 圈</item>
+    </plurals>
+    <string name="clocks_wg_a_sw_start">開始碼錶</string>
+    <string name="clocks_wg_a_sw_pause">暫停碼錶</string>
+    <string name="clocks_wg_a_sw_resume">繼續碼錶</string>
+    <string name="clocks_wg_a_sw_lap">分圈</string>
+    <string name="clocks_wg_a_sw_reset">重設碼錶</string>
+    <string name="clocks_wg_a_lap_row">第 %1$d 圈，%2$s</string>
+    <string name="clocks_wg_a_lap_best">第 %1$d 圈，%2$s，最快</string>
+
+    <string name="clocks_wg_day_0">今天</string>
+    <string name="clocks_wg_day_p1">明天</string>
+    <string name="clocks_wg_day_m1">昨天</string>
+    <string name="clocks_wg_day_p2">後天</string>
+    <string name="clocks_wg_day_m2">前天</string>
+    <string name="clocks_wg_off_h">%1$s%2$d 小時</string>
+    <string name="clocks_wg_off_hm">%1$s%2$d 小時 %3$d 分</string>
+    <string name="clocks_wg_off_x">%1$s%2$d:%3$02d</string>
+    <string name="clocks_wg_off_hx">%1$s%2$d小時</string>
+    <string name="clocks_wg_city_country">%1$s（%2$s）</string>
+    <string name="clocks_wg_a_where">%1$s（%2$s）</string>
+    <string name="clocks_wg_add_city">新增城市</string>
+    <string name="clocks_wg_add_city_desc">在世界時鐘新增城市</string>
+    <string name="clocks_wg_a_city">%1$s，%2$s</string>
+    <string name="clocks_wg_a_ahead">快 %1$s</string>
+    <string name="clocks_wg_a_behind">慢 %1$s</string>
+    <string name="clocks_wg_a_same">與本地時間相同</string>
+
+    <string name="clocks_wg_cfg_cities">城市</string>
+    <string name="clocks_wg_cfg_follow">跟隨世界時鐘清單</string>
+    <string name="clocks_wg_cfg_follow_sub">顯示清單中的前幾個城市</string>
+    <string name="clocks_wg_cfg_choose">自選城市</string>
+    <string name="clocks_wg_cfg_choose_sub">最多 4 個，依點選順序排列</string>
+    <string name="clocks_wg_cfg_none">世界時鐘清單是空的，請先在那裡新增城市。</string>
+    <string name="clocks_wg_cfg_limit">最多 4 個城市</string>
+    <string name="clocks_wg_cfg_order">%1$d</string>
+    <string name="clocks_wg_pv_t1">義大利麵</string>
+    <string name="clocks_wg_pv_t2">泡茶 · 已暫停</string>
+    <string name="clocks_wg_pv_t1_time">08:42</string>
+    <string name="clocks_wg_pv_t2_time">03:00</string>
+    <string name="clocks_wg_pv_sw_line">第 3 圈 · 00:21</string>
+    <string name="clocks_wg_pv_sw_time">01:23</string>
+    <string name="clocks_wg_pv_c1">東京</string>
+    <string name="clocks_wg_pv_c1_day">明天 · 快 17 小時</string>
+    <string name="clocks_wg_pv_c2">倫敦</string>
+    <string name="clocks_wg_pv_c2_day">今天 · 快 8 小時</string>
+    <string name="clocks_wg_pv_c3">紐約</string>
+    <string name="clocks_wg_pv_c3_day">今天 · 快 3 小時</string>
+    <string name="clocks_wg_pv_c1_time">2:08</string>
+    <string name="clocks_wg_pv_c2_time">5:08</string>
+    <string name="clocks_wg_pv_c3_time">12:08</string>
+    <string name="clocks_wg_pv_am_pre">"上午 "</string>
+    <string name="clocks_wg_pv_am_post">""</string>
+    <string name="clocks_wg_pv_pm_pre">"下午 "</string>
+    <string name="clocks_wg_pv_pm_post">""</string>
+    <!-- fix3 QA04b-6：選擇時鐘小工具時的小工具庫副標題 -->
+    <string name="clocks_wg_gal_sub_timer">在主畫面查看計時器</string>
+    <string name="clocks_wg_gal_sub_sw">在主畫面使用碼錶</string>
+    <string name="clocks_wg_gal_sub_world">在主畫面查看世界時鐘</string>
+</resources>

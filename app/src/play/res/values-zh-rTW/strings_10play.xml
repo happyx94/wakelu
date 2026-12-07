@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.0 lane P：Play 版覆蓋（aapt2 -R，只覆蓋既有名稱，資源 ID 與家用版相同）。 -->
+<resources>
+    <string name="settings_privacy">晨曦時鐘完全不使用網路，不會把任何資料傳出你的手機。</string>
+    <string name="link_google_body">這個版本的晨曦時鐘沒有晨曦 Link，也完全不使用網路。</string>
+</resources>

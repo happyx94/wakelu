@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.2.0 fix lane F13: the Clock + alarms widget's alarm lines speak like the Next alarm widget (F11's ONE
+     TalkBack rule, WidgetCues.nextDesc): day, time, label, then the line's full cue. EN + zh-TW
+     (values-zh-rTW/strings_02f13.xml). %1$s = the time the line shows ("9:30 PM"; zh: X02Fmt.obj, so 「明天 21:30」),
+     %2$s = its day ("tomorrow", "Thu", "Fri, Nov 27"). -->
+<resources>
+    <!-- no label, no cue: "Alarm: tomorrow 9:30 PM. Edit" -->
+    <string name="x02f13_row_desc">Alarm: %2$s %1$s. Edit</string>
+    <!-- with the alarm's label (%3$s): "Alarm: tomorrow 9:30 PM, Gym. Edit" -->
+    <string name="x02f13_row_desc_l">Alarm: %2$s %1$s, %3$s. Edit</string>
+    <!-- with its cue (%3$s: "Skips today · day off", "Skipping tomorrow", "Skips 10:00 PM", "Snoozed"):
+         "Alarm: Wed 6:45 AM. Skipping tomorrow. Edit" -->
+    <string name="x02f13_row_desc_c">Alarm: %2$s %1$s. %3$s. Edit</string>
+    <!-- label (%3$s) and cue (%4$s): "Alarm: tomorrow 9:30 PM, QA13-A. Skips today · day off. Edit" -->
+    <string name="x02f13_row_desc_lc">Alarm: %2$s %1$s, %3$s. %4$s. Edit</string>
+</resources>

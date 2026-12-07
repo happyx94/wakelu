@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dark tokens (same names as values/colors.xml). Owned by lane C1. -->
+<resources>
+    <color name="db_bg">#FF000000</color>
+    <color name="db_surface">#FF171719</color>
+    <color name="db_surface_2">#FF242428</color>
+    <color name="db_text">#FFF5F5F7</color>
+    <color name="db_text_2">#FFA9A9B2</color>
+    <!-- 1.0 FXU N1: was #84848D (3.95:1 on the pressed row); 4.62 pressed / 4.81 selected / 5.66 card / 4.89 surface_2 / 6.64 bg -->
+    <color name="db_text_off">#FF909099</color>
+    <color name="db_accent">#FF5C9BFF</color>
+    <color name="db_accent_text">#FF7FB0FF</color>
+    <color name="db_on_accent">#FF000000</color>
+    <color name="db_accent_soft">#FF17263F</color>
+    <color name="db_selected">#FF1A2638</color>
+    <color name="db_switch_on">#FF3B82F0</color>
+    <color name="db_switch_off">#FF8E8E97</color>
+    <color name="db_switch_track_off">#FF3A3A40</color>
+    <color name="db_switch_thumb">#FFF5F5F7</color>
+    <color name="db_check_off">#FF8E8E97</color>
+    <color name="db_divider">#24FFFFFF</color>
+    <color name="db_warn">#FFFFC062</color>
+    <color name="db_warn_bg">#FF3A2A10</color>
+    <color name="db_danger">#FFFF8A80</color>
+    <color name="db_ok">#FF7ED68F</color>
+    <color name="db_info">#FF7FB0FF</color>
+    <color name="db_bar_bg">#FF000000</color>
+    <color name="db_wall_light_a">#FFF3D9C4</color>
+    <color name="db_wall_light_b">#FFC9DBF2</color>
+    <color name="db_wall_light_c">#FFE9E2F5</color>
+    <color name="db_wall_dark_a">#FF1B2238</color>
+    <color name="db_wall_dark_b">#FF3A2B45</color>
+    <color name="db_wall_dark_c">#FF0E1A2A</color>
+    <color name="db_wall_text_light">#FF33302E</color>
+    <color name="db_wall_text_dark">#FFF2F0F5</color>
+    <!-- 1.0 FXU M2: picker header = db_selected's navy (db_text 13.99:1, db_text_2 6.53:1 on it; the framework's #555555
+         gave db_text_2 3.20:1); dial #303036 (db_text 12.04, db_text_2 5.62). -->
+    <color name="db_picker_head">#FF1A2638</color>
+    <color name="db_picker_head_text_2">#FFA9A9B2</color>
+    <color name="db_picker_dial">#FF303036</color>
+</resources>

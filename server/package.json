@@ -1,0 +1,10 @@
+{
+  "name": "wakelu-link-api",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Wakelu Link server: phone mirror, agent command mailbox and MCP endpoint (Lu Labs)",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=24" },
+  "scripts": { "start": "node src/server.js", "test": "node --test test/*.test.js" },
+  "dependencies": {}
+}

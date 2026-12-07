@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane W: timer preset chip fill, tinted tonal by ClocksInk; opaque like the discs. 1.1 lane WC (§b.3):
+     a full pill (radius >= half of its 32 dp height), drawn 32 dp tall inside the chip's 48 dp touch cell. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#FFFFFFFF" />
+    <corners android:radius="999dp" />
+</shape>

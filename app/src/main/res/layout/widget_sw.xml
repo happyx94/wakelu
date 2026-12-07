@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1.1: the ONE switch of an alarm row (widget_row / _sh) or a Groups-block row (widget_group_row / _sh),
+     added into the row's w_row_swslot / w_grp_swslot as its own RemoteViews whose root id is set per row
+     (RemoteViews(pkg, R.layout.widget_sw, WidgetSwitchIds.row(i) / group(i)), API 31). Before 1.1.1 every row's switch
+     was the same id (w_row_sw / w_grp_sw), so a host that saves and restores widget view state (an activity re-creation
+     of the launcher or of the in-app gallery: QE11-R F6) wrote ONE row's saved checked state into every row, and
+     CompoundButton.setChecked fired that row's checked-change response: a real alarm turned off with no touch.
+     Now: distinct ids per row, and saveEnabled="false" (an XML attribute: View.setSaveEnabled is not a RemoteViews
+     method), so the switch never saves its checked state at all and a restore has nothing to write back. The checked
+     state comes only from the app's bind (Ink.switchSlot: setCompoundButtonChecked, which detaches the response).
+     No android:id here: the id is the one RemoteViews gives the root. Same attributes as the 1.1.0 in-row switch. -->
+<Switch xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="48dp" android:layout_height="match_parent"
+    android:gravity="center_vertical" android:focusable="false" android:padding="0dp" android:saveEnabled="false"
+    android:thumb="@drawable/w_sw_thumb" android:track="@drawable/w_sw_track" android:switchMinWidth="48dp"
+    android:showText="false" android:text="" />

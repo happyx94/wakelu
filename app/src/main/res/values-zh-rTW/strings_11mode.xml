@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 1.1 lane M (colour-mode defaults, spec §c.5). EN twin: values/strings_11mode.xml (same names). -->
+<resources>
+    <string name="m11_color_wakelu_desc">晨曦，跟隨深色模式</string>
+</resources>

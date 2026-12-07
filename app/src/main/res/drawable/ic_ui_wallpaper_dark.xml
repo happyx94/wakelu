@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane C1: dark wallpaper sample for the widget gallery (soft night gradient, no imagery). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="28dp" />
+            <gradient android:type="linear" android:angle="290"
+                android:startColor="@color/db_wall_dark_c" android:centerColor="@color/db_wall_dark_a"
+                android:endColor="@color/db_wall_dark_b" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="28dp" />
+            <gradient android:type="radial" android:gradientRadius="240dp" android:centerX="0.22" android:centerY="0.9"
+                android:startColor="#40C77D5A" android:endColor="#00C77D5A" />
+        </shape>
+    </item>
+</layer-list>

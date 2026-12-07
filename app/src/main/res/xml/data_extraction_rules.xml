@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.2 (lane A): Android Auto Backup + device transfer (Android 12+, android:dataExtractionRules).
+     ONLY the alarm store (device-protected storage, "device_file" domain). Everything else stays on this phone:
+     changes.json (the change log: history, request ids and Undo belong to the old install; data minimization),
+     wakelu_x02 prefs (wake/sunrise bookkeeping), the no-backup install marker, caches.
+     Include-only rules: any file not listed is not backed up. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="device_file" path="wakelu-store.json" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="device_file" path="wakelu-store.json" />
+    </device-transfer>
+</data-extraction-rules>

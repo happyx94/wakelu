@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wakelu 0.4 lane X (Lu Labs): Bedtime reminder moon. Hand-built crescent: the outer circle (11.5,12.5 r8.75)
+     minus an offset circle (15.6,8.2 r7.2), opening to the upper right. White fill: used as the notification small
+     icon (alpha only) and tinted in code via Ui.icon in the app. No sparkles, no face. 24dp. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24"
+    android:autoMirrored="false">
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M9.81,3.91A8.75,8.75 0,1 0,20.16 13.77A7.2,7.2 0,0 1,9.81 3.91Z" />
+</vector>
