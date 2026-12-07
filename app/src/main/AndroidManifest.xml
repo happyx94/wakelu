@@ -8,7 +8,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     package="com.lulabs.wakelu"
-    android:versionCode="113" android:versionName="1.1.1">
+    android:versionCode="114" android:versionName="1.0.0">
 
     <!-- ringing -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
