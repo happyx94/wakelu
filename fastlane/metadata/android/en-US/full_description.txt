@@ -1,0 +1,22 @@
+Wakelu is a calm, dependable alarm clock for Android: alarms, timer, stopwatch, world clock and bedtime reminders.
+
+<b>Built to never miss a ring</b>
+• Exact alarms and a full-screen ring, with a fallback notification if the player can't start
+• A missed-alarm notice, and an Alarm check screen that finds settings (battery optimisation, notifications, exact alarms) that could stop a ring
+
+<b>Let AI agents help, without letting them switch you off</b>
+With the optional Wakelu Link (standard build), AI agents that speak MCP can set and manage alarms for you, but they can never turn off, skip or delete an alarm you made without your tap on the phone. Agent changes show a notification, and most can be undone.
+
+<b>Private by default</b>
+The offline build has no network permission, no Google services and no Link code. No ads, no analytics, no accounts.
+
+<b>Features</b>
+• One-off, weekly and repeating alarms; groups you switch on and off together; days off and holidays that skip alarms
+• Skip next or pause until a date; snooze limits; gradual volume; vibration patterns
+• Wake-up check ("are you up?") and a silent Sunrise screen that brightens before the alarm
+• Widgets: next alarm, alarms list, clock, timer, stopwatch, world clock
+• Backup and restore to a file you keep, and a log of recent changes
+• English and Traditional Chinese
+• Three original alarm tones, synthesised from code
+
+Requires Android 12 or newer. Source code and Apache-2.0 license: https://github.com/happyx94/wakelu

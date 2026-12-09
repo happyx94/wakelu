@@ -1,0 +1,1 @@
+Alarm clock that AI agents can set but never silence. Offline by default.

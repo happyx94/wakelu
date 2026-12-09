@@ -1,0 +1,2 @@
+Release APKs no longer carry the Google dependency-info block in the signing block.
+Adds F-Droid/IzzyOnDroid store metadata.

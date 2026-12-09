@@ -50,6 +50,12 @@ android {
         versionName = manifestAttr("versionName")
     }
 
+    // No Google-encrypted dependency metadata in the APK/AAB signing block (F-Droid/IzzyOnDroid ask for this).
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
+
     sourceSets["main"].apply {
         manifest.srcFile(genManifest)
         java.srcDirs("src/main/java")
