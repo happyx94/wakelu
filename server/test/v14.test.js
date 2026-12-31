@@ -392,12 +392,34 @@ test('v1.4 R-S8 watchdog', async (t) => {
     for (let i = 0; i < 100 && !out.includes('listening'); i++) await new Promise((r) => setTimeout(r, 50));
     assert.match(out, /listening/);
     await new Promise((r) => setTimeout(r, 300));
+    assert.equal(ch.exitCode, null, `server exited before the freeze: ${out}`);
     process.kill(ch.pid, 'SIGSTOP');
     await new Promise((r) => setTimeout(r, 1500));
     process.kill(ch.pid, 'SIGCONT');
     const e = await exited; clearTimeout(kill);
     assert.deepEqual(e, { c: 70, sig: null });
     assert.match(out, /"evt":"watchdog"/);
+  });
+  await t.test('server main(): a slow start (DB open 1.2 s) is not loop lag → keeps running, SIGTERM → exit 0', async () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'wd-'));
+    t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+    const slow = path.join(dir, 'slow.js');
+    fs.writeFileSync(slow, `const s = require('node:sqlite'); const D = s.DatabaseSync;
+      s.DatabaseSync = class extends D { constructor(...a) { const e = Date.now() + 1200; while (Date.now() < e); super(...a); } };`);
+    const ch = spawn(process.execPath, ['--require', slow, 'src/server.js'], { cwd: ROOT, stdio: ['ignore', 'pipe', 'pipe'],
+      env: { ...process.env, PORT: '0', HOST: '127.0.0.1', WAKELU_DB: path.join(dir, 'd.db'), WAKELU_WATCHDOG_MS: '300',
+        WAKELU_ACCESS_AUD: 'x', WAKELU_FCM_SA_PATH: '', WAKELU_ACCESS_CERTS: 'http://127.0.0.1:9/certs' } });
+    let out = ''; ch.stdout.on('data', (d) => { out += d; });
+    const exited = new Promise((r) => ch.on('exit', (c, sig) => r({ c, sig })));
+    const kill = setTimeout(() => ch.kill('SIGKILL'), 15000);
+    for (let i = 0; i < 200 && !out.includes('listening'); i++) await new Promise((r) => setTimeout(r, 50));
+    assert.match(out, /listening/);
+    await new Promise((r) => setTimeout(r, 600));
+    assert.equal(ch.exitCode, null, `server exited after a slow start: ${out}`);
+    ch.kill('SIGTERM');
+    const e = await exited; clearTimeout(kill);
+    assert.deepEqual(e, { c: 0, sig: null });
+    assert.doesNotMatch(out, /"evt":"watchdog"/);
   });
 });
 
@@ -521,4 +543,5 @@ test('v1.4 R-N10: well-formed unknown zone accepted, shown in the server default
     } finally { await s2.close(); }
   });
 });
+
 

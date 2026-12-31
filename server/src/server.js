@@ -342,12 +342,16 @@ if (require.main === module) {
   const cfg = config();
   // v1.4 R-S8: a > 10 s event-loop lag exits 70 (Docker restarts the container); see src/watchdog.js. WAKELU_WATCHDOG_MS
   // is a test hook bounded to 100–10000 ms: it can only make the watchdog stricter, never switch it off.
+  // It starts once the server is listening: the synchronous startup (DB open, schema) is not loop lag. Started earlier, a
+  // slow start (cold disk, busy CI runner) exited 70 right after "listening", or the worker backstop SIGKILLed it.
   const wd = Number(process.env.WAKELU_WATCHDOG_MS);
-  require('./watchdog').start({ lagMs: Number.isInteger(wd) && wd >= 100 && wd <= 10000 ? wd : 10000,
-    log: (o) => process.stdout.write(JSON.stringify(o) + '\n') });
   const app = createApp(cfg);
-  app.server.listen(cfg.port, cfg.host, () => process.stdout.write(JSON.stringify({ t: new Date().toISOString(), msg: 'listening',
-    port: cfg.port, accessConfigured: !!(cfg.aud && cfg.iss && cfg.certs), pushConfigured: app.fcm.configured(), version: VERSION }) + '\n'));
+  app.server.listen(cfg.port, cfg.host, () => {
+    require('./watchdog').start({ lagMs: Number.isInteger(wd) && wd >= 100 && wd <= 10000 ? wd : 10000,
+      log: (o) => process.stdout.write(JSON.stringify(o) + '\n') });
+    process.stdout.write(JSON.stringify({ t: new Date().toISOString(), msg: 'listening',
+      port: cfg.port, accessConfigured: !!(cfg.aud && cfg.iss && cfg.certs), pushConfigured: app.fcm.configured(), version: VERSION }) + '\n');
+  });
   const stop = () => { app.server.close(() => { app.db.close(); process.exit(0); }); setTimeout(() => process.exit(0), 3000).unref(); };
   process.on('SIGTERM', stop); process.on('SIGINT', stop);
 }

@@ -36,7 +36,7 @@ jobs:
         run: |
           node --test test/*.test.js 2>&1 | tee ../server.log
           grep -E '^ℹ fail 0$' ../server.log
-          p=$(sed -nE 's/^ℹ pass ([0-9]+)$/\1/p' ../server.log); [ "$p" -ge 734 ] || { echo "expected >= 734 server tests, got $p"; exit 1; }
+          p=$(sed -nE 's/^ℹ pass ([0-9]+)$/\1/p' ../server.log); [ "$p" -ge 735 ] || { echo "expected >= 735 server tests, got $p"; exit 1; }
           echo "### Link server: $p tests passed" >> "$GITHUB_STEP_SUMMARY"
 
   jvm-tests:
