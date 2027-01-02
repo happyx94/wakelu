@@ -7,6 +7,11 @@ Notable changes to Wakelu. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- Link server: the event-loop watchdog now starts once the server is listening. A slow start (database
+  open, schema setup) was counted as lag and could make the server exit right after it began listening.
+
 ## [1.0.1] - 2026-12-09
 
 ### Changed
